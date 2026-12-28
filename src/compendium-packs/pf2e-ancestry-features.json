@@ -1,222 +1,386 @@
 [
     {
-        "slug": "awakened-mind",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.0qHN69NF7JBWKO8v"
-    },
-    {
-        "slug": "glowing-horn",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.8sxtjVsk9HBY5yAv"
-    },
-    {
-        "slug": "eyes-in-back",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.AUlPRySCqE6o6LHH"
-    },
-    {
-        "slug": "aquatic-adaptation",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.AzGJN1wwLFaLJIeo"
-    },
-    {
-        "slug": "constructed-poppet",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BHPDeqQHqi7ukCUW"
-    },
-    {
-        "slug": "sunlight-healing",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BgHrucbZ9TH92RDv"
-    },
-    {
-        "slug": "wanderers-soul",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.D6AjSg0JOYtn7Coa"
-    },
-    {
-        "slug": "iivlar-weaving",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.DPPFBUk0l9KfRN8h"
-    },
-    {
-        "slug": "hydration-merfolk",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.DWNRIgt3f92fSTBM"
-    },
-    {
-        "slug": "constructed-body",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.E28a45fUC2OkXZXY"
-    },
-    {
-        "slug": "clan-dagger",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.Eyuqu6eIaoGCjnMv"
-    },
-    {
-        "slug": "head-gem",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.HYefFkddD9lOhFM8"
-    },
-    {
-        "slug": "innate-venom",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.IXyXCMBldrU5G60e"
-    },
-    {
-        "slug": "awakened-form",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.ItQDbIiqpb50Zbtm"
-    },
-    {
-        "slug": "horns-sarangay",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.LhgVj9GhPsXGfwAM"
-    },
-    {
-        "slug": "photosynthesis",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.N0zhJ0whkDJPlftl"
-    },
-    {
-        "slug": "claws",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.NfkxFWUeG6g41e8w"
-    },
-    {
-        "slug": "big-sharp-teeth",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.PCLnnWPbiiSzrxEo"
-    },
-    {
-        "slug": "prehensile-tail",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.PtvzTm2gjdCKao4I"
-    },
-    {
-        "slug": "cryptomnesia",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.QLSvmOid6gAdzBYi"
-    },
-    {
-        "slug": "empathic-sense",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.QyBfftocP1i43Qrp"
-    },
-    {
-        "slug": "automaton-core",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RYrY7o0i6s7KW9io"
-    },
-    {
-        "slug": "wings-dragonet",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RjWv5oPKZtNQgEiK"
-    },
-    {
-        "slug": "robust",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.S5XriNcxiVvqZEu0"
-    },
-    {
-        "slug": "basic-undead-benefits",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.SAbzItAI4uwbdnQk"
-    },
-    {
-        "slug": "plant-nourishment",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.Sm3tKetM6kddTio3"
-    },
-    {
-        "slug": "magical-strikes",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.TRw4oBZBFZG96jKO"
-    },
-    {
-        "slug": "draconic-benefactor",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.UR8qLQdU9UOoZxXB"
-    },
-    {
-        "slug": "mount",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.VX267tc1uwocRu39"
-    },
-    {
         "slug": "advanced-undead-benefits",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.YGk41WV42aTM7CQV"
     },
     {
-        "slug": "sunlight",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.bHUrm79wJCcI7L3A"
+        "slug": "anadi",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.nkMmtVNKbsw3m9j1"
     },
     {
-        "slug": "aquatic-grace",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.d5TYEND07kwWRBIq"
-    },
-    {
-        "slug": "fangs",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dCp517IUFJk8JvQc"
-    },
-    {
-        "slug": "revulsion",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dkZ8RxdQFJrdxwQo"
-    },
-    {
-        "slug": "blunt-snout",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dtNsRAhCRfteA1ev"
-    },
-    {
-        "slug": "draconic-exemplar",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.egpiSWBrNBb1Fmig"
-    },
-    {
-        "slug": "natural-climber",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.gZvgt5n5OYO3av2V"
-    },
-    {
-        "slug": "horns-minotaur",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.hUpYTsbLcBg4UcVp"
-    },
-    {
-        "slug": "fangs-nagaji",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.jS8GamSTl8yMLL4F"
-    },
-    {
-        "slug": "bite",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.jatezR4bENwhC6GL"
-    },
-    {
-        "slug": "swim",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.kMgyOI4kBIEtFvhb"
-    },
-    {
-        "slug": "change-shape",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.knaVRiZ2QNteat1P"
-    },
-    {
-        "slug": "unusual-anatomy",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.mEDTJi7d1bTEiwUD"
-    },
-    {
-        "slug": "constructed",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.mnhmhOKWLiOD0lev"
-    },
-    {
-        "slug": "wings",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.oCIO7UJqbpTkI62l"
-    },
-    {
-        "slug": "magiphage",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.oQ5478uONrGAWRgF"
+        "slug": "android",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.xZRlnGlv6ZXcVqYs"
     },
     {
         "slug": "animal-attack",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.oj532l4YXqzedBBn"
     },
     {
-        "slug": "sharp-beak",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.qJD3PJdoSXFrZEwr"
+        "slug": "aquatic-adaptation",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.AzGJN1wwLFaLJIeo"
     },
     {
-        "slug": "flammable",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.qKh6MxgE0cwde6mC"
+        "slug": "aquatic-grace",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.d5TYEND07kwWRBIq"
     },
     {
-        "slug": "land-on-your-feet",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.sL1hHxrHdMNIZVAd"
+        "slug": "automaton",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BJMTpWPlDT6Kxlmx"
     },
     {
-        "slug": "sharp-teeth",
-        "uuid": "Compendium.pf2e.ancestryfeatures.Item.sW4ObB8wyLPPYvGj"
+        "slug": "automaton-core",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RYrY7o0i6s7KW9io"
+    },
+    {
+        "slug": "awakened-animal",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.s1ADwicHIwn4luRA"
+    },
+    {
+        "slug": "awakened-form",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.ItQDbIiqpb50Zbtm"
+    },
+    {
+        "slug": "awakened-mind",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.0qHN69NF7JBWKO8v"
+    },
+    {
+        "slug": "azarketi",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.GsbOS0xRztqj3CwL"
+    },
+    {
+        "slug": "basic-undead-benefits",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.SAbzItAI4uwbdnQk"
+    },
+    {
+        "slug": "big-sharp-teeth",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.PCLnnWPbiiSzrxEo"
+    },
+    {
+        "slug": "bite",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.jatezR4bENwhC6GL"
+    },
+    {
+        "slug": "blunt-snout",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dtNsRAhCRfteA1ev"
+    },
+    {
+        "slug": "bonded-item",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.wLsDIpW04D85IEGk"
+    },
+    {
+        "slug": "catfolk",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.OKJJhCVxmQHT26Fw"
+    },
+    {
+        "slug": "centaur",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.J5Yl2JgTn4Nvg39I"
+    },
+    {
+        "slug": "change-shape",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.knaVRiZ2QNteat1P"
+    },
+    {
+        "slug": "clan-dagger",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.Eyuqu6eIaoGCjnMv"
+    },
+    {
+        "slug": "claws",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.NfkxFWUeG6g41e8w"
+    },
+    {
+        "slug": "conrasu",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.ZXhavrJmDnxrzb6b"
+    },
+    {
+        "slug": "constructed",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.mnhmhOKWLiOD0lev"
+    },
+    {
+        "slug": "constructed-body",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.E28a45fUC2OkXZXY"
+    },
+    {
+        "slug": "constructed-poppet",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BHPDeqQHqi7ukCUW"
+    },
+    {
+        "slug": "cryptomnesia",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.QLSvmOid6gAdzBYi"
+    },
+    {
+        "slug": "draconic-benefactor",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.UR8qLQdU9UOoZxXB"
+    },
+    {
+        "slug": "draconic-exemplar",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.egpiSWBrNBb1Fmig"
+    },
+    {
+        "slug": "dragonet",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.wwMUIuSZ5EBARAx5"
+    },
+    {
+        "slug": "dwarf",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.DlD1PXEcb267jUkY"
     },
     {
         "slug": "emotionally-unaware",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.uSAYmU7PO2QoOWhB"
     },
     {
+        "slug": "empathic-sense",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.QyBfftocP1i43Qrp"
+    },
+    {
+        "slug": "eyes-in-back",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.AUlPRySCqE6o6LHH"
+    },
+    {
+        "slug": "fangs",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dCp517IUFJk8JvQc"
+    },
+    {
+        "slug": "fangs-nagaji",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.jS8GamSTl8yMLL4F"
+    },
+    {
+        "slug": "flammable",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.qKh6MxgE0cwde6mC"
+    },
+    {
+        "slug": "fleshwarp",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.XPmOuSKfPdSPw3e9"
+    },
+    {
+        "slug": "ghoran",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RKJ3ywjr1V4rKfty"
+    },
+    {
+        "slug": "glowing-horn",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.8sxtjVsk9HBY5yAv"
+    },
+    {
+        "slug": "goloma",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.uwRsOjw6mssQZ0rI"
+    },
+    {
         "slug": "greater-darkvision",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.vPhPgzpRjYDMT9Kq"
+    },
+    {
+        "slug": "halfling",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.LIhCSPRG7CNduukf"
+    },
+    {
+        "slug": "head-gem",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.HYefFkddD9lOhFM8"
+    },
+    {
+        "slug": "horns-minotaur",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.hUpYTsbLcBg4UcVp"
+    },
+    {
+        "slug": "horns-sarangay",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.LhgVj9GhPsXGfwAM"
     },
     {
         "slug": "hydration",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.vt67b8uoNEbskcBv"
     },
     {
+        "slug": "hydration-merfolk",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.DWNRIgt3f92fSTBM"
+    },
+    {
+        "slug": "iivlar-weaving",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.DPPFBUk0l9KfRN8h"
+    },
+    {
+        "slug": "innate-venom",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.IXyXCMBldrU5G60e"
+    },
+    {
+        "slug": "jotunborn",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.9NTiRgpVcPF2AdEl"
+    },
+    {
+        "slug": "kashrishi",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.hwHqCsONahP7tCuz"
+    },
+    {
         "slug": "keen-eyes",
         "uuid": "Compendium.pf2e.ancestryfeatures.Item.y1EmCv2cEb5hXBwx"
+    },
+    {
+        "slug": "kholo",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.D01RoB6DMvrS86DP"
+    },
+    {
+        "slug": "kitsune",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.xUl8ivvrxrmA5YmA"
+    },
+    {
+        "slug": "kobold",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.TnXuncFffnlLtPzA"
+    },
+    {
+        "slug": "land-on-your-feet",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.sL1hHxrHdMNIZVAd"
+    },
+    {
+        "slug": "leshy",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.tABdrP6VWoMmZyjX"
+    },
+    {
+        "slug": "lizardfolk",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.h3RpR4ckGkmOOhl3"
+    },
+    {
+        "slug": "magical-strikes",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.TRw4oBZBFZG96jKO"
+    },
+    {
+        "slug": "magiphage",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.oQ5478uONrGAWRgF"
+    },
+    {
+        "slug": "merfolk",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.odm6X6rPCT0Pcrvr"
+    },
+    {
+        "slug": "minotaur",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.nKSxkKPH7i0HHpab"
+    },
+    {
+        "slug": "mount",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.VX267tc1uwocRu39"
+    },
+    {
+        "slug": "nagaji",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.pnECnIbLW3hqEL5m"
+    },
+    {
+        "slug": "natural-climber",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.gZvgt5n5OYO3av2V"
+    },
+    {
+        "slug": "nymph",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.nkWiT3wpZsgqo1ZC"
+    },
+    {
+        "slug": "photosynthesis",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.N0zhJ0whkDJPlftl"
+    },
+    {
+        "slug": "plant-nourishment",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.Sm3tKetM6kddTio3"
+    },
+    {
+        "slug": "poppet",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.0Uh7QGFJXe1sPzvu"
+    },
+    {
+        "slug": "prehensile-tail",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.PtvzTm2gjdCKao4I"
+    },
+    {
+        "slug": "ratfolk",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dKYM718v9orS3Lh3"
+    },
+    {
+        "slug": "revulsion",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.dkZ8RxdQFJrdxwQo"
+    },
+    {
+        "slug": "robust",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.S5XriNcxiVvqZEu0"
+    },
+    {
+        "slug": "samsaran",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.aUIx8cwBys2hxQEb"
+    },
+    {
+        "slug": "sarangay",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.CSLkFa25kUQd0Tg0"
+    },
+    {
+        "slug": "shared",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.crcu0JPWMqOS2kKZ"
+    },
+    {
+        "slug": "sharp-beak",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.qJD3PJdoSXFrZEwr"
+    },
+    {
+        "slug": "sharp-teeth",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.sW4ObB8wyLPPYvGj"
+    },
+    {
+        "slug": "shoony",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.UtDb2KAkUKa7eMaA"
+    },
+    {
+        "slug": "sprite",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RXPHmrtq0DwuUUZe"
+    },
+    {
+        "slug": "strix",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.XpeR7YYeghGewrlV"
+    },
+    {
+        "slug": "sunlight",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.bHUrm79wJCcI7L3A"
+    },
+    {
+        "slug": "sunlight-healing",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BgHrucbZ9TH92RDv"
+    },
+    {
+        "slug": "surki",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.BF4mdNdn4bwyNotS"
+    },
+    {
+        "slug": "swim",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.kMgyOI4kBIEtFvhb"
+    },
+    {
+        "slug": "tengu",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.vRvK2287YIfLGhBl"
+    },
+    {
+        "slug": "tripkee",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.U7FtfkqMJ0ypyCQq"
+    },
+    {
+        "slug": "undead",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.8MavKvNdB2whMgbT"
+    },
+    {
+        "slug": "unusual-anatomy",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.mEDTJi7d1bTEiwUD"
+    },
+    {
+        "slug": "vampire",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.XYfOmpMdHBtzeEPS"
+    },
+    {
+        "slug": "vanara",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.hCqEJD5T1YEKYLpY"
+    },
+    {
+        "slug": "vishkanya",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.cEkdzZiTzXM5Najh"
+    },
+    {
+        "slug": "wanderers-soul",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.D6AjSg0JOYtn7Coa"
+    },
+    {
+        "slug": "wings",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.oCIO7UJqbpTkI62l"
+    },
+    {
+        "slug": "wings-dragonet",
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.RjWv5oPKZtNQgEiK"
     }
 ]

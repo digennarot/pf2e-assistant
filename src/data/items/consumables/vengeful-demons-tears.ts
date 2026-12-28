@@ -15,7 +15,7 @@ export const actions: Assistant.Action[] = [
 
             await game.assistant.socket.addEffect(
                 target.actor,
-                PF2E_EQUIPMENT_EFFECTS["effect-vengeful-demons-tears"],
+                PF2E_EQUIPMENT_EFFECTS["effect-release-the-demon"],
                 {
                     origin: data.speaker,
                     item: data.item

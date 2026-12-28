@@ -18,10 +18,16 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
     - Drop Prone
     - Feint
     - Grapple
+    - Green Thumb
+    - Gremlin Lice
     - Kip Up
     - Stand
     - Trip
+    - Unluck
+    - Witticism
 - Class Features
+    - Champion
+        - Champion's Reaction
     - Monk
         - Stunning Blows
     - Rogue
@@ -44,8 +50,11 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
 - Feats
     - Accelerating Touch
     - Aura of Courage
+    - Condemn Soul
     - Crushing Grab
+    - Don't Stop Dancing
     - Terrified Retreat
+    - Token of Inspiration
     - Tumble Behind
 - Items
     - Consumables
@@ -61,6 +70,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Aromatic Ammunition
         - Ascendant Dragon Spirit
         - Auric Noodles
+        - Belly Button Cotton Candy
         - Bendy-Arm Mutagen
         - Bestial Mutagen
         - Blight Breath
@@ -73,6 +83,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Bravo's Brew
         - Brewer's Regret
         - Bronze Bull Pendant
+        - Burial Oil
         - Cat's Eye Elixir
         - Cheetah's Elixir
         - Chivalric Emblem
@@ -100,14 +111,19 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Egg Cream Fizz
         - Elixir of Life
         - Elysian Dew
+        - Emetic Paste
         - Energized Cartridge
         - Energizing Pill
         - Energizing Tea
         - Energy Mutagen
+        - Energy Ointment
         - Escape Fulu
         - Ethereal Crescent
+        - Fairy Cakes
+        - Fairy Pie
         - Featherlight Fletching
         - Feyfoul
+        - Filling Porridge
         - Fire and Iceberg
         - Frost Breath
         - Fury Cocktail
@@ -130,14 +146,20 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Juggernaut Mutagen
         - Lastwall Soup
         - Life-Boosting Oil
+        - Magic Mushroom
         - Malleable Mixture
+        - Martial Mayhem Mutagen
+        - Megaphone Mutagen
         - Merciful Balm
         - Mighty Counterweight
         - Mistform Elixir
         - Morph Jewel
         - Mortalis Coin
+        - Mud Pie
         - Necrotic Cap
+        - Night Sky Elixir
         - Numbing Tonic
+        - Oil of Skating
         - Ommatophoric Mutagen
         - Pallesthetic Mutagen
         - Phasing Trine
@@ -159,6 +181,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Quicksilver Mutagen
         - Red-Rib Gill Mask
         - Sanguine Mutagen
+        - Scholar's Drop
         - Sea Touch Elixir
         - Sense-Dulling Hood
         - Serene Mutagen
@@ -172,6 +195,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Skeptic's Elixir
         - Soothing Toddy
         - Soothing Tonic
+        - Sparkling Pomegranate
         - Spiderfoot Brew
         - Star of Cynosure
         - Statue Skin Salve
@@ -179,6 +203,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Stone Fist Elixir
         - Storm Breath
         - Stormbreaker Fulu
+        - Sure-Step Potion
         - Taper of Sanctification
         - Thawing Candle
         - Theatrical Mutagen
@@ -194,6 +219,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Vermin Repellent Agent
         - Viperous Elixir
         - War Blood Mutagen
+        - Wax Candy Ear
         - Wemmuth Trinket
         - Wine of the Blood
         - Witch's Finger
@@ -202,6 +228,7 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Bloodthirsty
         - Brilliant
         - Crushing
+        - Energy Vulnerability
         - Fearsome
         - Frost
         - Rooting
@@ -223,6 +250,9 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Benediction
         - Boost Eidolon
         - Bull Horn
+        - Buzzing Bites
+        - Clouded Focus
+        - Courageous Anthem
         - Daze
         - Eat Fire
         - Figment
@@ -236,26 +266,36 @@ Your personal assistant for your Pathfinder 2nd Edition games, helps automate va
         - Light
         - Musical Accompaniment
         - Mystic Armor
+        - Precious Gleam
         - Protect Companion
+        - Rallying Anthem
         - Ray of Frost
         - Read Aura
         - Read the Air
         - Rousing Splash
         - Shield
+        - Song of Strength
         - Stabilize
         - Tailwind
         - Take Root
         - Tangle Vine
+        - Tenebrous Freedom
         - Warp Step
         - Weapon Surge
         - Wooden Fists
     - 2nd Rank
+        - Animal Form
         - Darkvision
+        - Mirror Image
+        - Web
     - 3rd Rank
         - Angelic Wings
         - Deep Sight
+        - Haste
         - Heroism
+        - Tiny Wings
     - 4th Rank
+        - Commune with Corazal
         - Darkened Sight
         - Painful Vibrations
         - Traveler's Transit

@@ -1,70 +1,82 @@
 [
     {
-        "slug": "oras",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.5uQoTXSUuoJv1VMt"
-    },
-    {
-        "slug": "meyel",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.8KdiTOuKttm4njGx"
-    },
-    {
-        "slug": "talavet",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.CYUkMkhXSnZPLLhr"
-    },
-    {
-        "slug": "song-of-silence",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.FEAa2RKdETHhuwnL"
-    },
-    {
         "slug": "battle-saints",
         "uuid": "Compendium.sf2e-anachronism.deities.Item.MPol496nDguPTmCU"
     },
     {
-        "slug": "eloritu",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.N1eCNDynvJFIl154"
-    },
-    {
-        "slug": "triune",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.OSQPUVZrtxJUisPa"
-    },
-    {
-        "slug": "zon-shelyn",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.P8SXe1RC7PTR2384"
-    },
-    {
-        "slug": "ibra",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.VIrT7AMlWHNOlgPs"
-    },
-    {
-        "slug": "yaraesa",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.YiV6Wd2OxCOxy00A"
-    },
-    {
-        "slug": "the-cycle",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.ZiHWMKZk7bgwG8yC"
+        "slug": "cavrabon",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.aRDvLFdJKLqax22f"
     },
     {
         "slug": "damoritosh",
         "uuid": "Compendium.sf2e-anachronism.deities.Item.fjisjygyebkfu9pN"
     },
     {
-        "slug": "the-newborn",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.frkwaiKRQnE8s5QQ"
+        "slug": "deities",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.LVRXa990c8jTCYNh"
+    },
+    {
+        "slug": "eloritu",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.N1eCNDynvJFIl154"
+    },
+    {
+        "slug": "faiths-and-philosophies",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.ZWoqel73ThyF2kP4"
     },
     {
         "slug": "hylax",
         "uuid": "Compendium.sf2e-anachronism.deities.Item.fyVrRIME5ruQ61S9"
     },
     {
-        "slug": "weydan",
-        "uuid": "Compendium.sf2e-anachronism.deities.Item.hrqNoz1QiA6z9LMV"
+        "slug": "ibra",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.VIrT7AMlWHNOlgPs"
     },
     {
         "slug": "lambatuin",
         "uuid": "Compendium.sf2e-anachronism.deities.Item.o9dgag7sAiFUnN9I"
     },
     {
+        "slug": "meyel",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.8KdiTOuKttm4njGx"
+    },
+    {
+        "slug": "oras",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.5uQoTXSUuoJv1VMt"
+    },
+    {
         "slug": "singularitism",
         "uuid": "Compendium.sf2e-anachronism.deities.Item.uGKTEdsaAafTHu7C"
+    },
+    {
+        "slug": "song-of-silence",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.FEAa2RKdETHhuwnL"
+    },
+    {
+        "slug": "talavet",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.CYUkMkhXSnZPLLhr"
+    },
+    {
+        "slug": "the-cycle",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.ZiHWMKZk7bgwG8yC"
+    },
+    {
+        "slug": "the-newborn",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.frkwaiKRQnE8s5QQ"
+    },
+    {
+        "slug": "triune",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.OSQPUVZrtxJUisPa"
+    },
+    {
+        "slug": "weydan",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.hrqNoz1QiA6z9LMV"
+    },
+    {
+        "slug": "yaraesa",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.YiV6Wd2OxCOxy00A"
+    },
+    {
+        "slug": "zon-shelyn",
+        "uuid": "Compendium.sf2e-anachronism.deities.Item.P8SXe1RC7PTR2384"
     }
 ]

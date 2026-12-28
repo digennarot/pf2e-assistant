@@ -1,1270 +1,1630 @@
 [
     {
-        "slug": "elytron-surki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0Anj61DzUimJ1uMS"
-    },
-    {
-        "slug": "dog-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0B0M6CUnVDkeznRv"
-    },
-    {
-        "slug": "warden-human-bb",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0Iv6LfT3UEt8taj5"
-    },
-    {
-        "slug": "spellkeeper-shisk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0TFf82gcfxXG9A54"
-    },
-    {
-        "slug": "warrenbred-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0vaeOoECfVD5EGbq"
-    },
-    {
-        "slug": "climbing-animal",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.13vilUcBjqMV2gxP"
-    },
-    {
-        "slug": "budding-speaker-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1FmcZqnmDm8H0DRB"
-    },
-    {
-        "slug": "arctic-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1dYDucCIaZpCJqBc"
-    },
-    {
-        "slug": "hunting-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1lv7RMp7t5iqeUFT"
-    },
-    {
-        "slug": "nephilim",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1oLMOmLpurfWTTff"
-    },
-    {
-        "slug": "kaleidoscopic-athamaru",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1w4npGmPzgdZw3Na"
-    },
-    {
-        "slug": "whisper-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1wVDYY9Wue0G5R9Q"
-    },
-    {
-        "slug": "littlehorn-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.23MEmXuyw75jiGKq"
-    },
-    {
-        "slug": "ponygait-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2GmWdSNbH4yx9pzY"
-    },
-    {
-        "slug": "thickskin-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2QLKvmCimT9ai0Bi"
-    },
-    {
-        "slug": "cactus-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2cii5ZkBsJ4DYdd2"
-    },
-    {
-        "slug": "dogtooth-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2hLDilS6qbjHxgVS"
-    },
-    {
-        "slug": "venomshield-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2jsWmnKtidCTpaQV"
-    },
-    {
-        "slug": "hunter-automaton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2kMltxs2rmxRSxfV"
-    },
-    {
-        "slug": "snaptongue-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2kSzKDtwbcILZTIe"
-    },
-    {
-        "slug": "charhide-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.32oX6hHUY6K8N70Q"
-    },
-    {
-        "slug": "cavernstalker-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.35k2aujXYvqUCSS1"
-    },
-    {
-        "slug": "liminal-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.3F5ffk7cmnrBhPcT"
-    },
-    {
-        "slug": "mottle-coat-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.3aKeX3q9hRdxgP1J"
-    },
-    {
-        "slug": "coral-athamaru",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.4BczMv4EnLcgrEJE"
-    },
-    {
-        "slug": "sailfish-merfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.4BiGekRGfBRC7DoI"
-    },
-    {
-        "slug": "caveclimber-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5A1wMPdzN1OWE4cY"
-    },
-    {
-        "slug": "forge-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5CqsBKCZuGON53Hk"
-    },
-    {
-        "slug": "kanchil",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5WkhF3JYISElgMLL"
-    },
-    {
-        "slug": "shadow-of-the-sailor",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5apoJtHGL0lIz1cz"
-    },
-    {
-        "slug": "steadfast-tanuki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5gqcEsJ4gkE6W5jj"
-    },
-    {
-        "slug": "farsight-goloma",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6JKdAZGa8odFzleS"
-    },
-    {
-        "slug": "thorned-rose",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6KhxY5ArGFhLF7r1"
-    },
-    {
-        "slug": "winter-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6dMd4JG0ndrObEUj"
-    },
-    {
         "slug": "abyssal-merfolk",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.6egx1zhQx2s6BEa1"
-    },
-    {
-        "slug": "full-moon-sarangay",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6gK4A6dtN4LCpCXS"
-    },
-    {
-        "slug": "frilled-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6rIIsZg3tOyIU3g3"
-    },
-    {
-        "slug": "sandstrider-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6xxXtgj3fcCi53lt"
-    },
-    {
-        "slug": "inured-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7ZDCShtRg5QZggrU"
     },
     {
         "slug": "adaptive-anadi",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.7gGcpQMqnZhBDZLI"
     },
     {
-        "slug": "stuffed-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7kHg780SAsu2FNfP"
-    },
-    {
-        "slug": "snow-rat",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7lFPhRMAFXQsXUP2"
-    },
-    {
-        "slug": "stormtossed-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7vHLPleFpSqKAjWG"
-    },
-    {
-        "slug": "mistbreath-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7wdeVadvchdM0aPK"
-    },
-    {
-        "slug": "oathkeeper-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.85tRKGZUTFa6pKpG"
-    },
-    {
-        "slug": "riverside-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.87Eej7uEvTxXeli7"
-    },
-    {
-        "slug": "fungus-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.87h0jepQuzIbN7jN"
-    },
-    {
-        "slug": "badlands-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8Gsa8KFsHizEwSHU"
-    },
-    {
-        "slug": "kijimuna-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8Uw1E3L2Mgo6PxwB"
-    },
-    {
-        "slug": "house-drake",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8oqAuez98yqAgteo"
-    },
-    {
-        "slug": "tailed-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8wGUh9RsMUamOKjh"
-    },
-    {
-        "slug": "hungerseed",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9FlpW1nSczH8f85v"
-    },
-    {
-        "slug": "spined-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9Iu1gFEuvVz9zaYU"
-    },
-    {
-        "slug": "nightglider-strix",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9mS8EGLlGUOzSAzP"
-    },
-    {
-        "slug": "trogloshi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AVZJI5wP2X5o0LL3"
-    },
-    {
-        "slug": "deny-the-firstborn-pursuit",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AWLcCe69nzxZzWQc"
-    },
-    {
-        "slug": "sweetbreath-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.B89BCo6LtI3SJq54"
-    },
-    {
-        "slug": "breaker-surki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BDBzVaZx3GfZXs5b"
-    },
-    {
-        "slug": "steelskin-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BFOsMnWfXL1oaWkY"
-    },
-    {
-        "slug": "waxing-moon-sarangay",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BHiOV3ETYSv6k7kF"
-    },
-    {
-        "slug": "keen-venom-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BhbwjTFw2V67XF35"
-    },
-    {
-        "slug": "polyglot-android",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BjuZKA7lzFSjKbif"
-    },
-    {
-        "slug": "ragdyan-vanara",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.By1y7HCfVPgX2GmI"
-    },
-    {
-        "slug": "mutated-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CCwTBSNTw0caN1jd"
-    },
-    {
-        "slug": "ancient-ash",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CMf0qluB0LXWReew"
-    },
-    {
-        "slug": "root-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CZx9HMmoOwcpkLY8"
-    },
-    {
-        "slug": "quilled-athamaru",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CkrTRdLfDDDUOCqP"
-    },
-    {
-        "slug": "bandaagee-vanara",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ClshvrjvBTMm3INX"
-    },
-    {
-        "slug": "shimmertongue-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Cmj0pI0GPHl7kBUB"
-    },
-    {
-        "slug": "athamasi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CnCFZfuKzAYqy61e"
-    },
-    {
-        "slug": "chrysanthemum-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CpjsxaXYjlkCI5nc"
-    },
-    {
-        "slug": "lethoci",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Csezts78L4FMaskB"
-    },
-    {
-        "slug": "windup-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Cv7BOjuziOQ0PO9r"
-    },
-    {
-        "slug": "runtboss-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CzOHITB2ihLGqMuJ"
-    },
-    {
-        "slug": "fey-touched-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.D3hTAqgwSank8OyO"
-    },
-    {
-        "slug": "carcharodon-merfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DNynADD4xhwTAiE5"
-    },
-    {
-        "slug": "oracular-samsaran",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DR6okTFLHi3MYbzK"
-    },
-    {
-        "slug": "treedweller-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EEvA4uj8h3zDiAfP"
-    },
-    {
-        "slug": "homing-drake",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EG0zqAipDIMGBAKz"
-    },
-    {
-        "slug": "toy-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EHDYVhJcZ9uPUjfZ"
-    },
-    {
-        "slug": "changeling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EKY9v7SF1hVsUdbH"
-    },
-    {
-        "slug": "rite-of-light",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EoWwvDdoMqN5x0c9"
-    },
-    {
-        "slug": "gutsy-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Eq42wZ5OTweJLnLU"
-    },
-    {
-        "slug": "xyloshi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.FLWUYM2XxYwnIDQf"
-    },
-    {
-        "slug": "lorekeeper-shisk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Fgysc0A1pFQE8PMA"
-    },
-    {
-        "slug": "peachchild-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G5U7zxwxDmERm3EY"
-    },
-    {
-        "slug": "heavenscribe-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G61eBHmsQaPM4Xge"
-    },
-    {
-        "slug": "sylph",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G8jfMayPv4vZvAVr"
-    },
-    {
-        "slug": "jinxed-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G9Gwfi8ZIva52uGp"
-    },
-    {
-        "slug": "beastkin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GAn2cdhBE9Bqa85s"
-    },
-    {
-        "slug": "talos",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Ga7UEU186pjq7LBD"
-    },
-    {
-        "slug": "river-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GlejQr3rBh3sn8sL"
-    },
-    {
-        "slug": "undine",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Gmk7oNITvMVBy78Z"
-    },
-    {
-        "slug": "rite-of-invocation",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GpnHIonrLN8TFZci"
-    },
-    {
-        "slug": "shadow-of-the-courtier",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GvtOzLp4kIuYfx1R"
-    },
-    {
-        "slug": "new-moon-sarangay",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.H2mbY3aypl6ikaSR"
-    },
-    {
-        "slug": "roaming-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HAo0S8ysFipf6S2B"
-    },
-    {
-        "slug": "benthic-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HFHSh2RWuxa4GhhQ"
-    },
-    {
-        "slug": "jungle-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HpqQ5VQ0w4HqYgVC"
-    },
-    {
-        "slug": "celestial-envoy-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.IFg2tqmAFFnU8UNU"
-    },
-    {
-        "slug": "oread",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ITgkqfnAOJCbcIys"
-    },
-    {
-        "slug": "mountaineer-samsaran",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.IZqIVO1IOK3fAp30"
-    },
-    {
-        "slug": "born-of-celestial",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Iaq8C3bbC9EzZhBJ"
-    },
-    {
-        "slug": "half-moon-sarangay",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ImdAt4Ma9GfaNuZW"
-    },
-    {
-        "slug": "mage-automaton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.J0eAmntxXywr9sGt"
-    },
-    {
-        "slug": "cave-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.JW45oQRHaqthjmIx"
-    },
-    {
-        "slug": "ghost-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Je15UGsLWYaaGJSW"
-    },
-    {
-        "slug": "virtuous-tanuki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.JtrZ2TcPXP1uIcmd"
-    },
-    {
-        "slug": "weaver-jotunborn",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.K0NerdkFnce9KeHw"
-    },
-    {
-        "slug": "warmarch-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.K124fCpU03SJvmeP"
-    },
-    {
-        "slug": "plane-hopper-jotunborn",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KDs97OkCmEYTLUp9"
-    },
-    {
-        "slug": "frightful-goloma",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KJ2dSDXP9d5hJHzd"
-    },
-    {
-        "slug": "wintertouched-human",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KO33MNyY9VqNQmbZ"
-    },
-    {
-        "slug": "pine-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KaokXdiE3ewXprdL"
-    },
-    {
-        "slug": "pixie",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KbG2BZ3Sbr3xU1sW"
-    },
-    {
-        "slug": "stronggut-shisk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KcozzlkFAqShDEzo"
-    },
-    {
-        "slug": "lahkgyan-vanara",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Kq3k1Z6IWGVsLrmg"
-    },
-    {
-        "slug": "ascetic-tanuki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.L6FwEsrOK3Xno7qM"
-    },
-    {
-        "slug": "fruit-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.L6zfGzLMDLHbZ7VV"
-    },
-    {
-        "slug": "luminous-sprite",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LU4i3qXtyzeTGWZQ"
-    },
-    {
-        "slug": "titan-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LlUEmCDOLSZaGOyI"
-    },
-    {
-        "slug": "observant-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Lp7ywxabmm88Gei6"
-    },
-    {
-        "slug": "waning-moon-sarangay",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MNeg7vI854rB6fmz"
-    },
-    {
-        "slug": "laborer-android",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MQx7miBXUmOHycqJ"
-    },
-    {
-        "slug": "hold-scarred-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MTTU2t7x6TjvUDnE"
-    },
-    {
-        "slug": "predator-strix",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MUujYQYWg6PNVaaN"
-    },
-    {
-        "slug": "elemental-heart-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MeMAAtUlZmFgKSMF"
-    },
-    {
-        "slug": "thickcoat-shoony",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MhXHEh7utEfxBwmc"
-    },
-    {
-        "slug": "hillock-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Mj7uHxxVkRUlOFwJ"
-    },
-    {
-        "slug": "impersonator-android",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Mmezbef0c1fbJaVV"
-    },
-    {
-        "slug": "sanctuary-samsaran",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MoeWxhJEtteD3v9z"
-    },
-    {
-        "slug": "murkeyed-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MtH5bq0MhaMQbJEL"
-    },
-    {
         "slug": "aiuvarin",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.N36ZR4lh9eCazDaN"
-    },
-    {
-        "slug": "healer-samsaran",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NK88lPzi3SDAT8w5"
-    },
-    {
-        "slug": "sage-jotunborn",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NUUWs7jFwsIPmx3p"
-    },
-    {
-        "slug": "dark-fields-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NWbdAN5gDse0ad7C"
-    },
-    {
-        "slug": "sharp-eared-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NWsZ0cIeghyzk9bU"
-    },
-    {
-        "slug": "ancient-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Nd9hdX8rdYyRozw8"
-    },
-    {
-        "slug": "cavern-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NfIAGatB1KIzt8G7"
-    },
-    {
-        "slug": "venom-resistant-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OBxrlZKg0IC5n238"
-    },
-    {
-        "slug": "bakuwa-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OIW3UYrdaWLwUZCh"
-    },
-    {
-        "slug": "pelagic-merfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OOkgTzDU4mBvV98Z"
-    },
-    {
-        "slug": "cliffscale-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OoUqJJB77VfWbWRM"
-    },
-    {
-        "slug": "discarded-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OtqOC3ElpF444qMe"
-    },
-    {
-        "slug": "dragonscaled-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.P8BP1un5BTrwXoBy"
-    },
-    {
-        "slug": "sturdy-skeleton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.P8Rl3dUsq8AzXLHC"
-    },
-    {
-        "slug": "cataphract-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PQuJEYI0UFl8W7fH"
-    },
-    {
-        "slug": "old-blood-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PbXqlzRdQbKLQx1R"
-    },
-    {
-        "slug": "liminal-fetchling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PwxbD5VSJ0Yroqvp"
-    },
-    {
-        "slug": "reef-merfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Q5NrFWKDMCoVn9qR"
-    },
-    {
-        "slug": "flying-animal",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.QZv2taQQAdeR8Vmg"
-    },
-    {
-        "slug": "tidepool-dragonet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Qr1foFh24dkTqe1s"
-    },
-    {
-        "slug": "suli",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RKz7Z5pefXKiv9JE"
-    },
-    {
-        "slug": "born-of-elements",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RXn2y7QVHVB0XHr8"
-    },
-    {
-        "slug": "fodder-skeleton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RZHr0olieS6YdYE9"
-    },
-    {
-        "slug": "warrior-android",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RuQSx0QsirIKxwKY"
-    },
-    {
-        "slug": "shoreline-strix",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RxNBBMFZwPA3Vlg3"
-    },
-    {
-        "slug": "pearl-dragonet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Rz0hZM6CFvX5LnXg"
-    },
-    {
-        "slug": "tactile-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.S1062No0sYH35AhN"
-    },
-    {
-        "slug": "mightyfall-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SPcTcZgUMy5J4kzs"
-    },
-    {
-        "slug": "palace-echoes-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SienSObWb4deLQig"
-    },
-    {
-        "slug": "great-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SqEcb1c3yeoJMxm0"
-    },
-    {
-        "slug": "naari",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Svk2CHwvurK1QQhD"
-    },
-    {
-        "slug": "flexible-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TDc9MXLXkgEFoKdD"
-    },
-    {
-        "slug": "woodstalker-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TQFE10VFvh9wb8zb"
-    },
-    {
-        "slug": "dijiang",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TXBsQbzDg1AjJnop"
-    },
-    {
-        "slug": "melixie",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TYvzNoL5ldmB5F76"
-    },
-    {
-        "slug": "unbreakable-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ULj56ZoW7dWdnBvu"
-    },
-    {
-        "slug": "strong-blooded-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.UV2sABrTC5teOXTE"
-    },
-    {
-        "slug": "dhampir",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.UaD5VDoFlILEmbyz"
-    },
-    {
-        "slug": "resolute-fetchling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VAo6NnrCEAAOUSkc"
-    },
-    {
-        "slug": "shadow-of-the-smith",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VHln8G1GNaSzNNHq"
-    },
-    {
-        "slug": "spellhorn-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VRyX00OuPGsJSurM"
-    },
-    {
-        "slug": "rock-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VSyOvtgJ1ZNpIVgC"
-    },
-    {
-        "slug": "death-warden-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VTtXwBxrfRUXSL38"
-    },
-    {
-        "slug": "unseen-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VYfpTUuXJM3iBOz0"
-    },
-    {
-        "slug": "artisan-android",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VgL18yU7pysdoZZG"
-    },
-    {
-        "slug": "vivacious-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ViKRoVgog172r163"
-    },
-    {
-        "slug": "enchanting-lily",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VqgrYMaAwnNjT9Mn"
-    },
-    {
-        "slug": "grave-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VvEAFoxuddYNBmNc"
-    },
-    {
-        "slug": "wavediver-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WEzgrxBRFBGdj8Hx"
-    },
-    {
-        "slug": "strongjaw-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WaCn0mcivFv1omNK"
-    },
-    {
-        "slug": "respite-of-loam-and-leaf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WczVM4KQq7xybsPZ"
-    },
-    {
-        "slug": "earthly-wilds-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Wk4HyaZtC1j221i1"
-    },
-    {
-        "slug": "spindly-anadi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WxcbLvufI6JBpLt0"
-    },
-    {
-        "slug": "lantern-surki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Wyw1tkO0e199Wm8o"
-    },
-    {
-        "slug": "ironhoof-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.XQp3uReCgoXS8hCJ"
-    },
-    {
-        "slug": "chameleon-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.XeXWsvcWU3Zaj5WC"
-    },
-    {
-        "slug": "fey-dragonet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Y1cG8cw4qoHR145y"
-    },
-    {
-        "slug": "deny-the-traitors-rebirth",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YoDvQ5fvpbgcoG3V"
-    },
-    {
-        "slug": "tunnelflood-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZW8GX14n3ZGievK1"
-    },
-    {
-        "slug": "duskwalker",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZZKZkeSP5TuT62IA"
-    },
-    {
-        "slug": "razortooth-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.a6F2WjYU8D0suT8T"
-    },
-    {
-        "slug": "respite-of-cloudless-paths",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.aPqNdvtKHv4amLcO"
-    },
-    {
-        "slug": "ghost-bull-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bHgGh3vtXL7fkhIy"
-    },
-    {
-        "slug": "strong-oak",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bKr34Uvxc2XClr9q"
-    },
-    {
-        "slug": "clawed-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bLhIBwqdjTiVJ5qm"
-    },
-    {
-        "slug": "poisonhide-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bmA9JK06rnOKpNLr"
-    },
-    {
-        "slug": "running-animal",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bsXA1l5mxNnmBh5M"
-    },
-    {
-        "slug": "born-of-animal",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.buGlGWcCrdNxfCr4"
-    },
-    {
-        "slug": "twilight-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cCy8vsZENlwiAyZ6"
-    },
-    {
-        "slug": "whipfang-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cDElVLonQvUK3vVk"
-    },
-    {
-        "slug": "tsukumogami-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cKgxEWnRVazFPi3M"
-    },
-    {
-        "slug": "dragonblood",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cbbXIV4QBred4lM5"
-    },
-    {
-        "slug": "insightful-goloma",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cnbwtbDmlD0KoLqY"
-    },
-    {
-        "slug": "snaring-anadi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cwOUw7kofcAiY01I"
-    },
-    {
-        "slug": "umbral-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.d0bNxgGqvaCkFlhN"
-    },
-    {
-        "slug": "battle-trained-human-bb",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.d7NC4C19AgkspQQg"
-    },
-    {
-        "slug": "wetlander-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dJeiekfqGQ8dkwsO"
-    },
-    {
-        "slug": "leaf-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dQqurQys37aJYb26"
-    },
-    {
-        "slug": "polychromatic-anadi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.daaXga11ov9YQVNq"
-    },
-    {
-        "slug": "elementheart-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dbj1cbkYeAAdkDSM"
-    },
-    {
-        "slug": "rainfall-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dwKCwwtWetvPmJks"
-    },
-    {
-        "slug": "wilderness-samsaran",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.e4FaENGKRD3fxZeJ"
-    },
-    {
-        "slug": "makari-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.e6ykfotynKPzR2PT"
-    },
-    {
-        "slug": "sewer-rat",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.eFsD7W6hnK33jlDQ"
-    },
-    {
-        "slug": "forge-blessed-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.erZPj5701KiVAqoi"
-    },
-    {
-        "slug": "wellspring-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.etkuQkjkNLPLnjkA"
-    },
-    {
-        "slug": "vine-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.evXJISqyhl3fHE9u"
-    },
-    {
-        "slug": "songbird-strix",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fWT7Mo2vFC10H4Wq"
-    },
-    {
-        "slug": "rite-of-knowing",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.faLb2rczsrxAuOTt"
-    },
-    {
-        "slug": "shadow-of-the-wanderer",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fcsYmaIfMR9iXv06"
-    },
-    {
-        "slug": "jinxed-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.g4FRxyuHndZu4KTo"
-    },
-    {
-        "slug": "reflection",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gKLTlzAVapXTQ86V"
-    },
-    {
-        "slug": "snow-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gQyPU441J3rGt8mD"
-    },
-    {
-        "slug": "dokkaebi-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gf2CfXocpIQgRsCY"
-    },
-    {
-        "slug": "grig",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gfXSF1TafBAmZo2u"
-    },
-    {
-        "slug": "irongut-goblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gyoN45SVfRZwHMkk"
-    },
-    {
-        "slug": "nyktera",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.h2VKMYAlUIFAAXVG"
-    },
-    {
-        "slug": "nine-lives-catfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hOPOyyt7qZXYYCOU"
-    },
-    {
-        "slug": "seaweed-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hTl3uc6y1kTuo9ac"
-    },
-    {
-        "slug": "courageous-tanuki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hqh4zKHYBtDE26g8"
-    },
-    {
-        "slug": "winter-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hwRWx3hWx8ahBdz0"
-    },
-    {
-        "slug": "surgewise-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hzW7VoRDYsKJB8ku"
-    },
-    {
-        "slug": "sacred-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.iOREr80Q0SsvPP8B"
-    },
-    {
-        "slug": "created-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.iY2CCqoMc2bRdoas"
-    },
-    {
-        "slug": "nomadic-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.idGDjqi1q3Ft8bAZ"
-    },
-    {
-        "slug": "shifting-skeleton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.idJ2lSKEmmwqG5eT"
-    },
-    {
-        "slug": "lotus-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ievKYUc53q0mroGp"
-    },
-    {
-        "slug": "elfbane-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ikNJZRxUjcRLisO6"
-    },
-    {
-        "slug": "fishseeker-shoony",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.isJhIPhT4MsjJvoq"
-    },
-    {
-        "slug": "scavenger-strix",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.j0R1SyJP8k4G2Hkn"
-    },
-    {
-        "slug": "sharpshooter-automaton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.j1nzBc9Pui7vsJ9o"
-    },
-    {
-        "slug": "ardande",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jAX7yavR4lNKwDK8"
-    },
-    {
-        "slug": "seer-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jEtVesbqYcWGbBYk"
-    },
-    {
-        "slug": "glacier-cavern-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jP9ORt0jgY5VHyD3"
-    },
-    {
-        "slug": "deep-fetchling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.k4AU5tjtngDOIqrB"
-    },
-    {
-        "slug": "wisp-fetchling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHHcvJBJNiPJTuna"
-    },
-    {
-        "slug": "frozen-wind-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHT9dFJt5yTjeYoB"
-    },
-    {
-        "slug": "born-of-item",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHvlHDq5hs2JDG0Y"
-    },
-    {
-        "slug": "anvil-dwarf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kRDsVbhdBVeSlpBa"
-    },
-    {
-        "slug": "venomous-anadi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kTlJqhC7ZSE8P8lu"
-    },
-    {
-        "slug": "witch-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kXp8qRh5AgtD4Izi"
-    },
-    {
-        "slug": "desert-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kiKxnKd7Dfegk9dM"
-    },
-    {
-        "slug": "gandharva",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.lBSO9RuEUv2P4rnp"
-    },
-    {
-        "slug": "stonestep-shisk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.lDT5h3f5GXRj42Ir"
-    },
-    {
-        "slug": "keeper-jotunborn",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.m4kFMTu2sOSWgnAU"
-    },
-    {
-        "slug": "venomtail-kobold",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.m9rrlchS10xHFA2G"
-    },
-    {
-        "slug": "empty-sky-kitsune",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mBH1L01kYmB8EL56"
-    },
-    {
-        "slug": "slabsoul-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mPVEc7hFZQhv0gqJ"
-    },
-    {
-        "slug": "compact-skeleton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mZqaKQkvadBbNubM"
-    },
-    {
-        "slug": "paddler-shoony",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mnhpCk9dIwMuFegM"
-    },
-    {
-        "slug": "technological-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.n2DKA0OQQcfvZRly"
-    },
-    {
-        "slug": "smokeworker-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.n2eJEjA8pnOMiuCm"
-    },
-    {
-        "slug": "wajaghand-vanara",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nUCRd8tmz3C6LM0T"
-    },
-    {
-        "slug": "woodland-elf",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nW1gi13E62Feto2w"
-    },
-    {
-        "slug": "battle-ready-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nXQxlmjH24Eb8h2Q"
-    },
-    {
-        "slug": "swimming-animal",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nlhVoQDfLKYM3j1l"
-    },
-    {
-        "slug": "scalekeeper-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ohOJHeFenX97sBHf"
-    },
-    {
-        "slug": "nascent",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.pJ395g22dKNoufIK"
-    },
-    {
-        "slug": "winter-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.pZ1u2ScWrBXSaAqQ"
-    },
-    {
-        "slug": "mountainkeeper-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ptpK6H1rM4Bu3ry4"
-    },
-    {
-        "slug": "rite-of-reinforcement",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.q2omqJ9t0skGTYki"
-    },
-    {
-        "slug": "respite-of-a-thousand-roofs",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.q7b4yu3Nty0jZLOi"
-    },
-    {
-        "slug": "hardshell-surki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qKn9k3TQt0gsOLn7"
-    },
-    {
-        "slug": "taloned-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qM566kCXljkOpocA"
-    },
-    {
-        "slug": "thalassic-azarketi",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qbWaybAX1LK7kUyY"
-    },
-    {
-        "slug": "deny-lady-nanbyos-charity",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qeFCDRSgFRR2ElWK"
     },
     {
         "slug": "ambitious-human",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.qiYOFL32pzWFJcDG"
     },
     {
-        "slug": "stickytoe-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rFdVYKtHsZzRCsSd"
+        "slug": "anadi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1nhgH7eUL9FK6Ofz"
     },
     {
-        "slug": "skyborn-tengu",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rKV11HWREwjjMIum"
-    },
-    {
-        "slug": "shortshanks-hobgoblin",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rQJBtQ9uKUzK9ktK"
-    },
-    {
-        "slug": "stoutheart-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.raDHBXYpc2MvWWgh"
-    },
-    {
-        "slug": "cloudleaper-lizardfolk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.sEnMG5zbnXdJvVPz"
-    },
-    {
-        "slug": "vigilant-goloma",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.sGzhnQpgWErX1bmx"
-    },
-    {
-        "slug": "warrior-jotunborn",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.t9HOJelfwDo3RBii"
-    },
-    {
-        "slug": "dromaar",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tLd8Qg82AwEbbmgX"
-    },
-    {
-        "slug": "sensate-gnome",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tXC5Gwn9D5x0ouJh"
-    },
-    {
-        "slug": "stalker-minotaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tYrb9KOv1etjE5wK"
-    },
-    {
-        "slug": "shadow-rat",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tarfuEXmi0E0Enfy"
-    },
-    {
-        "slug": "hooded-nagaji",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tf3edMCyS15GhFPx"
-    },
-    {
-        "slug": "desert-rat",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.twayjFuXbsvyHUwy"
-    },
-    {
-        "slug": "even-tempered-tanuki",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.uAo0wK1JL9kePcZb"
-    },
-    {
-        "slug": "ant-kholo",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.udMXXjFirjARYr4p"
-    },
-    {
-        "slug": "shapewrought-fleshwarp",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.uxtcKTkD62SmrUoh"
-    },
-    {
-        "slug": "quillcoat-shisk",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vDEfNzjLpGJU54cz"
-    },
-    {
-        "slug": "prismatic-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vrU3lmDO7FYzmuQc"
-    },
-    {
-        "slug": "wishborn-poppet",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.w5801ArZQCU8IXnU"
-    },
-    {
-        "slug": "monstrous-skeleton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wB8xiQB4RDbzOOvR"
-    },
-    {
-        "slug": "bright-fetchling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wHO5luJMODbDLXNi"
-    },
-    {
-        "slug": "gourd-leshy",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wNnsjird4OQe0s6p"
-    },
-    {
-        "slug": "deep-orc",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wn4EbYk1QN3tyFhh"
-    },
-    {
-        "slug": "leungli",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wxQwFQGsg6yDiMmN"
-    },
-    {
-        "slug": "vicious-goloma",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.x5S4MNQ0aqUmgHcC"
-    },
-    {
-        "slug": "windweb-tripkee",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xaTTN5anLEBzWCzv"
-    },
-    {
-        "slug": "wildwood-halfling",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xtRIYizCjLg9qe1Z"
-    },
-    {
-        "slug": "warrior-automaton",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.y24ykEUfpIu5Gp6D"
-    },
-    {
-        "slug": "born-of-vegetation",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.y87jU1yU8Plz4Yhq"
-    },
-    {
-        "slug": "hopeful-athamaru",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yEQSw61sNRvgPy4T"
+        "slug": "ancient-ash",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CMf0qluB0LXWReew"
     },
     {
         "slug": "ancient-blooded-dwarf",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.yL6944LrPo2HNdEJ"
     },
     {
-        "slug": "rite-of-passage",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yVtcyAbLmWCIHHZi"
-    },
-    {
-        "slug": "elusive-vishkanya",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ywNXVLZtwrAStyh1"
-    },
-    {
-        "slug": "shadow-of-the-hermit",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yxZtNE87im9yZFXk"
-    },
-    {
-        "slug": "fleetwind-centaur",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.z16zRyLCeTXan0Ae"
-    },
-    {
-        "slug": "bloodhound-shoony",
-        "uuid": "Compendium.pf2e-anachronism.heritages.Item.z4cvqtpkkAYoFpHa"
+        "slug": "ancient-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Nd9hdX8rdYyRozw8"
     },
     {
         "slug": "ancient-scale-azarketi",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.zPhArF36ZVgLeVUU"
     },
     {
-        "slug": "draxie",
+        "slug": "android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SUr2V7rryBTohlSG"
+    },
+    {
+        "slug": "ant-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.udMXXjFirjARYr4p"
+    },
+    {
+        "slug": "anvil-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kRDsVbhdBVeSlpBa"
+    },
+    {
+        "slug": "aquatic-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5pP2ldUGGixVBkCZ"
+    },
+    {
+        "slug": "arctic-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1dYDucCIaZpCJqBc"
+    },
+    {
+        "slug": "ardande",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jAX7yavR4lNKwDK8"
+    },
+    {
+        "slug": "artisan-android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VgL18yU7pysdoZZG"
+    },
+    {
+        "slug": "ascetic-tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.L6FwEsrOK3Xno7qM"
+    },
+    {
+        "slug": "asterid-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Yphe2BjIrucZcRFq"
+    },
+    {
+        "slug": "athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vFoprY1ySAh4Uldw"
+    },
+    {
+        "slug": "athamasi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CnCFZfuKzAYqy61e"
+    },
+    {
+        "slug": "automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.u2GMb9wLz90dagRz"
+    },
+    {
+        "slug": "awakened-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nguycUZHCFcrt3bf"
+    },
+    {
+        "slug": "azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AUXNbLZvON8MyUD3"
+    },
+    {
+        "slug": "badlands-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8Gsa8KFsHizEwSHU"
+    },
+    {
+        "slug": "bakuwa-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OIW3UYrdaWLwUZCh"
+    },
+    {
+        "slug": "bandaagee-vanara",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ClshvrjvBTMm3INX"
+    },
+    {
+        "slug": "battle-ready-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nXQxlmjH24Eb8h2Q"
+    },
+    {
+        "slug": "battle-trained-human-bb",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.d7NC4C19AgkspQQg"
+    },
+    {
+        "slug": "beastkin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GAn2cdhBE9Bqa85s"
+    },
+    {
+        "slug": "benthic-athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.sLYYvpSWzCWDfAHq"
+    },
+    {
+        "slug": "benthic-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HFHSh2RWuxa4GhhQ"
+    },
+    {
+        "slug": "bloodhound-shoony",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.z4cvqtpkkAYoFpHa"
+    },
+    {
+        "slug": "born-of-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.buGlGWcCrdNxfCr4"
+    },
+    {
+        "slug": "born-of-celestial",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Iaq8C3bbC9EzZhBJ"
+    },
+    {
+        "slug": "born-of-elements",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RXn2y7QVHVB0XHr8"
+    },
+    {
+        "slug": "born-of-item",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHvlHDq5hs2JDG0Y"
+    },
+    {
+        "slug": "born-of-vegetation",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.y87jU1yU8Plz4Yhq"
+    },
+    {
+        "slug": "breaker-surki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BDBzVaZx3GfZXs5b"
+    },
+    {
+        "slug": "bright-fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wHO5luJMODbDLXNi"
+    },
+    {
+        "slug": "budding-speaker-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1FmcZqnmDm8H0DRB"
+    },
+    {
+        "slug": "bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dE9bkYrwpofv66o4"
+    },
+    {
+        "slug": "cactus-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2cii5ZkBsJ4DYdd2"
+    },
+    {
+        "slug": "camouflage-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5GdtQsVHy3cvK6fC"
+    },
+    {
+        "slug": "carcharodon-merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DNynADD4xhwTAiE5"
+    },
+    {
+        "slug": "cataphract-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PQuJEYI0UFl8W7fH"
+    },
+    {
+        "slug": "catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rHnluMPovHqQZC1m"
+    },
+    {
+        "slug": "cave-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.JW45oQRHaqthjmIx"
+    },
+    {
+        "slug": "caveclimber-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5A1wMPdzN1OWE4cY"
+    },
+    {
+        "slug": "cavern-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NfIAGatB1KIzt8G7"
+    },
+    {
+        "slug": "cavernstalker-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.35k2aujXYvqUCSS1"
+    },
+    {
+        "slug": "cecaelia-merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fCaFb3kv6Vob5ByX"
+    },
+    {
+        "slug": "celestial-envoy-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.IFg2tqmAFFnU8UNU"
+    },
+    {
+        "slug": "centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MORwBv0P0zPrX27k"
+    },
+    {
+        "slug": "chameleon-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.XeXWsvcWU3Zaj5WC"
+    },
+    {
+        "slug": "changeling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EKY9v7SF1hVsUdbH"
+    },
+    {
+        "slug": "charhide-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.32oX6hHUY6K8N70Q"
+    },
+    {
+        "slug": "chrysanthemum-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CpjsxaXYjlkCI5nc"
+    },
+    {
+        "slug": "clawed-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bLhIBwqdjTiVJ5qm"
+    },
+    {
+        "slug": "cliffscale-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OoUqJJB77VfWbWRM"
+    },
+    {
+        "slug": "climbing-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.13vilUcBjqMV2gxP"
+    },
+    {
+        "slug": "cloudleaper-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.sEnMG5zbnXdJvVPz"
+    },
+    {
+        "slug": "compact-skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mZqaKQkvadBbNubM"
+    },
+    {
+        "slug": "conrasu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gR7LeZCxEfhx8N1e"
+    },
+    {
+        "slug": "coral-athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.4BczMv4EnLcgrEJE"
+    },
+    {
+        "slug": "courageous-tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hqh4zKHYBtDE26g8"
+    },
+    {
+        "slug": "created-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.iY2CCqoMc2bRdoas"
+    },
+    {
+        "slug": "dark-fields-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NWbdAN5gDse0ad7C"
+    },
+    {
+        "slug": "death-warden-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VTtXwBxrfRUXSL38"
+    },
+    {
+        "slug": "deep-fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.k4AU5tjtngDOIqrB"
+    },
+    {
+        "slug": "deep-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wn4EbYk1QN3tyFhh"
+    },
+    {
+        "slug": "defensive-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.QOm3CGFgvUyEi9Bs"
+    },
+    {
+        "slug": "deny-lady-nanbyos-charity",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qeFCDRSgFRR2ElWK"
+    },
+    {
+        "slug": "deny-the-firstborn-pursuit",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AWLcCe69nzxZzWQc"
+    },
+    {
+        "slug": "deny-the-traitors-rebirth",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YoDvQ5fvpbgcoG3V"
+    },
+    {
+        "slug": "desert-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kiKxnKd7Dfegk9dM"
+    },
+    {
+        "slug": "desert-rat",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.twayjFuXbsvyHUwy"
+    },
+    {
+        "slug": "dhampir",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.UaD5VDoFlILEmbyz"
+    },
+    {
+        "slug": "dijiang",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TXBsQbzDg1AjJnop"
+    },
+    {
+        "slug": "discarded-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OtqOC3ElpF444qMe"
+    },
+    {
+        "slug": "dog-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0B0M6CUnVDkeznRv"
+    },
+    {
+        "slug": "dogtooth-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2hLDilS6qbjHxgVS"
+    },
+    {
+        "slug": "dokkaebi-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gf2CfXocpIQgRsCY"
+    },
+    {
+        "slug": "dragonblood",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cbbXIV4QBred4lM5"
+    },
+    {
+        "slug": "dragonet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7WeCnFHvfttgw2vH"
+    },
+    {
+        "slug": "dragonscaled-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.P8BP1un5BTrwXoBy"
+    },
+    {
+        "slug": "draxie-sprite",
         "uuid": "Compendium.pf2e-anachronism.heritages.Item.zcO93E8gAW1tDYKk"
+    },
+    {
+        "slug": "dreaming-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AWvUlEidhb4B7Elb"
+    },
+    {
+        "slug": "dromaar",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tLd8Qg82AwEbbmgX"
+    },
+    {
+        "slug": "dryad-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Z4CePgqCp9iQTlL9"
+    },
+    {
+        "slug": "duskwalker",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZZKZkeSP5TuT62IA"
+    },
+    {
+        "slug": "dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Z6Ve0qYfgLQLbcOs"
+    },
+    {
+        "slug": "earthly-wilds-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Wk4HyaZtC1j221i1"
+    },
+    {
+        "slug": "echoing-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.QN9yQT3sZMneG979"
+    },
+    {
+        "slug": "elemental-heart-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MeMAAtUlZmFgKSMF"
+    },
+    {
+        "slug": "elementheart-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dbj1cbkYeAAdkDSM"
+    },
+    {
+        "slug": "elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yI3glLXLna5Uq2GR"
+    },
+    {
+        "slug": "elfbane-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ikNJZRxUjcRLisO6"
+    },
+    {
+        "slug": "elusive-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ywNXVLZtwrAStyh1"
+    },
+    {
+        "slug": "elytron-surki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0Anj61DzUimJ1uMS"
+    },
+    {
+        "slug": "empty-sky-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mBH1L01kYmB8EL56"
+    },
+    {
+        "slug": "enchanting-lily",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VqgrYMaAwnNjT9Mn"
+    },
+    {
+        "slug": "even-tempered-tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.uAo0wK1JL9kePcZb"
+    },
+    {
+        "slug": "fadrim",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.pst4AuNz54K9f6mJ"
+    },
+    {
+        "slug": "farsight-goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6JKdAZGa8odFzleS"
+    },
+    {
+        "slug": "faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.iKTSsLvhOQjhObZ2"
+    },
+    {
+        "slug": "fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.oSLm3tiqZDq59ZK5"
+    },
+    {
+        "slug": "fey-dragonet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Y1cG8cw4qoHR145y"
+    },
+    {
+        "slug": "fey-touched-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.D3hTAqgwSank8OyO"
+    },
+    {
+        "slug": "firefly-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LU4i3qXtyzeTGWZQ"
+    },
+    {
+        "slug": "fishseeker-shoony",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.isJhIPhT4MsjJvoq"
+    },
+    {
+        "slug": "fleetwind-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.z16zRyLCeTXan0Ae"
+    },
+    {
+        "slug": "fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.QQZUt7HueTnGqQlB"
+    },
+    {
+        "slug": "flexible-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TDc9MXLXkgEFoKdD"
+    },
+    {
+        "slug": "flying-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.QZv2taQQAdeR8Vmg"
+    },
+    {
+        "slug": "fodder-skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RZHr0olieS6YdYE9"
+    },
+    {
+        "slug": "forge-blessed-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.erZPj5701KiVAqoi"
+    },
+    {
+        "slug": "forge-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5CqsBKCZuGON53Hk"
+    },
+    {
+        "slug": "frightful-goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KJ2dSDXP9d5hJHzd"
+    },
+    {
+        "slug": "frilled-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6rIIsZg3tOyIU3g3"
+    },
+    {
+        "slug": "frozen-wind-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHT9dFJt5yTjeYoB"
+    },
+    {
+        "slug": "fruit-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.L6zfGzLMDLHbZ7VV"
+    },
+    {
+        "slug": "fuath-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xuKHmsjBfSl5dTee"
+    },
+    {
+        "slug": "full-moon-sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6gK4A6dtN4LCpCXS"
+    },
+    {
+        "slug": "fungus-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.87h0jepQuzIbN7jN"
+    },
+    {
+        "slug": "gandharva",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.lBSO9RuEUv2P4rnp"
+    },
+    {
+        "slug": "gazing-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZpnaQ27qdUgd2A9w"
+    },
+    {
+        "slug": "ghoran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZfviFHVOE4QCb5Ow"
+    },
+    {
+        "slug": "ghost-bull-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bHgGh3vtXL7fkhIy"
+    },
+    {
+        "slug": "ghost-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Je15UGsLWYaaGJSW"
+    },
+    {
+        "slug": "glacier-cavern-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jP9ORt0jgY5VHyD3"
+    },
+    {
+        "slug": "gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.m0AVBp1MMQgNQRhn"
+    },
+    {
+        "slug": "goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5LdB5OQeWNrPAk3X"
+    },
+    {
+        "slug": "goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.l6ykje6KzVwUOEcR"
+    },
+    {
+        "slug": "gourd-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wNnsjird4OQe0s6p"
+    },
+    {
+        "slug": "grave-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VvEAFoxuddYNBmNc"
+    },
+    {
+        "slug": "great-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SqEcb1c3yeoJMxm0"
+    },
+    {
+        "slug": "gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xryrrwbLvvgax1nu"
+    },
+    {
+        "slug": "grimple-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vdNrl768E1XuOmxa"
+    },
+    {
+        "slug": "gutsy-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Eq42wZ5OTweJLnLU"
+    },
+    {
+        "slug": "half-moon-sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ImdAt4Ma9GfaNuZW"
+    },
+    {
+        "slug": "halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.08Fzay10gP83ZWp2"
+    },
+    {
+        "slug": "handcrafting-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YxhwFO8hrPeci5JO"
+    },
+    {
+        "slug": "haniver-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ow5YNtdQIzErexl6"
+    },
+    {
+        "slug": "hardshell-surki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qKn9k3TQt0gsOLn7"
+    },
+    {
+        "slug": "healer-samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NK88lPzi3SDAT8w5"
+    },
+    {
+        "slug": "heavenscribe-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G61eBHmsQaPM4Xge"
+    },
+    {
+        "slug": "hesperid-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nHnFp1dYWh2braWB"
+    },
+    {
+        "slug": "hillock-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Mj7uHxxVkRUlOFwJ"
+    },
+    {
+        "slug": "hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DoyS4o4DOl0MXyma"
+    },
+    {
+        "slug": "hold-scarred-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MTTU2t7x6TjvUDnE"
+    },
+    {
+        "slug": "homing-drake",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EG0zqAipDIMGBAKz"
+    },
+    {
+        "slug": "hooded-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tf3edMCyS15GhFPx"
+    },
+    {
+        "slug": "hopeful-athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yEQSw61sNRvgPy4T"
+    },
+    {
+        "slug": "horned-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.y6htNyQZSXRN1nqr"
+    },
+    {
+        "slug": "house-drake",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8oqAuez98yqAgteo"
+    },
+    {
+        "slug": "human",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.O7DVLyyF05fGfpdo"
+    },
+    {
+        "slug": "hungerseed",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9FlpW1nSczH8f85v"
+    },
+    {
+        "slug": "hunter-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2kMltxs2rmxRSxfV"
+    },
+    {
+        "slug": "hunting-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1lv7RMp7t5iqeUFT"
+    },
+    {
+        "slug": "impersonator-android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Mmezbef0c1fbJaVV"
+    },
+    {
+        "slug": "insightful-goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cnbwtbDmlD0KoLqY"
+    },
+    {
+        "slug": "inured-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7ZDCShtRg5QZggrU"
+    },
+    {
+        "slug": "irongut-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gyoN45SVfRZwHMkk"
+    },
+    {
+        "slug": "ironhoof-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.XQp3uReCgoXS8hCJ"
+    },
+    {
+        "slug": "jinkin-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fB2nOKXft64MoVFF"
+    },
+    {
+        "slug": "jinxed-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G9Gwfi8ZIva52uGp"
+    },
+    {
+        "slug": "jinxed-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.g4FRxyuHndZu4KTo"
+    },
+    {
+        "slug": "jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yJnvrcSz6PPOfFs8"
+    },
+    {
+        "slug": "jungle-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HpqQ5VQ0w4HqYgVC"
+    },
+    {
+        "slug": "kaleidoscopic-athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1w4npGmPzgdZw3Na"
+    },
+    {
+        "slug": "kanchil",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5WkhF3JYISElgMLL"
+    },
+    {
+        "slug": "kardan-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.F0CqYaBipvUUy4DR"
+    },
+    {
+        "slug": "kashrishi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rON71aSjcm6feWZS"
+    },
+    {
+        "slug": "kaztili-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.erU5B1hw1O8wvLI1"
+    },
+    {
+        "slug": "keen-venom-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BhbwjTFw2V67XF35"
+    },
+    {
+        "slug": "keeper-jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.m4kFMTu2sOSWgnAU"
+    },
+    {
+        "slug": "kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DdQTPkbUXQDfXSys"
+    },
+    {
+        "slug": "kijimuna-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8Uw1E3L2Mgo6PxwB"
+    },
+    {
+        "slug": "kirakor-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gfXSF1TafBAmZo2u"
+    },
+    {
+        "slug": "kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RQK8iClIsUamNc1W"
+    },
+    {
+        "slug": "koblak-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.H16ph8CHJG0fpyqA"
+    },
+    {
+        "slug": "kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.U6XqIM7a4BC1W4QM"
+    },
+    {
+        "slug": "laborer-android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MQx7miBXUmOHycqJ"
+    },
+    {
+        "slug": "lahkgyan-vanara",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Kq3k1Z6IWGVsLrmg"
+    },
+    {
+        "slug": "lampad-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.lG8KfmsRFrJgdzRp"
+    },
+    {
+        "slug": "lantern-surki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Wyw1tkO0e199Wm8o"
+    },
+    {
+        "slug": "leaf-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dQqurQys37aJYb26"
+    },
+    {
+        "slug": "leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0oBTqNv5obCMbagQ"
+    },
+    {
+        "slug": "lethoci",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Csezts78L4FMaskB"
+    },
+    {
+        "slug": "leungli",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wxQwFQGsg6yDiMmN"
+    },
+    {
+        "slug": "liminal-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.3F5ffk7cmnrBhPcT"
+    },
+    {
+        "slug": "liminal-fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PwxbD5VSJ0Yroqvp"
+    },
+    {
+        "slug": "littlehorn-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.23MEmXuyw75jiGKq"
+    },
+    {
+        "slug": "lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Tz2Pzy7TnDEnUJmH"
+    },
+    {
+        "slug": "lorekeeper-shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Fgysc0A1pFQE8PMA"
+    },
+    {
+        "slug": "lotus-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ievKYUc53q0mroGp"
+    },
+    {
+        "slug": "mage-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.J0eAmntxXywr9sGt"
+    },
+    {
+        "slug": "makari-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.e6ykfotynKPzR2PT"
+    },
+    {
+        "slug": "melixie-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TYvzNoL5ldmB5F76"
+    },
+    {
+        "slug": "merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YJU2hq0o4Pfh0OPw"
+    },
+    {
+        "slug": "mightyfall-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SPcTcZgUMy5J4kzs"
+    },
+    {
+        "slug": "minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Ju1C4OBaEF5fhvGn"
+    },
+    {
+        "slug": "mistbreath-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7wdeVadvchdM0aPK"
+    },
+    {
+        "slug": "mitflit-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.skc2OqEYWJhi0crH"
+    },
+    {
+        "slug": "monstrous-skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.wB8xiQB4RDbzOOvR"
+    },
+    {
+        "slug": "mottle-coat-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.3aKeX3q9hRdxgP1J"
+    },
+    {
+        "slug": "mountaineer-samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.IZqIVO1IOK3fAp30"
+    },
+    {
+        "slug": "mountainkeeper-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ptpK6H1rM4Bu3ry4"
+    },
+    {
+        "slug": "murd-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.b3dubt1Hx0ak6GPZ"
+    },
+    {
+        "slug": "murkeyed-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MtH5bq0MhaMQbJEL"
+    },
+    {
+        "slug": "murxie-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LYSIqsB8HctgfQ51"
+    },
+    {
+        "slug": "mutated-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CCwTBSNTw0caN1jd"
+    },
+    {
+        "slug": "naari",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Svk2CHwvurK1QQhD"
+    },
+    {
+        "slug": "nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SuAV3ir8tYPTFa4w"
+    },
+    {
+        "slug": "naiad-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kwfp0qcjMoUvGFS5"
+    },
+    {
+        "slug": "nascent",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.pJ395g22dKNoufIK"
+    },
+    {
+        "slug": "nephilim",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1oLMOmLpurfWTTff"
+    },
+    {
+        "slug": "new-moon-sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.H2mbY3aypl6ikaSR"
+    },
+    {
+        "slug": "newly-minted-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.B3eATjjSusACHqBR"
+    },
+    {
+        "slug": "nightglider-strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9mS8EGLlGUOzSAzP"
+    },
+    {
+        "slug": "nine-lives-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hOPOyyt7qZXYYCOU"
+    },
+    {
+        "slug": "nomadic-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.idGDjqi1q3Ft8bAZ"
+    },
+    {
+        "slug": "nyktera-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.h2VKMYAlUIFAAXVG"
+    },
+    {
+        "slug": "nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bWE7CsRvRRceBbWy"
+    },
+    {
+        "slug": "oathkeeper-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.85tRKGZUTFa6pKpG"
+    },
+    {
+        "slug": "observant-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Lp7ywxabmm88Gei6"
+    },
+    {
+        "slug": "oceanid-nymph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bPasaOY4Sx8Yr25Q"
+    },
+    {
+        "slug": "old-blood-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.PbXqlzRdQbKLQx1R"
+    },
+    {
+        "slug": "oracular-samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.DR6okTFLHi3MYbzK"
+    },
+    {
+        "slug": "orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LTFGaifgeBxZ0LtD"
+    },
+    {
+        "slug": "oread",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ITgkqfnAOJCbcIys"
+    },
+    {
+        "slug": "paddler-shoony",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mnhpCk9dIwMuFegM"
+    },
+    {
+        "slug": "palace-echoes-kitsune",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.SienSObWb4deLQig"
+    },
+    {
+        "slug": "peachchild-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G5U7zxwxDmERm3EY"
+    },
+    {
+        "slug": "pearl-dragonet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Rz0hZM6CFvX5LnXg"
+    },
+    {
+        "slug": "pelagic-merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OOkgTzDU4mBvV98Z"
+    },
+    {
+        "slug": "pine-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KaokXdiE3ewXprdL"
+    },
+    {
+        "slug": "pixie-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KbG2BZ3Sbr3xU1sW"
+    },
+    {
+        "slug": "plane-hopper-jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KDs97OkCmEYTLUp9"
+    },
+    {
+        "slug": "poisonhide-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bmA9JK06rnOKpNLr"
+    },
+    {
+        "slug": "polychromatic-anadi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.daaXga11ov9YQVNq"
+    },
+    {
+        "slug": "polyglot-android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BjuZKA7lzFSjKbif"
+    },
+    {
+        "slug": "ponygait-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2GmWdSNbH4yx9pzY"
+    },
+    {
+        "slug": "poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vffrEPtm1AQ4oRK4"
+    },
+    {
+        "slug": "prancing-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YnOjIpJ5PE6E9Kut"
+    },
+    {
+        "slug": "predator-strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MUujYQYWg6PNVaaN"
+    },
+    {
+        "slug": "prismatic-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vrU3lmDO7FYzmuQc"
+    },
+    {
+        "slug": "pugwampi-gremlin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EnpHV6C7agguyTRO"
+    },
+    {
+        "slug": "quillcoat-shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.vDEfNzjLpGJU54cz"
+    },
+    {
+        "slug": "quilled-athamaru",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CkrTRdLfDDDUOCqP"
+    },
+    {
+        "slug": "ragdyan-vanara",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.By1y7HCfVPgX2GmI"
+    },
+    {
+        "slug": "rainfall-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dwKCwwtWetvPmJks"
+    },
+    {
+        "slug": "ratfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bB5HzELH07UIY03Z"
+    },
+    {
+        "slug": "razortooth-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.a6F2WjYU8D0suT8T"
+    },
+    {
+        "slug": "reef-merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Q5NrFWKDMCoVn9qR"
+    },
+    {
+        "slug": "reflection",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gKLTlzAVapXTQ86V"
+    },
+    {
+        "slug": "resolute-fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VAo6NnrCEAAOUSkc"
+    },
+    {
+        "slug": "respite-of-a-thousand-roofs",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.q7b4yu3Nty0jZLOi"
+    },
+    {
+        "slug": "respite-of-cloudless-paths",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.aPqNdvtKHv4amLcO"
+    },
+    {
+        "slug": "respite-of-loam-and-leaf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WczVM4KQq7xybsPZ"
+    },
+    {
+        "slug": "rite-of-invocation",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GpnHIonrLN8TFZci"
+    },
+    {
+        "slug": "rite-of-knowing",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.faLb2rczsrxAuOTt"
+    },
+    {
+        "slug": "rite-of-light",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EoWwvDdoMqN5x0c9"
+    },
+    {
+        "slug": "rite-of-passage",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yVtcyAbLmWCIHHZi"
+    },
+    {
+        "slug": "rite-of-reinforcement",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.q2omqJ9t0skGTYki"
+    },
+    {
+        "slug": "river-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GlejQr3rBh3sn8sL"
+    },
+    {
+        "slug": "riverside-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.87Eej7uEvTxXeli7"
+    },
+    {
+        "slug": "roaming-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HAo0S8ysFipf6S2B"
+    },
+    {
+        "slug": "rock-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VSyOvtgJ1ZNpIVgC"
+    },
+    {
+        "slug": "root-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CZx9HMmoOwcpkLY8"
+    },
+    {
+        "slug": "running-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bsXA1l5mxNnmBh5M"
+    },
+    {
+        "slug": "runtboss-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CzOHITB2ihLGqMuJ"
+    },
+    {
+        "slug": "sacred-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.iOREr80Q0SsvPP8B"
+    },
+    {
+        "slug": "sage-jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NUUWs7jFwsIPmx3p"
+    },
+    {
+        "slug": "sailfish-merfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.4BiGekRGfBRC7DoI"
+    },
+    {
+        "slug": "samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rDYWprobOO8Vf18e"
+    },
+    {
+        "slug": "sanctuary-samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MoeWxhJEtteD3v9z"
+    },
+    {
+        "slug": "sandstrider-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6xxXtgj3fcCi53lt"
+    },
+    {
+        "slug": "sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gliBhRgOfcs7bTjE"
+    },
+    {
+        "slug": "scalekeeper-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ohOJHeFenX97sBHf"
+    },
+    {
+        "slug": "scavenger-strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.j0R1SyJP8k4G2Hkn"
+    },
+    {
+        "slug": "seaweed-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hTl3uc6y1kTuo9ac"
+    },
+    {
+        "slug": "seer-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.jEtVesbqYcWGbBYk"
+    },
+    {
+        "slug": "sensate-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tXC5Gwn9D5x0ouJh"
+    },
+    {
+        "slug": "sewer-rat",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.eFsD7W6hnK33jlDQ"
+    },
+    {
+        "slug": "shadow-of-the-courtier",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.GvtOzLp4kIuYfx1R"
+    },
+    {
+        "slug": "shadow-of-the-hermit",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.yxZtNE87im9yZFXk"
+    },
+    {
+        "slug": "shadow-of-the-sailor",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5apoJtHGL0lIz1cz"
+    },
+    {
+        "slug": "shadow-of-the-smith",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VHln8G1GNaSzNNHq"
+    },
+    {
+        "slug": "shadow-of-the-wanderer",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fcsYmaIfMR9iXv06"
+    },
+    {
+        "slug": "shadow-rat",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tarfuEXmi0E0Enfy"
+    },
+    {
+        "slug": "shapewrought-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.uxtcKTkD62SmrUoh"
+    },
+    {
+        "slug": "sharp-eared-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.NWsZ0cIeghyzk9bU"
+    },
+    {
+        "slug": "sharpshooter-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.j1nzBc9Pui7vsJ9o"
+    },
+    {
+        "slug": "shifting-skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.idJ2lSKEmmwqG5eT"
+    },
+    {
+        "slug": "shimmertongue-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Cmj0pI0GPHl7kBUB"
+    },
+    {
+        "slug": "shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.U4xaFAGl5nOlmpCc"
+    },
+    {
+        "slug": "shoony",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2BOnkAZjgqN89Y8f"
+    },
+    {
+        "slug": "shoreline-strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RxNBBMFZwPA3Vlg3"
+    },
+    {
+        "slug": "shortshanks-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rQJBtQ9uKUzK9ktK"
+    },
+    {
+        "slug": "skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.YACufOijY4x2rPUz"
+    },
+    {
+        "slug": "skyborn-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rKV11HWREwjjMIum"
+    },
+    {
+        "slug": "slabsoul-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.mPVEc7hFZQhv0gqJ"
+    },
+    {
+        "slug": "slate-stalker-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rhBw1AlQXCxMow2V"
+    },
+    {
+        "slug": "smokeworker-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.n2eJEjA8pnOMiuCm"
+    },
+    {
+        "slug": "snaptongue-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2kSzKDtwbcILZTIe"
+    },
+    {
+        "slug": "snaring-anadi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cwOUw7kofcAiY01I"
+    },
+    {
+        "slug": "snow-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gQyPU441J3rGt8mD"
+    },
+    {
+        "slug": "snow-rat",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7lFPhRMAFXQsXUP2"
+    },
+    {
+        "slug": "songbird-strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.fWT7Mo2vFC10H4Wq"
+    },
+    {
+        "slug": "spellhorn-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VRyX00OuPGsJSurM"
+    },
+    {
+        "slug": "spellkeeper-shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0TFf82gcfxXG9A54"
+    },
+    {
+        "slug": "spindly-anadi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WxcbLvufI6JBpLt0"
+    },
+    {
+        "slug": "spined-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.9Iu1gFEuvVz9zaYU"
+    },
+    {
+        "slug": "sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.swBqRqcxrbrK94y7"
+    },
+    {
+        "slug": "stalker-minotaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.tYrb9KOv1etjE5wK"
+    },
+    {
+        "slug": "steadfast-tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5gqcEsJ4gkE6W5jj"
+    },
+    {
+        "slug": "steelskin-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BFOsMnWfXL1oaWkY"
+    },
+    {
+        "slug": "stickytoe-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.rFdVYKtHsZzRCsSd"
+    },
+    {
+        "slug": "stonestep-shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.lDT5h3f5GXRj42Ir"
+    },
+    {
+        "slug": "stormtossed-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7vHLPleFpSqKAjWG"
+    },
+    {
+        "slug": "stoutheart-centaur",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.raDHBXYpc2MvWWgh"
+    },
+    {
+        "slug": "strix",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CGEpahbTpXCqGQKp"
+    },
+    {
+        "slug": "strong-blooded-dwarf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.UV2sABrTC5teOXTE"
+    },
+    {
+        "slug": "strong-oak",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bKr34Uvxc2XClr9q"
+    },
+    {
+        "slug": "stronggut-shisk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KcozzlkFAqShDEzo"
+    },
+    {
+        "slug": "strongjaw-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WaCn0mcivFv1omNK"
+    },
+    {
+        "slug": "stuffed-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.7kHg780SAsu2FNfP"
+    },
+    {
+        "slug": "sturdy-skeleton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.P8Rl3dUsq8AzXLHC"
+    },
+    {
+        "slug": "suli",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RKz7Z5pefXKiv9JE"
+    },
+    {
+        "slug": "surgewise-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hzW7VoRDYsKJB8ku"
+    },
+    {
+        "slug": "surki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5JDsmrECqKiwTUA8"
+    },
+    {
+        "slug": "sweetbreath-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.B89BCo6LtI3SJq54"
+    },
+    {
+        "slug": "swimming-animal",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nlhVoQDfLKYM3j1l"
+    },
+    {
+        "slug": "sylph",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.G8jfMayPv4vZvAVr"
+    },
+    {
+        "slug": "tactile-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.S1062No0sYH35AhN"
+    },
+    {
+        "slug": "tailed-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8wGUh9RsMUamOKjh"
+    },
+    {
+        "slug": "taloned-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qM566kCXljkOpocA"
+    },
+    {
+        "slug": "talos",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Ga7UEU186pjq7LBD"
+    },
+    {
+        "slug": "tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.W02zcMYyeNEfvUOz"
+    },
+    {
+        "slug": "technological-fleshwarp",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.n2DKA0OQQcfvZRly"
+    },
+    {
+        "slug": "tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.8YlY5IbHjjfW9Iur"
+    },
+    {
+        "slug": "thalassic-azarketi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.qbWaybAX1LK7kUyY"
+    },
+    {
+        "slug": "thickcoat-shoony",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MhXHEh7utEfxBwmc"
+    },
+    {
+        "slug": "thickskin-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2QLKvmCimT9ai0Bi"
+    },
+    {
+        "slug": "thorned-rose",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6KhxY5ArGFhLF7r1"
+    },
+    {
+        "slug": "tidepool-dragonet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Qr1foFh24dkTqe1s"
+    },
+    {
+        "slug": "titan-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.LlUEmCDOLSZaGOyI"
+    },
+    {
+        "slug": "towering-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.gi4ErFEX4vpyyCfb"
+    },
+    {
+        "slug": "toy-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EHDYVhJcZ9uPUjfZ"
+    },
+    {
+        "slug": "treedweller-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.EEvA4uj8h3zDiAfP"
+    },
+    {
+        "slug": "tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TuBpBzbE1ZRVisOU"
+    },
+    {
+        "slug": "trogloshi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.AVZJI5wP2X5o0LL3"
+    },
+    {
+        "slug": "tsukumogami-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cKgxEWnRVazFPi3M"
+    },
+    {
+        "slug": "tunnelflood-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ZW8GX14n3ZGievK1"
+    },
+    {
+        "slug": "twilight-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cCy8vsZENlwiAyZ6"
+    },
+    {
+        "slug": "umbral-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.d0bNxgGqvaCkFlhN"
+    },
+    {
+        "slug": "unbreakable-goblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ULj56ZoW7dWdnBvu"
+    },
+    {
+        "slug": "unbridled-faun",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.bfFkFjQFqAgTTb8x"
+    },
+    {
+        "slug": "undine",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Gmk7oNITvMVBy78Z"
+    },
+    {
+        "slug": "unseen-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.VYfpTUuXJM3iBOz0"
+    },
+    {
+        "slug": "vanara",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.5qW1c3jkrh3DxOhH"
+    },
+    {
+        "slug": "venom-resistant-vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.OBxrlZKg0IC5n238"
+    },
+    {
+        "slug": "venomous-anadi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kTlJqhC7ZSE8P8lu"
+    },
+    {
+        "slug": "venomshield-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.2jsWmnKtidCTpaQV"
+    },
+    {
+        "slug": "venomtail-kobold",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.m9rrlchS10xHFA2G"
+    },
+    {
+        "slug": "veredram-sprite",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.4PlxFnLXnjoGyHfa"
+    },
+    {
+        "slug": "versatile-heritages",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.khXMNyAoAoZ70PpT"
+    },
+    {
+        "slug": "vicious-goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.x5S4MNQ0aqUmgHcC"
+    },
+    {
+        "slug": "vigilant-goloma",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.sGzhnQpgWErX1bmx"
+    },
+    {
+        "slug": "vine-leshy",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.evXJISqyhl3fHE9u"
+    },
+    {
+        "slug": "virtuous-tanuki",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.JtrZ2TcPXP1uIcmd"
+    },
+    {
+        "slug": "vishkanya",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Xu028pFM5DiCYojk"
+    },
+    {
+        "slug": "vivacious-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.ViKRoVgog172r163"
+    },
+    {
+        "slug": "wajaghand-vanara",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nUCRd8tmz3C6LM0T"
+    },
+    {
+        "slug": "waning-moon-sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.MNeg7vI854rB6fmz"
+    },
+    {
+        "slug": "warden-human-bb",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0Iv6LfT3UEt8taj5"
+    },
+    {
+        "slug": "warmarch-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.K124fCpU03SJvmeP"
+    },
+    {
+        "slug": "warrenbred-hobgoblin",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.0vaeOoECfVD5EGbq"
+    },
+    {
+        "slug": "warrior-android",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.RuQSx0QsirIKxwKY"
+    },
+    {
+        "slug": "warrior-automaton",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.y24ykEUfpIu5Gp6D"
+    },
+    {
+        "slug": "warrior-jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.t9HOJelfwDo3RBii"
+    },
+    {
+        "slug": "wavediver-tengu",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.WEzgrxBRFBGdj8Hx"
+    },
+    {
+        "slug": "waxing-moon-sarangay",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.BHiOV3ETYSv6k7kF"
+    },
+    {
+        "slug": "wayang",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.CrHaY0KxLmVmLQog"
+    },
+    {
+        "slug": "weaver-jotunborn",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.K0NerdkFnce9KeHw"
+    },
+    {
+        "slug": "wellspring-gnome",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.etkuQkjkNLPLnjkA"
+    },
+    {
+        "slug": "wetlander-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dJeiekfqGQ8dkwsO"
+    },
+    {
+        "slug": "whipfang-nagaji",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.cDElVLonQvUK3vVk"
+    },
+    {
+        "slug": "whisper-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.1wVDYY9Wue0G5R9Q"
+    },
+    {
+        "slug": "wikkawak-bugbear",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.dIou0yyQtW95xWzP"
+    },
+    {
+        "slug": "wilderness-samsaran",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.e4FaENGKRD3fxZeJ"
+    },
+    {
+        "slug": "wildwood-halfling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xtRIYizCjLg9qe1Z"
+    },
+    {
+        "slug": "windup-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.Cv7BOjuziOQ0PO9r"
+    },
+    {
+        "slug": "windweb-tripkee",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.xaTTN5anLEBzWCzv"
+    },
+    {
+        "slug": "winter-catfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.6dMd4JG0ndrObEUj"
+    },
+    {
+        "slug": "winter-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.hwRWx3hWx8ahBdz0"
+    },
+    {
+        "slug": "winter-orc",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.pZ1u2ScWrBXSaAqQ"
+    },
+    {
+        "slug": "wintertouched-human",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.KO33MNyY9VqNQmbZ"
+    },
+    {
+        "slug": "wishborn-poppet",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.w5801ArZQCU8IXnU"
+    },
+    {
+        "slug": "wisp-fetchling",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kHHcvJBJNiPJTuna"
+    },
+    {
+        "slug": "witch-kholo",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.kXp8qRh5AgtD4Izi"
+    },
+    {
+        "slug": "woodland-elf",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.nW1gi13E62Feto2w"
+    },
+    {
+        "slug": "woodstalker-lizardfolk",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.TQFE10VFvh9wb8zb"
+    },
+    {
+        "slug": "xyloshi",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.FLWUYM2XxYwnIDQf"
+    },
+    {
+        "slug": "yaksha",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.HSPsB9iHmfvgyxRE"
+    },
+    {
+        "slug": "yaoguai",
+        "uuid": "Compendium.pf2e-anachronism.heritages.Item.u780Frvqdoqf5oLE"
     }
 ]

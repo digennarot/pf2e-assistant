@@ -4,6 +4,7 @@ import { zRuleElementSource, zRuleValue } from "./base.ts";
 
 export const zItemAlterationProperty = z.literal([
     "ac-bonus",
+    "area",
     "area-size",
     "badge-max",
     "badge-value",

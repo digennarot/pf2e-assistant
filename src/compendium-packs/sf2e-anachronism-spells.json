@@ -1,534 +1,1014 @@
 [
     {
-        "slug": "personal-gravity",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.0mNmVi9CLXor3McX"
-    },
-    {
-        "slug": "event-horizon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.0pl80qKToraH4dvO"
-    },
-    {
-        "slug": "warp-time",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.1gkdgFwKfAoQx163"
-    },
-    {
-        "slug": "feline-senses",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.1lv6Zmp2eWRIPn1n"
-    },
-    {
-        "slug": "seek-the-stars",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.3VucgRc8FRPGy9NI"
-    },
-    {
-        "slug": "motivating-ringtone",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8"
-    },
-    {
-        "slug": "elemental-barrier",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.5apI8Yamauo02VYR"
-    },
-    {
-        "slug": "overload-systems",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.5cMDrC3jX1yrxOzh"
-    },
-    {
-        "slug": "recharge-weapon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.5y70IWhVV6bVjC9N"
-    },
-    {
-        "slug": "telekinetic-tantrum",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.64DDZxOrmr4ddqs2"
-    },
-    {
-        "slug": "vitality-web",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.6HMiN0oQzeoYR3it"
-    },
-    {
-        "slug": "weight-of-ages",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.7Ib3qxIC0bFD3ued"
-    },
-    {
-        "slug": "shifting-surge",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa"
-    },
-    {
-        "slug": "control-machine",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.7WtiWJRYZhT6a9Ey"
-    },
-    {
-        "slug": "vague-idea",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.8FT564z5zMQVZNih"
-    },
-    {
-        "slug": "warp-world",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.9w90nlUdV5HBRWFm"
-    },
-    {
-        "slug": "tech-intuition",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.A09nTb61ceLF27vX"
-    },
-    {
-        "slug": "cozy-crashpad",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ASOR3qVrjqStL4Ph"
-    },
-    {
-        "slug": "shuffle-repeat",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.AlYzxLKWZujnzsjJ"
-    },
-    {
-        "slug": "rocket-dash",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.BHWG0rQPTgBF5Ye1"
-    },
-    {
-        "slug": "electrotether",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg"
-    },
-    {
-        "slug": "data-drain",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.CjVOXjuvvTJqC7AD"
-    },
-    {
-        "slug": "subjective-reality",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.CptKtBneM7od45nc"
-    },
-    {
-        "slug": "x-ray-vision",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.DPP4TW5FxE85XPKZ"
-    },
-    {
-        "slug": "elemental-nova",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.DZOjyZBZUrzkw5q2"
-    },
-    {
-        "slug": "share-pain",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.EhN3GjdjXChMdiFk"
-    },
-    {
-        "slug": "eldritch-lance",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.FEaM1B4WuiqFO7Uk"
-    },
-    {
-        "slug": "awaken-computer",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.FIM54CSlkvBwwzdA"
-    },
-    {
-        "slug": "void-seed",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.FIW0VpGULprL2u8J"
-    },
-    {
-        "slug": "battle-sonata",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Fa1f7VtZitQYrArX"
-    },
-    {
-        "slug": "caustic-conversion",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.GB1RVtoFPwyH1B9G"
-    },
-    {
-        "slug": "times-edge",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.GdlG9a4o0ax0F2HT"
-    },
-    {
-        "slug": "enhance-body",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.GmeI009NbLbR6sR5"
-    },
-    {
-        "slug": "temporal-bullets",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.H0WECXb2wvTHT9yk"
-    },
-    {
-        "slug": "cairn-form",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.HAaRcHfN4g83eSEC"
-    },
-    {
-        "slug": "soul-surge",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.HPHr5aoLMH4eVwaw"
-    },
-    {
-        "slug": "time-loop",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.HzFdtjvRCFpb0NrS"
-    },
-    {
-        "slug": "pocket-vacuum",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ITzIb93GBvyX8UbJ"
-    },
-    {
-        "slug": "remix",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Ii8adgcCejAovsNv"
-    },
-    {
-        "slug": "call-cosmos",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.J3zMwmhIVgI2yzxm"
-    },
-    {
-        "slug": "deadly-vitality",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.J9IWyHhvdtMVBjqg"
-    },
-    {
-        "slug": "chill-gaze",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.JIAIyvj4PV84tnFk"
-    },
-    {
-        "slug": "warp-probability",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.KOkGLXwOBAIlczzk"
-    },
-    {
-        "slug": "summon-robot",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.KlJEDmAOk1ztdNFf"
-    },
-    {
-        "slug": "selective-invisibility",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.L6Gww2b2YVM3q0ZQ"
-    },
-    {
-        "slug": "vital-rebirth",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.MTulATAiOZfZNQ9d"
-    },
-    {
-        "slug": "irradiate",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.MfsxPjshwZJZuNpN"
-    },
-    {
-        "slug": "speak-with-computers",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT"
-    },
-    {
-        "slug": "analyze-target",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.NkvRoN33RbDg3fl9"
-    },
-    {
-        "slug": "telekinetic-strangulation",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.OudLZtxmg6gI1UEL"
-    },
-    {
-        "slug": "cellular-stimulant",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.QiW8VNdBf0SFUq69"
-    },
-    {
-        "slug": "sonic-scream",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.QpP30fcEl4NGjHwo"
-    },
-    {
-        "slug": "accelerate",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.RDvWFbAaXtxrhJMD"
-    },
-    {
-        "slug": "supercharge-weapon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.SbBqa1HStMrV47fb"
-    },
-    {
-        "slug": "life-seal",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ShwUELLERVMtdjwE"
-    },
-    {
-        "slug": "wisp-ally",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Sqo1uzSmebVWpqoT"
-    },
-    {
-        "slug": "forget",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.TAbOBvFU8dLzKiWw"
-    },
-    {
-        "slug": "warp-terrain",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.TN2pHF9l3k4ZJ7di"
-    },
-    {
-        "slug": "atomic-blast",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.UnWaP06SVi3jRN0M"
-    },
-    {
-        "slug": "glow-up",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.V1cojmrEOWkJ1yPF"
-    },
-    {
-        "slug": "doom-scroll",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.VIKDSgBRR3Wd1mQx"
-    },
-    {
-        "slug": "skyfire-wings",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.VmtQlZqeraTv0Eer"
-    },
-    {
-        "slug": "akashic-download",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.VynaowCerc7B4yvI"
-    },
-    {
-        "slug": "twisted-vision",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.XhypWjpV3NP76ahy"
-    },
-    {
-        "slug": "parallel-forms",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.XoYUZP9OYdDMz4I0"
-    },
-    {
-        "slug": "phantasmal-fleet",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Y3egStSTzL8k86qc"
-    },
-    {
-        "slug": "eldritch-bond",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.Y8Y0LS6sh4pkxPsq"
-    },
-    {
-        "slug": "reality-wipe",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.YAa1StmuYC2QQ043"
-    },
-    {
-        "slug": "implant-data",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZBeKxBcUOsXrfMRo"
-    },
-    {
-        "slug": "root-of-all-pain",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZhQWnQ0500AAtjDb"
-    },
-    {
-        "slug": "inject-nanobots",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZofLZ5Zs8NN5yDPJ"
-    },
-    {
-        "slug": "dream-of-home",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZrFj6ktotd0pBnqO"
-    },
-    {
-        "slug": "slice-reality",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.a02hsymtiVRQvh3i"
-    },
-    {
-        "slug": "singularity-seed",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.aPZMapuunaNpxubp"
-    },
-    {
-        "slug": "enhance-weapon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ahXTkKpQtOTAQOFm"
-    },
-    {
-        "slug": "measure",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.bBQ83xDvjQS3W1CG"
-    },
-    {
-        "slug": "ghost-killer-weapon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.c3pohoiOH2qIhDDp"
-    },
-    {
-        "slug": "quantum-negation",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.d1weVZHIiCXhTlqg"
-    },
-    {
-        "slug": "elemental-weapon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.d5dmu4HZ3YyrwcaF"
-    },
-    {
-        "slug": "infusion",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.d7Mj4nUQe8wg1mV7"
-    },
-    {
-        "slug": "wall-of-plasma",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.dRP4Imw3RJNQqEgc"
-    },
-    {
-        "slug": "commune-with-tech",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.dyDIRdq3QmP2QzBR"
-    },
-    {
-        "slug": "holographic-memory",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7"
-    },
-    {
-        "slug": "akashic-revival",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.f98vwzcdxafum8ln"
-    },
-    {
-        "slug": "wall-of-steel",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.fRT0T9sbd8zWc1q9"
-    },
-    {
-        "slug": "chrono-push",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.g58dbrP7FadZhh6j"
-    },
-    {
-        "slug": "howl",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.g9QLswd5uqDdcCjv"
-    },
-    {
-        "slug": "gravity-field",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.gLOelTMvex2OgBqV"
-    },
-    {
-        "slug": "adhere",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.h7IhypLwItepwhou"
-    },
-    {
-        "slug": "verdant-code",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.hk2mTLH9DIvNqDuS"
-    },
-    {
-        "slug": "logic-bomb",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ijlB3l9IBnpppfK0"
-    },
-    {
-        "slug": "liquid-siphon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.j6KI3dFuaYJmMSZh"
-    },
-    {
-        "slug": "stumble",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.jgN33YSYXB8iIHTw"
-    },
-    {
-        "slug": "new-game",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.jon2tSGg7fSTqtk9"
-    },
-    {
-        "slug": "eldritch-wrath",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.jyrxfWeeCsrkhNit"
+        "slug": "a-stellar-targetfinder-algorithm",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5kzAMtSSpGDJTIWV"
     },
     {
         "slug": "absolute-zero",
         "uuid": "Compendium.sf2e-anachronism.spells.Item.kGas0LdEAR1WjLGZ"
     },
     {
-        "slug": "entropy-strike",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.kR5A0h2a9hY41wav"
-    },
-    {
-        "slug": "wave-of-warning",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.kTzbLqmqPcZwOa5F"
-    },
-    {
-        "slug": "akashic-fount",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.mAu69GVbFKYzQM5a"
-    },
-    {
-        "slug": "instant-virus",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.mnoTqz0gjRmuc4oR"
-    },
-    {
-        "slug": "carcinization",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.n5a3t5Qnx5AU8auy"
-    },
-    {
-        "slug": "corrosive-haze",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.nbIGKNr7eyiTqKwS"
-    },
-    {
-        "slug": "scan-environment",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.nf8q0zvJDnnkzANe"
-    },
-    {
-        "slug": "forge-drift-beacon",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ogEFxmaTBlXcpdoS"
+        "slug": "accelerate",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.RDvWFbAaXtxrhJMD"
     },
     {
         "slug": "adaptive-camouflage",
         "uuid": "Compendium.sf2e-anachronism.spells.Item.p83iYWlcJRqe0PxL"
     },
     {
-        "slug": "shadow-prison",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.pgjlPNfXCpEYyLVu"
-    },
-    {
-        "slug": "explosion-of-rot",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.qAbHuohnFmiXx9sd"
-    },
-    {
-        "slug": "detect-thoughts",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.qOLMHvkAGsVYLhtn"
-    },
-    {
-        "slug": "void-whispers",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.qkehzRdn7JeGrR6E"
-    },
-    {
-        "slug": "discharge",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.rBh2PjtbDGAjbcu6"
-    },
-    {
-        "slug": "cloying-shadows",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.rluzzX2ml4yFWnYw"
-    },
-    {
-        "slug": "genetic-regeneration",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.s6J1Q0e28Gb42epQ"
-    },
-    {
-        "slug": "injury-echo",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.sNUvbMoMeLTnYJm8"
-    },
-    {
-        "slug": "void-vessel",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.sTpdXXaaKhoGOIxh"
-    },
-    {
-        "slug": "ricochet",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.sXnWQOcGG2ELcxXb"
-    },
-    {
-        "slug": "anthem",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.smCC1LNhMb7Z1lrU"
-    },
-    {
-        "slug": "wild-bond",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.ssOpTABjuHAqNTPu"
-    },
-    {
-        "slug": "reorient",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.t0oFlhMhNOHbb6rG"
-    },
-    {
-        "slug": "sift-the-sphere",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc"
-    },
-    {
-        "slug": "warp-presence",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.tZQpEnaFqwmU4AMZ"
-    },
-    {
-        "slug": "mind-skewer",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.uBo6g5aW087cLSJR"
-    },
-    {
-        "slug": "shadow-snap",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.uh9Br4yrKvJA6zq0"
-    },
-    {
-        "slug": "skim-data",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.v2S6tlilNbA4uGdM"
-    },
-    {
-        "slug": "quantum-analysis",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.v8JA4sG2tsVP2gOM"
-    },
-    {
-        "slug": "alternate-outcome",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.vL7w8EtvZHlgRKlo"
-    },
-    {
-        "slug": "overheat",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.wOjoJjl2ndZKTuFJ"
-    },
-    {
-        "slug": "vibe-check",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl"
-    },
-    {
-        "slug": "void-scour",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.x21WInzhprQHMyKT"
-    },
-    {
-        "slug": "promession",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.xS4bqHnbodCwjpqI"
-    },
-    {
-        "slug": "delete",
-        "uuid": "Compendium.sf2e-anachronism.spells.Item.yXD9uU8w8uFD2OBQ"
+        "slug": "adhere",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.h7IhypLwItepwhou"
     },
     {
         "slug": "akashic-assistant",
         "uuid": "Compendium.sf2e-anachronism.spells.Item.z0Spgrf92nmaqjCW"
     },
     {
+        "slug": "akashic-download",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.VynaowCerc7B4yvI"
+    },
+    {
+        "slug": "akashic-fount",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.mAu69GVbFKYzQM5a"
+    },
+    {
+        "slug": "akashic-revival",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.f98vwzcdxafum8ln"
+    },
+    {
+        "slug": "alchemical-shot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.j25dWcmRG1vv5DJc"
+    },
+    {
+        "slug": "alternate-outcome",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.vL7w8EtvZHlgRKlo"
+    },
+    {
+        "slug": "amplify-vulnerability",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.FfkyvwVrY3sx9NOQ"
+    },
+    {
+        "slug": "analyze-target",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.NkvRoN33RbDg3fl9"
+    },
+    {
+        "slug": "angelic-signal",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ftPpuRM57GD3SDBQ"
+    },
+    {
+        "slug": "animate-armor",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.aKWVS9cT4q22loRJ"
+    },
+    {
+        "slug": "anthem",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.smCC1LNhMb7Z1lrU"
+    },
+    {
+        "slug": "atomic-blast",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.UnWaP06SVi3jRN0M"
+    },
+    {
+        "slug": "awaken-computer",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.FIM54CSlkvBwwzdA"
+    },
+    {
+        "slug": "battle-sonata",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Fa1f7VtZitQYrArX"
+    },
+    {
+        "slug": "biomechanical-symbiosis",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.a8t4GpinUPJE0oLO"
+    },
+    {
+        "slug": "black-hat-trick",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.N1Xgt2NVCjCOUyhC"
+    },
+    {
+        "slug": "blinding-emoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZSlXevjqvcApnO36"
+    },
+    {
+        "slug": "bolster-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.GdvESca5RRPKA2Ji"
+    },
+    {
+        "slug": "bombarding-emojis",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.vuiUvfh3ptO9gnDI"
+    },
+    {
+        "slug": "bonding-charge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Ws85nL9EIkPV07CX"
+    },
+    {
+        "slug": "boot-loop",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.qwVddukwlfbtm1Ti"
+    },
+    {
+        "slug": "bugfix",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.DyWL7idKpvy3IK5J"
+    },
+    {
+        "slug": "build-booster-ring",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.yIRR3rgI0gtNrKQf"
+    },
+    {
+        "slug": "build-bulkhead-stronghold",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.fD644qK2ftpFhebf"
+    },
+    {
+        "slug": "build-healing-station",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.yG9AUj9Krcrx7U87"
+    },
+    {
+        "slug": "build-sentries",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.tlGugw7XE5xYUsxZ"
+    },
+    {
+        "slug": "build-shield-generator",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.q0JMsrMuk19oLzXY"
+    },
+    {
+        "slug": "burstmoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.pccdWdF0fwU3UKzZ"
+    },
+    {
+        "slug": "cable-management",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.nam1metCZqYItFck"
+    },
+    {
+        "slug": "cairn-form",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.HAaRcHfN4g83eSEC"
+    },
+    {
+        "slug": "call-cosmos",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.J3zMwmhIVgI2yzxm"
+    },
+    {
+        "slug": "cantrip",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.9xujKNVgcczpuL4g"
+    },
+    {
+        "slug": "carcinization",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.n5a3t5Qnx5AU8auy"
+    },
+    {
+        "slug": "caustic-conversion",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.GB1RVtoFPwyH1B9G"
+    },
+    {
+        "slug": "cellular-stimulant",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.QiW8VNdBf0SFUq69"
+    },
+    {
+        "slug": "censormoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.kmhaxRaiLMJM6DOg"
+    },
+    {
+        "slug": "chill-gaze",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.JIAIyvj4PV84tnFk"
+    },
+    {
+        "slug": "chrono-push",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.g58dbrP7FadZhh6j"
+    },
+    {
+        "slug": "circuit-trace",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jqnRZasqIRUAP2Uy"
+    },
+    {
+        "slug": "cloying-shadows",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.rluzzX2ml4yFWnYw"
+    },
+    {
+        "slug": "comfortmoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jChXPibVLmIC9QaE"
+    },
+    {
+        "slug": "commune-with-tech",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.dyDIRdq3QmP2QzBR"
+    },
+    {
+        "slug": "conjure-junkrod",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.iIub6uEavnMJEN4z"
+    },
+    {
+        "slug": "control-machine",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.7WtiWJRYZhT6a9Ey"
+    },
+    {
+        "slug": "corrosive-haze",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.nbIGKNr7eyiTqKwS"
+    },
+    {
+        "slug": "corrupt-machine",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.iE2Zih3Uyq87oHjH"
+    },
+    {
+        "slug": "cosmic-eddy",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.hY6HnTzr97uUqI2V"
+    },
+    {
+        "slug": "cosmic-radiation-rods",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.hMYeUxTRfjSDhSRL"
+    },
+    {
+        "slug": "cozy-crashpad",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ASOR3qVrjqStL4Ph"
+    },
+    {
+        "slug": "crymoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.eChIzJ8Zvcmd6HWs"
+    },
+    {
+        "slug": "dancemoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.e98MfMLWgbwOFCZo"
+    },
+    {
+        "slug": "data-drain",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.CjVOXjuvvTJqC7AD"
+    },
+    {
+        "slug": "deadly-vitality",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.J9IWyHhvdtMVBjqg"
+    },
+    {
         "slug": "death-sentence",
         "uuid": "Compendium.sf2e-anachronism.spells.Item.zdzeVZlKHkMAt2Rf"
     },
     {
+        "slug": "delete",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.yXD9uU8w8uFD2OBQ"
+    },
+    {
+        "slug": "detect-technology",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.XVPXR4NpkrVw2KjG"
+    },
+    {
+        "slug": "detect-thoughts",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.qOLMHvkAGsVYLhtn"
+    },
+    {
+        "slug": "discharge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.rBh2PjtbDGAjbcu6"
+    },
+    {
+        "slug": "divine-firewall",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.WzROOMfaK77OMgjB"
+    },
+    {
+        "slug": "divine-machine",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.TW5UKhYiXlT66Ivu"
+    },
+    {
+        "slug": "doom-scroll",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.VIKDSgBRR3Wd1mQx"
+    },
+    {
+        "slug": "dps",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.gA8GMCuz0nzHHb7u"
+    },
+    {
+        "slug": "dream-of-home",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZrFj6ktotd0pBnqO"
+    },
+    {
+        "slug": "eldritch-bond",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Y8Y0LS6sh4pkxPsq"
+    },
+    {
+        "slug": "eldritch-lance",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.FEaM1B4WuiqFO7Uk"
+    },
+    {
+        "slug": "eldritch-wrath",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jyrxfWeeCsrkhNit"
+    },
+    {
+        "slug": "electrotether",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg"
+    },
+    {
+        "slug": "elemental-barrier",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5apI8Yamauo02VYR"
+    },
+    {
+        "slug": "elemental-nova",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.DZOjyZBZUrzkw5q2"
+    },
+    {
+        "slug": "elemental-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.d5dmu4HZ3YyrwcaF"
+    },
+    {
+        "slug": "emoji-armament",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.QnVLetx8Ajiu5XVk"
+    },
+    {
+        "slug": "emoji-shield",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ONyatkj2Ds1laXLO"
+    },
+    {
+        "slug": "emoji-spam",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.J0uCmkZq1uLAun94"
+    },
+    {
+        "slug": "emoji-spray",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.HmiwNtwDnfRKGrSI"
+    },
+    {
+        "slug": "emoji-tsunami",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.EsmK1lCqW9wjGXHh"
+    },
+    {
+        "slug": "emoticon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.9nSqaEG9HQB7hMZe"
+    },
+    {
+        "slug": "enhance-body",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.GmeI009NbLbR6sR5"
+    },
+    {
+        "slug": "enhance-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ahXTkKpQtOTAQOFm"
+    },
+    {
+        "slug": "entropy-strike",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.kR5A0h2a9hY41wav"
+    },
+    {
+        "slug": "event-horizon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0pl80qKToraH4dvO"
+    },
+    {
+        "slug": "exhale-toxins",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.9jZ8lah3VMO7iYW8"
+    },
+    {
+        "slug": "explosion-of-rot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.qAbHuohnFmiXx9sd"
+    },
+    {
+        "slug": "explosive-recall",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.7o0Fbp7CsocbKSab"
+    },
+    {
+        "slug": "feline-senses",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.1lv6Zmp2eWRIPn1n"
+    },
+    {
+        "slug": "flight-of-the-lightning-bees",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.6IAcZLBCv4SECaFU"
+    },
+    {
+        "slug": "focus",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.q0Fks4medreyd7Bf"
+    },
+    {
+        "slug": "force-field-pga",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.1Wp3rkKJQef7K8Tn"
+    },
+    {
+        "slug": "forge-drift-beacon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ogEFxmaTBlXcpdoS"
+    },
+    {
+        "slug": "forget",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.TAbOBvFU8dLzKiWw"
+    },
+    {
+        "slug": "fortrun",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Y7DOjP1nPj3VWvsv"
+    },
+    {
+        "slug": "genetic-regeneration",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.s6J1Q0e28Gb42epQ"
+    },
+    {
+        "slug": "ghost-killer-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.c3pohoiOH2qIhDDp"
+    },
+    {
+        "slug": "ghostmoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5ndwZJL0Olg9gohU"
+    },
+    {
+        "slug": "glow-up",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.V1cojmrEOWkJ1yPF"
+    },
+    {
+        "slug": "gravity-field",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.gLOelTMvex2OgBqV"
+    },
+    {
+        "slug": "holographic-memory",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7"
+    },
+    {
+        "slug": "holographic-stand-in",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.4yllv8kIihHNb2xj"
+    },
+    {
+        "slug": "hot-swap",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.32rKBaTBCJ33qixz"
+    },
+    {
+        "slug": "howl",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.g9QLswd5uqDdcCjv"
+    },
+    {
+        "slug": "implant-data",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZBeKxBcUOsXrfMRo"
+    },
+    {
+        "slug": "infectious-virus",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.2Ln6XZujQYZK95Mv"
+    },
+    {
+        "slug": "infuse-ammo",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0Ut3WWGJP2dpjSwY"
+    },
+    {
+        "slug": "infusion",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.d7Mj4nUQe8wg1mV7"
+    },
+    {
+        "slug": "inject-nanobots",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZofLZ5Zs8NN5yDPJ"
+    },
+    {
+        "slug": "injury-echo",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.sNUvbMoMeLTnYJm8"
+    },
+    {
+        "slug": "instant-messaging",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0P9ragdbl7dIH7aH"
+    },
+    {
+        "slug": "instant-virus",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.mnoTqz0gjRmuc4oR"
+    },
+    {
+        "slug": "irradiate",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.MfsxPjshwZJZuNpN"
+    },
+    {
+        "slug": "judgment-cannon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.onJigrID4TH48kag"
+    },
+    {
+        "slug": "junk-armor",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.oSFO8npwL2vKDdxm"
+    },
+    {
+        "slug": "junk-grenade",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.tETsnyXOafzISpKO"
+    },
+    {
+        "slug": "junk-restraints",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.kPp8vbT1R5afbOux"
+    },
+    {
+        "slug": "junk-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.amWAlEKTNuBAgj5m"
+    },
+    {
+        "slug": "junkbot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.X7HA6V2phMsaFce3"
+    },
+    {
+        "slug": "junkify",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.WYzRscCSsB8wT6Aq"
+    },
+    {
+        "slug": "jury-rigged-turbocharge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.LwNwSSgQVbF00h7d"
+    },
+    {
+        "slug": "kill-dash-nine",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.SrgvGhssLCzzhiNo"
+    },
+    {
+        "slug": "life-seal",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ShwUELLERVMtdjwE"
+    },
+    {
+        "slug": "light-shift",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Py97Kb5H6vrgELDa"
+    },
+    {
+        "slug": "liminal-hyperlink",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.CmzIZs20jwoaqhzy"
+    },
+    {
+        "slug": "linked-sight",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.MdtOuzzLWcG0CD60"
+    },
+    {
+        "slug": "liquid-siphon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.j6KI3dFuaYJmMSZh"
+    },
+    {
+        "slug": "logic-bomb",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ijlB3l9IBnpppfK0"
+    },
+    {
+        "slug": "magnetic-tuning",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0rAYoJi9vdj1xIwF"
+    },
+    {
+        "slug": "measure",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.bBQ83xDvjQS3W1CG"
+    },
+    {
+        "slug": "mind-skewer",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.uBo6g5aW087cLSJR"
+    },
+    {
+        "slug": "motivating-ringtone",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8"
+    },
+    {
+        "slug": "mycorrhizal-supremacy",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.LcAzycyG5Tqk92Bx"
+    },
+    {
+        "slug": "mystic",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.w6FyVHHsHMOXbY2w"
+    },
+    {
+        "slug": "nanite-snipe",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.IKoJFpftmymU0JxI"
+    },
+    {
+        "slug": "new-game",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jon2tSGg7fSTqtk9"
+    },
+    {
+        "slug": "one-with-junk",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.HT4nqVPlQKKi2jdV"
+    },
+    {
+        "slug": "optic-blast",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.H1DWnlnm2DupjAep"
+    },
+    {
+        "slug": "optics-feed",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.FhcGSV1rbFWHiXJD"
+    },
+    {
+        "slug": "overheat",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.wOjoJjl2ndZKTuFJ"
+    },
+    {
+        "slug": "overload-systems",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5cMDrC3jX1yrxOzh"
+    },
+    {
+        "slug": "parallel-forms",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.XoYUZP9OYdDMz4I0"
+    },
+    {
+        "slug": "paywall",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.CsLA3rJ9pwHb2loe"
+    },
+    {
+        "slug": "personal-gravity",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0mNmVi9CLXor3McX"
+    },
+    {
+        "slug": "phantasmal-fleet",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Y3egStSTzL8k86qc"
+    },
+    {
+        "slug": "pocket-vacuum",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ITzIb93GBvyX8UbJ"
+    },
+    {
+        "slug": "positronic-helmet",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.AZUxwGaKz3qTCMvk"
+    },
+    {
+        "slug": "prayermoji",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.7nzp5SwP5NoS3RRt"
+    },
+    {
+        "slug": "promession",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.xS4bqHnbodCwjpqI"
+    },
+    {
+        "slug": "quantum-analysis",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.v8JA4sG2tsVP2gOM"
+    },
+    {
+        "slug": "quantum-negation",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.d1weVZHIiCXhTlqg"
+    },
+    {
+        "slug": "rank-1",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.PUfxgisPd7TTDluV"
+    },
+    {
+        "slug": "rank-10",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.2cuzA13JVJ0A8JrW"
+    },
+    {
+        "slug": "rank-2",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.KGETkFaB5r8FyUND"
+    },
+    {
+        "slug": "rank-3",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.o04idOr2cgTUSO5w"
+    },
+    {
+        "slug": "rank-4",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.NuBKgFiv0GJhsx3c"
+    },
+    {
+        "slug": "rank-5",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.NQpcS2TwtjNNq1Qy"
+    },
+    {
+        "slug": "rank-6",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.AZKyKWxyWmrno8ol"
+    },
+    {
+        "slug": "rank-7",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.MNWDEVo1eeM3A3Ec"
+    },
+    {
+        "slug": "rank-8",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.uIyg7rfbXLT1OSXC"
+    },
+    {
+        "slug": "rank-9",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.DWZvpqhX0tWHYZOh"
+    },
+    {
+        "slug": "read-memory",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5ZG4T2nGy1g2RJvA"
+    },
+    {
+        "slug": "reality-wipe",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.YAa1StmuYC2QQ043"
+    },
+    {
+        "slug": "recharge-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.5y70IWhVV6bVjC9N"
+    },
+    {
+        "slug": "reflective-paneling",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.3iJb9h4yRGyIRzJd"
+    },
+    {
+        "slug": "remix",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Ii8adgcCejAovsNv"
+    },
+    {
+        "slug": "reorient",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.t0oFlhMhNOHbb6rG"
+    },
+    {
+        "slug": "repair-protocols",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.xNU0CX0Wt0MwOHes"
+    },
+    {
+        "slug": "reparative-nanites",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.327oTvddhYQ012QG"
+    },
+    {
+        "slug": "rewire-flesh",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0LQLmBrjK5B4mYQP"
+    },
+    {
+        "slug": "ricochet",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.sXnWQOcGG2ELcxXb"
+    },
+    {
+        "slug": "rituals",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.UUGPX4hpBf1hT1KF"
+    },
+    {
+        "slug": "robo-fist",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.DwAvbUFR5LID5ebL"
+    },
+    {
+        "slug": "rocket-dash",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.BHWG0rQPTgBF5Ye1"
+    },
+    {
+        "slug": "root-of-all-pain",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ZhQWnQ0500AAtjDb"
+    },
+    {
+        "slug": "scan-environment",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.nf8q0zvJDnnkzANe"
+    },
+    {
+        "slug": "scrap-shell",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.rBlHYUZH1anYD4cg"
+    },
+    {
+        "slug": "scrap-spray",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.dO7QnIrHTwmCzKQB"
+    },
+    {
+        "slug": "seek-the-stars",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.3VucgRc8FRPGy9NI"
+    },
+    {
+        "slug": "selective-invisibility",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.L6Gww2b2YVM3q0ZQ"
+    },
+    {
+        "slug": "servoshell",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.BVuU71ri9jdxyMZW"
+    },
+    {
+        "slug": "shadow-prison",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.pgjlPNfXCpEYyLVu"
+    },
+    {
+        "slug": "shadow-snap",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.uh9Br4yrKvJA6zq0"
+    },
+    {
+        "slug": "share-pain",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.EhN3GjdjXChMdiFk"
+    },
+    {
+        "slug": "shield-wall",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.i4KJpgO0nv6TY73L"
+    },
+    {
+        "slug": "shifting-surge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa"
+    },
+    {
+        "slug": "short-circuit-reality",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.4WIa2Bq7DVgMZfaO"
+    },
+    {
+        "slug": "shuffle-repeat",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.AlYzxLKWZujnzsjJ"
+    },
+    {
+        "slug": "sift-the-sphere",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc"
+    },
+    {
+        "slug": "singlemind",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.NpsEhi5m9SUm0zqV"
+    },
+    {
+        "slug": "singularity-seed",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.aPZMapuunaNpxubp"
+    },
+    {
+        "slug": "skim-data",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.v2S6tlilNbA4uGdM"
+    },
+    {
+        "slug": "skyfire-wings",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.VmtQlZqeraTv0Eer"
+    },
+    {
+        "slug": "slice-reality",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.a02hsymtiVRQvh3i"
+    },
+    {
+        "slug": "sonic-scream",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.QpP30fcEl4NGjHwo"
+    },
+    {
+        "slug": "soul-surge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.HPHr5aoLMH4eVwaw"
+    },
+    {
+        "slug": "spark-of-the-spirit",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.S1nvwfmweG4AEGGW"
+    },
+    {
+        "slug": "speak-with-computers",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT"
+    },
+    {
+        "slug": "speedrun",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.9Jam9fULcLHFDW32"
+    },
+    {
+        "slug": "spells",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.i7qbqqdx4UIIzJID"
+    },
+    {
+        "slug": "stumble",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jgN33YSYXB8iIHTw"
+    },
+    {
+        "slug": "subjective-reality",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.CptKtBneM7od45nc"
+    },
+    {
+        "slug": "summon-drift-prophet",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.IKzuw8XgMMw7ErSJ"
+    },
+    {
+        "slug": "summon-giant-robot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.UDhfM3MWs5yAsCvx"
+    },
+    {
+        "slug": "summon-robot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.KlJEDmAOk1ztdNFf"
+    },
+    {
+        "slug": "supercharge-armor",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.0BaSs02dBiL2ASBO"
+    },
+    {
+        "slug": "supercharge-prism",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.WWkRdbzGnP8nVKIv"
+    },
+    {
+        "slug": "supercharge-satellite",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Is46i6efWR9TqF3e"
+    },
+    {
+        "slug": "supercharge-synapses",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.4RKn711m9r9Szu0h"
+    },
+    {
+        "slug": "supercharge-weapon",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.SbBqa1HStMrV47fb"
+    },
+    {
+        "slug": "sure-tracking",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.UeodgQQ4yBFDOPEK"
+    },
+    {
+        "slug": "surveillance-vision",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.cn0QFZOBORN9mwr0"
+    },
+    {
+        "slug": "tech-intuition",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.A09nTb61ceLF27vX"
+    },
+    {
+        "slug": "technological-combustion",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.e65BnxbVVAMZ3Kqt"
+    },
+    {
+        "slug": "technomancer",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ocVIlQllxG9nR650"
+    },
+    {
+        "slug": "technophobia",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.fs6YggxBweDzV3yG"
+    },
+    {
+        "slug": "telekinetic-strangulation",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.OudLZtxmg6gI1UEL"
+    },
+    {
+        "slug": "telekinetic-tantrum",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.64DDZxOrmr4ddqs2"
+    },
+    {
+        "slug": "temporal-bullets",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.H0WECXb2wvTHT9yk"
+    },
+    {
+        "slug": "time-loop",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.HzFdtjvRCFpb0NrS"
+    },
+    {
+        "slug": "times-edge",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.GdlG9a4o0ax0F2HT"
+    },
+    {
+        "slug": "torrent-spell",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.83y4gDfizNDza0BC"
+    },
+    {
+        "slug": "transfer-consciousness",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.iPfHkWGAwocCqU1E"
+    },
+    {
+        "slug": "turbulent-toys",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.jAPEfvqa62jUPuL6"
+    },
+    {
+        "slug": "twisted-vision",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.XhypWjpV3NP76ahy"
+    },
+    {
+        "slug": "upgrade-construct",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.nMOmER5WBdCEkn6v"
+    },
+    {
+        "slug": "vague-idea",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.8FT564z5zMQVZNih"
+    },
+    {
+        "slug": "verdant-code",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.hk2mTLH9DIvNqDuS"
+    },
+    {
+        "slug": "vibe-check",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl"
+    },
+    {
+        "slug": "viper",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.RMpV7QYkjF4CLogE"
+    },
+    {
+        "slug": "vital-rebirth",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.MTulATAiOZfZNQ9d"
+    },
+    {
         "slug": "vitality-nova",
         "uuid": "Compendium.sf2e-anachronism.spells.Item.zzi7LUKxKNWr5GsG"
+    },
+    {
+        "slug": "vitality-web",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.6HMiN0oQzeoYR3it"
+    },
+    {
+        "slug": "void-scour",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.x21WInzhprQHMyKT"
+    },
+    {
+        "slug": "void-seed",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.FIW0VpGULprL2u8J"
+    },
+    {
+        "slug": "void-vessel",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.sTpdXXaaKhoGOIxh"
+    },
+    {
+        "slug": "void-whispers",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.qkehzRdn7JeGrR6E"
+    },
+    {
+        "slug": "wall-of-coiling-lightning",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.vgagfjqR9N572poC"
+    },
+    {
+        "slug": "wall-of-junk",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.bTTakzdSo2S8fX92"
+    },
+    {
+        "slug": "wall-of-plasma",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.dRP4Imw3RJNQqEgc"
+    },
+    {
+        "slug": "wall-of-steel",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.fRT0T9sbd8zWc1q9"
+    },
+    {
+        "slug": "warp-presence",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.tZQpEnaFqwmU4AMZ"
+    },
+    {
+        "slug": "warp-probability",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.KOkGLXwOBAIlczzk"
+    },
+    {
+        "slug": "warp-terrain",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.TN2pHF9l3k4ZJ7di"
+    },
+    {
+        "slug": "warp-time",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.1gkdgFwKfAoQx163"
+    },
+    {
+        "slug": "warp-world",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.9w90nlUdV5HBRWFm"
+    },
+    {
+        "slug": "wave-of-warning",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.kTzbLqmqPcZwOa5F"
+    },
+    {
+        "slug": "weight-of-ages",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.7Ib3qxIC0bFD3ued"
+    },
+    {
+        "slug": "wild-bond",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.ssOpTABjuHAqNTPu"
+    },
+    {
+        "slug": "wishborne-shot",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.NjsSsNlo2H0Duj7A"
+    },
+    {
+        "slug": "wisp-ally",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.Sqo1uzSmebVWpqoT"
+    },
+    {
+        "slug": "witchwarper",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.AF5tLnq9AryanMqw"
+    },
+    {
+        "slug": "x-ray-vision",
+        "uuid": "Compendium.sf2e-anachronism.spells.Item.DPP4TW5FxE85XPKZ"
     }
 ]

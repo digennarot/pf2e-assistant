@@ -5,6 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [8.2.0] - 2026-12-28
+
+PF2e System v8.7.2 Update
+SF2e System v1.7.2 Update
+Foundry VTT v14.371 Update
+
+### Added
+
+- Automations for new and updated consumables, including fairy pies, filling porridge, magic mushrooms, martial mayhem and megaphone mutagens, energy ointment, night sky elixir, emetic paste, burial oil, mud pie, oil of skating, scholar's drop, sure-step potion, wax candy ear, belly button cotton candy, fairy cakes, and sparkling pomegranate
+- Energy Vulnerability rune automation
+- Animal Form, Clouded Focus, Commune with Corazal, Mirror Image, Tenebrous Freedom, Tiny Wings, and Web spell automations
+- Gremlin Lice, Green Thumb, Unluck, and Witticism action automations
+- Condemn Soul, Don't Stop Dancing, and Token of Inspiration feat automations
+
+### Changed
+
+- Refreshed PF2e, SF2e, and Anachronism compendium snapshots, including Feybound and Vaultlines content
+- Updated rule element schemas for PF2e v8.7.2, including ItemAlteration area support and token rule changes
+- Updated NPC class DC handling and Vengeful Demon's Tears effect reference
+- Added compendium reference validation script (`pnpm check:compendium`)
+
 ## [8.1.6] - 2026-10-22
 
 ### Fixed
@@ -623,6 +644,7 @@ I don't remember all the changes that I made before I stopped working on this fo
 - Auto Self-Applied Effects (This is disabled if PF2e Toolbelt is doing this as well)
 - Swashbuckler Panache
 
+[8.2.0]: https://github.com/digennarot/pf2e-assistant/compare/v8.1.6...v8.2.0
 [8.1.6]: https://github.com/digennarot/pf2e-assistant/compare/v8.1.5...v8.1.6
 [8.1.5]: https://github.com/digennarot/pf2e-assistant/compare/v8.1.4...v8.1.5
 [8.1.4]: https://github.com/digennarot/pf2e-assistant/compare/v8.1.3...v8.1.4

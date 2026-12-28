@@ -1,67 +1,375 @@
 [
     {
-        "slug": "versed",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.1UDBixyOSXzgK5AJ"
+        "slug": "android",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.xZRlnGlv6ZXcVqYs"
     },
     {
         "slug": "anosmatic",
         "uuid": "Compendium.sf2e.ancestry-features.Item.28lx1QfVJpDl3JXX"
     },
     {
-        "slug": "empathetic-whiskers",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.3omvgq1I5syUA01Z"
+        "slug": "astrazoan",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.S5aQqd74DLMimD9K"
     },
     {
-        "slug": "keen-eyes",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.4soZKLHFx2MoAtr7"
+        "slug": "atraxid",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.0IURA3mcWRigOei1"
     },
     {
-        "slug": "psychic-reverb",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.5KNuFBPzyGiicXWt"
+        "slug": "atrophied",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.STjiyuU7xqYmomSP"
     },
     {
-        "slug": "magical-sense",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.6Br8G6BBZ0xWw7Pj"
+        "slug": "bantrid",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.WHvZnOBz73nTHqQa"
+    },
+    {
+        "slug": "barathu",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.qoZmh5Jkm74A7p6p"
+    },
+    {
+        "slug": "binnaquid",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.UCVtVnMIKbma23wU"
+    },
+    {
+        "slug": "breath-control",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.dkvId5IU5loD1Yoj"
+    },
+    {
+        "slug": "breathing-underwater",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.937FNpjB502lr59N"
+    },
+    {
+        "slug": "brenneri",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.63yGDkE1jNBaIuvZ"
+    },
+    {
+        "slug": "change-shape",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.zwWVolr4HkM5jjcQ"
+    },
+    {
+        "slug": "clan-crystal",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.cZyhFXHxnmtK0hlY"
+    },
+    {
+        "slug": "climbing-prowess",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.zQz0cKBVFfsf7F2c"
+    },
+    {
+        "slug": "cold-adapted",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.KRRhNw25Ys5PO9Zf"
+    },
+    {
+        "slug": "constructed",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.mnhmhOKWLiOD0lev"
+    },
+    {
+        "slug": "contained-emotions",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.NGInnZ5bj0dF1fo7"
+    },
+    {
+        "slug": "contemplative",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.dHDDKb78TfHZtlba"
+    },
+    {
+        "slug": "copaxi",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.1oEtTfrxsPIXceoE"
+    },
+    {
+        "slug": "dermal-hearing",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ILoviAz7qaWDLhBL"
     },
     {
         "slug": "direct-approach",
         "uuid": "Compendium.sf2e.ancestry-features.Item.6P6aYbBM60Utfpvb"
     },
     {
-        "slug": "wasteland-survivor",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.6o7O13zkqKE1kvgQ"
+        "slug": "dragonkin",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.23xpgDGd3Oq6Kqdv"
     },
     {
-        "slug": "epistemological-approach",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.7bFmTijc6FFe3hGB"
+        "slug": "dwarf",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.UQzbX54JVTdRIFws"
     },
     {
-        "slug": "vestigial-arms",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.7fmg8bbKHOinq4tR"
+        "slug": "elebrian",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.4xqYIOiGTAoi9hOw"
     },
     {
-        "slug": "genetic-adaptation",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.83O5vLT0CiahoOds"
+        "slug": "emotionsense",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.TqFZu441oj9dqTuv"
+    },
+    {
+        "slug": "empathetic-whiskers",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.3omvgq1I5syUA01Z"
     },
     {
         "slug": "energy-wings",
         "uuid": "Compendium.sf2e.ancestry-features.Item.B7iYVc6y7zKniJkX"
     },
     {
-        "slug": "notched-ears",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.BLGfR2qmVYSy1NLt"
+        "slug": "epistemological-approach",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.7bFmTijc6FFe3hGB"
+    },
+    {
+        "slug": "fire-breath",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.jjVH7W3IhgaJ5Yct"
+    },
+    {
+        "slug": "fonqugon",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.gBf1cilfjF66RbUr"
+    },
+    {
+        "slug": "four-armed",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.jwBbIr07dlAfrow8"
+    },
+    {
+        "slug": "frame",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.6S8la9YRD0bjLHdM"
+    },
+    {
+        "slug": "g-folian",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.4vFhMnfI4r9uTfz1"
+    },
+    {
+        "slug": "genetic-adaptation",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.83O5vLT0CiahoOds"
+    },
+    {
+        "slug": "gnarefuroid",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.05Vye7eyP1YHMSYJ"
+    },
+    {
+        "slug": "goblin",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.zfngJuNNUPaE7w2Q"
+    },
+    {
+        "slug": "gravitational-adept",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.I26YI0Z054KpcbZo"
+    },
+    {
+        "slug": "gravitational-hands",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.GJi8gG8etFeRPFhB"
+    },
+    {
+        "slug": "gravitonic-attunement",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.GnuQeSpmucbSiAsU"
+    },
+    {
+        "slug": "halfling",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.cpRg1hlixFDIlbPR"
+    },
+    {
+        "slug": "hardlight-body",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.nURQYDhvY8VrIaAD"
+    },
+    {
+        "slug": "hardlight-healing",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.47SUzVIpL72TPLTs"
+    },
+    {
+        "slug": "hardor",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.KNoFcvOtFrkRzoTA"
+    },
+    {
+        "slug": "healing-circuits",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.9VUP63tlnSxhS7CB"
+    },
+    {
+        "slug": "horns",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.BBQnjwn8XylzVRP2"
+    },
+    {
+        "slug": "hydration",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ViiaTAW4zaoaYeim"
+    },
+    {
+        "slug": "ijtikri",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.wzs4Bzb4AgsPCRA6"
+    },
+    {
+        "slug": "ikeshti",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.YZa9tJq0nfK1UCuJ"
+    },
+    {
+        "slug": "izalguun",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.CuBBgttD6aKa7mUe"
+    },
+    {
+        "slug": "kalo",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.5ZRzDJeRX8mB35LJ"
+    },
+    {
+        "slug": "kasatha",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.oQ4txCtgxHfV4hiK"
+    },
+    {
+        "slug": "keen-eyes",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.4soZKLHFx2MoAtr7"
+    },
+    {
+        "slug": "khizar",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.2bfWPggsXX7GgTfj"
+    },
+    {
+        "slug": "land-on-your-feet",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.y67VoRoZSeWhLw7f"
+    },
+    {
+        "slug": "leshy",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.CgM2Brf6XuJyTrBr"
     },
     {
         "slug": "lfan",
         "uuid": "Compendium.sf2e.ancestry-features.Item.DOjj7rN4qGB5OVTR"
     },
     {
-        "slug": "slime-squirt",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.F7aBUHwgBVRdyZJe"
+        "slug": "limited-telepathy",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.N9EDgQPjWcSS6rSb"
     },
     {
-        "slug": "gravitational-hands",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.GJi8gG8etFeRPFhB"
+        "slug": "living-hologram",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.QPYs8E0dFNXI0LIk"
+    },
+    {
+        "slug": "madrosarai",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.nJmSTeABFlZOmqMJ"
+    },
+    {
+        "slug": "magical-sense",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.6Br8G6BBZ0xWw7Pj"
+    },
+    {
+        "slug": "mantle",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.W0H7J1XQvkF1pfMD"
+    },
+    {
+        "slug": "maraquoi",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.xFZHoDsWKrkQ2v3W"
+    },
+    {
+        "slug": "moyishuu",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.93ihC6zf11zcGP3s"
+    },
+    {
+        "slug": "mutant-goblin-mutation",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.hm8C2R9t2OLhmdwO"
+    },
+    {
+        "slug": "notched-ears",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.BLGfR2qmVYSy1NLt"
+    },
+    {
+        "slug": "novian",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.3ZrJL1xIMN3WVSWH"
+    },
+    {
+        "slug": "nuar",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.UkyyUQpzJscVHc6Q"
+    },
+    {
+        "slug": "oozy",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.KdvAXgQjobP2bCDa"
+    },
+    {
+        "slug": "ord",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.5e4VtCvLVUD5xEcT"
+    },
+    {
+        "slug": "osharu",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ZpVdzkN1xrAuQNSN"
+    },
+    {
+        "slug": "partner-bond",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.fD4YQ2Hq7929t8p2"
+    },
+    {
+        "slug": "phasoq",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.6bmJ7VAgPZw3lme2"
+    },
+    {
+        "slug": "plant-nourishment-hardor",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.wFsHA4FdzLfOx5gM"
+    },
+    {
+        "slug": "plant-nourishment-leshy",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ZsvWlWr1FrZzlsdF"
+    },
+    {
+        "slug": "posture",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.Nu6sFTIwgm6aFNKv"
+    },
+    {
+        "slug": "precise-hearing",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ry8LM7k59klVvYM8"
+    },
+    {
+        "slug": "prehensile-tail",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.Ivsy7iTMPjhDMTYs"
+    },
+    {
+        "slug": "psychic-reverb",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.5KNuFBPzyGiicXWt"
+    },
+    {
+        "slug": "raxilite",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.DlK0wsShKFUvQ97N"
+    },
+    {
+        "slug": "regenerative-evolution",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.rwdjsNymGgpO9UBK"
+    },
+    {
+        "slug": "restless",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.InbIJ9uNN8FCZf5q"
+    },
+    {
+        "slug": "robotic-body",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.WFqV4kP1Kw7Uy8BQ"
+    },
+    {
+        "slug": "ryphorian",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.QK4Sedhsygt5dHEa"
+    },
+    {
+        "slug": "sarcesian",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.q0V6WBmimSXmqjx3"
+    },
+    {
+        "slug": "sensory-diversity",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.cuEGqGBU1pRhMW1D"
+    },
+    {
+        "slug": "shared",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.3AoOSuz2VTThRLeZ"
+    },
+    {
+        "slug": "sharp-teeth",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.sW4ObB8wyLPPYvGj"
+    },
+    {
+        "slug": "shobhad",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ZCxELdcTKliFGkqV"
+    },
+    {
+        "slug": "sightless",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.NFwrlLWp7PmEFnOx"
+    },
+    {
+        "slug": "six-armed",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.cIrL2cSC1rCIBVDa"
+    },
+    {
+        "slug": "skin-artistry",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.MdTRXNko3s5zKgEp"
+    },
+    {
+        "slug": "skittermander",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.ObNmGtwVtX5Ehb0n"
+    },
+    {
+        "slug": "slime-squirt",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.F7aBUHwgBVRdyZJe"
     },
     {
         "slug": "solar-luminance",
@@ -72,119 +380,75 @@
         "uuid": "Compendium.sf2e.ancestry-features.Item.GTu6cVQbHXvIsRRl"
     },
     {
-        "slug": "gravitonic-attunement",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.GnuQeSpmucbSiAsU"
+        "slug": "sro",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.fB9ebtnN3yD6eJM8"
     },
     {
-        "slug": "thoughtsense",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.HOYa3N9R5VLS1kvv"
-    },
-    {
-        "slug": "dermal-hearing",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.ILoviAz7qaWDLhBL"
-    },
-    {
-        "slug": "restless",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.InbIJ9uNN8FCZf5q"
-    },
-    {
-        "slug": "prehensile-tail",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.Ivsy7iTMPjhDMTYs"
-    },
-    {
-        "slug": "cold-adapted",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.KRRhNw25Ys5PO9Zf"
-    },
-    {
-        "slug": "oozy",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.KdvAXgQjobP2bCDa"
-    },
-    {
-        "slug": "limited-telepathy",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.N9EDgQPjWcSS6rSb"
-    },
-    {
-        "slug": "contained-emotions",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.NGInnZ5bj0dF1fo7"
-    },
-    {
-        "slug": "posture",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.Nu6sFTIwgm6aFNKv"
+        "slug": "stowaway",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.BIjTWXIbLqrFFBOx"
     },
     {
         "slug": "suspended-respiration",
         "uuid": "Compendium.sf2e.ancestry-features.Item.QurWzrxrUpo2ywih"
     },
     {
-        "slug": "atrophied",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.STjiyuU7xqYmomSP"
+        "slug": "thoughtsense",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.HOYa3N9R5VLS1kvv"
     },
     {
-        "slug": "emotionsense",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.TqFZu441oj9dqTuv"
+        "slug": "trox",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.L3ecPM31c7Jim8YN"
     },
     {
-        "slug": "hydration",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.ViiaTAW4zaoaYeim"
+        "slug": "twice-the-training",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.R420OSfns4LUH5N2"
     },
     {
-        "slug": "mantle",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.W0H7J1XQvkF1pfMD"
-    },
-    {
-        "slug": "plant-nourishment",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.ZsvWlWr1FrZzlsdF"
-    },
-    {
-        "slug": "six-armed",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.cIrL2cSC1rCIBVDa"
-    },
-    {
-        "slug": "clan-crystal",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.cZyhFXHxnmtK0hlY"
-    },
-    {
-        "slug": "sensory-diversity",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.cuEGqGBU1pRhMW1D"
-    },
-    {
-        "slug": "breath-control",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.dkvId5IU5loD1Yoj"
-    },
-    {
-        "slug": "partner-bond",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.fD4YQ2Hq7929t8p2"
-    },
-    {
-        "slug": "mutant-goblin-mutation",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.hm8C2R9t2OLhmdwO"
-    },
-    {
-        "slug": "fire-breath",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.jjVH7W3IhgaJ5Yct"
-    },
-    {
-        "slug": "four-armed",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.jwBbIr07dlAfrow8"
-    },
-    {
-        "slug": "constructed",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.mnhmhOKWLiOD0lev"
+        "slug": "urog",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.gbbPPt86WwQ8erW6"
     },
     {
         "slug": "verdant",
         "uuid": "Compendium.sf2e.ancestry-features.Item.n9vli6v60O21ELYs"
     },
     {
-        "slug": "regenerative-evolution",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.rwdjsNymGgpO9UBK"
+        "slug": "versed",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.1UDBixyOSXzgK5AJ"
     },
     {
-        "slug": "sharp-teeth",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.sW4ObB8wyLPPYvGj"
+        "slug": "verthani",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.oqmdWvTX1tZobtg1"
     },
     {
-        "slug": "change-shape",
-        "uuid": "Compendium.sf2e.ancestry-features.Item.zwWVolr4HkM5jjcQ"
+        "slug": "vestigial-arms",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.7fmg8bbKHOinq4tR"
+    },
+    {
+        "slug": "virtual-storage",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.WE5XZOI2GDJjtLIH"
+    },
+    {
+        "slug": "vlaka",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.Lpi5YguBM1k99Tde"
+    },
+    {
+        "slug": "vulkarisu",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.2yjMtjNck1R8XSd4"
+    },
+    {
+        "slug": "wakeful",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.wVR5Ev1UozWrrHb9"
+    },
+    {
+        "slug": "wasteland-survivor",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.6o7O13zkqKE1kvgQ"
+    },
+    {
+        "slug": "worlanisi",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.HPTJfcMQVCRpJhBB"
+    },
+    {
+        "slug": "ysoki",
+        "uuid": "Compendium.sf2e.ancestry-features.Item.dKYM718v9orS3Lh3"
     }
 ]

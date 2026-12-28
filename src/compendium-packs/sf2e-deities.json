@@ -1,114 +1,150 @@
 [
     {
-        "slug": "urgathoa",
-        "uuid": "Compendium.sf2e.deities.Item.22n3N47sqbqbDxbp"
+        "slug": "abadar",
+        "uuid": "Compendium.sf2e.deities.Item.d56paSkcwvll2OhR"
     },
     {
-        "slug": "oras",
-        "uuid": "Compendium.sf2e.deities.Item.5uQoTXSUuoJv1VMt"
-    },
-    {
-        "slug": "lao-shu-po",
-        "uuid": "Compendium.sf2e.deities.Item.7N23JPmpkjz88mao"
-    },
-    {
-        "slug": "meyel",
-        "uuid": "Compendium.sf2e.deities.Item.8KdiTOuKttm4njGx"
-    },
-    {
-        "slug": "sarenrae",
-        "uuid": "Compendium.sf2e.deities.Item.BNycwu3I21dTh4D9"
-    },
-    {
-        "slug": "talavet",
-        "uuid": "Compendium.sf2e.deities.Item.CYUkMkhXSnZPLLhr"
-    },
-    {
-        "slug": "song-of-silence",
-        "uuid": "Compendium.sf2e.deities.Item.FEAa2RKdETHhuwnL"
-    },
-    {
-        "slug": "lissala",
-        "uuid": "Compendium.sf2e.deities.Item.G8v5Gx6hSHYJKO4A"
+        "slug": "angradd",
+        "uuid": "Compendium.sf2e.deities.Item.Xb1N5YfxboJH26Jh"
     },
     {
         "slug": "atheism",
         "uuid": "Compendium.sf2e.deities.Item.JDbrj8aKkLzdn8BU"
     },
     {
-        "slug": "green-faith",
-        "uuid": "Compendium.sf2e.deities.Item.KT7HKL7vbZEwbzX4"
-    },
-    {
-        "slug": "the-devourer",
-        "uuid": "Compendium.sf2e.deities.Item.Kuw0nT06iQKUjXmy"
-    },
-    {
         "slug": "battle-saints",
         "uuid": "Compendium.sf2e.deities.Item.MPol496nDguPTmCU"
     },
     {
-        "slug": "eloritu",
-        "uuid": "Compendium.sf2e.deities.Item.N1eCNDynvJFIl154"
+        "slug": "besmara",
+        "uuid": "Compendium.sf2e.deities.Item.wkDOeK7ENz1ra8IC"
     },
     {
-        "slug": "triune",
-        "uuid": "Compendium.sf2e.deities.Item.OSQPUVZrtxJUisPa"
+        "slug": "cavrabon",
+        "uuid": "Compendium.sf2e.deities.Item.aRDvLFdJKLqax22f"
     },
     {
-        "slug": "zon-shelyn",
-        "uuid": "Compendium.sf2e.deities.Item.P8SXe1RC7PTR2384"
+        "slug": "chaldira",
+        "uuid": "Compendium.sf2e.deities.Item.4GO4iT585ynLJnc8"
     },
     {
-        "slug": "pharasma",
-        "uuid": "Compendium.sf2e.deities.Item.QZD0u1jxwz0kj8uI"
-    },
-    {
-        "slug": "ibra",
-        "uuid": "Compendium.sf2e.deities.Item.VIrT7AMlWHNOlgPs"
-    },
-    {
-        "slug": "yaraesa",
-        "uuid": "Compendium.sf2e.deities.Item.YiV6Wd2OxCOxy00A"
-    },
-    {
-        "slug": "the-cycle",
-        "uuid": "Compendium.sf2e.deities.Item.ZiHWMKZk7bgwG8yC"
-    },
-    {
-        "slug": "abadar",
-        "uuid": "Compendium.sf2e.deities.Item.d56paSkcwvll2OhR"
+        "slug": "daikitsu",
+        "uuid": "Compendium.sf2e.deities.Item.M3eb94Nd6uXti2IK"
     },
     {
         "slug": "damoritosh",
         "uuid": "Compendium.sf2e.deities.Item.fjisjygyebkfu9pN"
     },
     {
-        "slug": "the-newborn",
-        "uuid": "Compendium.sf2e.deities.Item.frkwaiKRQnE8s5QQ"
+        "slug": "deities",
+        "uuid": "Compendium.sf2e.deities.Item.LVRXa990c8jTCYNh"
+    },
+    {
+        "slug": "desna",
+        "uuid": "Compendium.sf2e.deities.Item.JgqH3BhuEuA4Zyqs"
+    },
+    {
+        "slug": "eloritu",
+        "uuid": "Compendium.sf2e.deities.Item.N1eCNDynvJFIl154"
+    },
+    {
+        "slug": "faiths-and-philosophies",
+        "uuid": "Compendium.sf2e.deities.Item.ZWoqel73ThyF2kP4"
+    },
+    {
+        "slug": "green-faith",
+        "uuid": "Compendium.sf2e.deities.Item.KT7HKL7vbZEwbzX4"
     },
     {
         "slug": "hylax",
         "uuid": "Compendium.sf2e.deities.Item.fyVrRIME5ruQ61S9"
     },
     {
-        "slug": "weydan",
-        "uuid": "Compendium.sf2e.deities.Item.hrqNoz1QiA6z9LMV"
+        "slug": "ibra",
+        "uuid": "Compendium.sf2e.deities.Item.VIrT7AMlWHNOlgPs"
     },
     {
-        "slug": "prophecies-of-kalistrade",
-        "uuid": "Compendium.sf2e.deities.Item.lZ74P8kUA1ti808w"
+        "slug": "iomedae",
+        "uuid": "Compendium.sf2e.deities.Item.eErEiVmBqltYXFJ6"
     },
     {
         "slug": "lambatuin",
         "uuid": "Compendium.sf2e.deities.Item.o9dgag7sAiFUnN9I"
     },
     {
+        "slug": "lao-shu-po",
+        "uuid": "Compendium.sf2e.deities.Item.7N23JPmpkjz88mao"
+    },
+    {
+        "slug": "lissala",
+        "uuid": "Compendium.sf2e.deities.Item.G8v5Gx6hSHYJKO4A"
+    },
+    {
+        "slug": "meyel",
+        "uuid": "Compendium.sf2e.deities.Item.8KdiTOuKttm4njGx"
+    },
+    {
+        "slug": "nivi-rhombodazzle",
+        "uuid": "Compendium.sf2e.deities.Item.Mv6uTJLh3VGEoGLH"
+    },
+    {
+        "slug": "oras",
+        "uuid": "Compendium.sf2e.deities.Item.5uQoTXSUuoJv1VMt"
+    },
+    {
+        "slug": "pharasma",
+        "uuid": "Compendium.sf2e.deities.Item.QZD0u1jxwz0kj8uI"
+    },
+    {
+        "slug": "prophecies-of-kalistrade",
+        "uuid": "Compendium.sf2e.deities.Item.lZ74P8kUA1ti808w"
+    },
+    {
+        "slug": "sarenrae",
+        "uuid": "Compendium.sf2e.deities.Item.BNycwu3I21dTh4D9"
+    },
+    {
         "slug": "singularitism",
         "uuid": "Compendium.sf2e.deities.Item.uGKTEdsaAafTHu7C"
     },
     {
-        "slug": "besmara",
-        "uuid": "Compendium.sf2e.deities.Item.wkDOeK7ENz1ra8IC"
+        "slug": "song-of-silence",
+        "uuid": "Compendium.sf2e.deities.Item.FEAa2RKdETHhuwnL"
+    },
+    {
+        "slug": "talavet",
+        "uuid": "Compendium.sf2e.deities.Item.CYUkMkhXSnZPLLhr"
+    },
+    {
+        "slug": "the-cycle",
+        "uuid": "Compendium.sf2e.deities.Item.ZiHWMKZk7bgwG8yC"
+    },
+    {
+        "slug": "the-devourer",
+        "uuid": "Compendium.sf2e.deities.Item.Kuw0nT06iQKUjXmy"
+    },
+    {
+        "slug": "the-newborn",
+        "uuid": "Compendium.sf2e.deities.Item.frkwaiKRQnE8s5QQ"
+    },
+    {
+        "slug": "triune",
+        "uuid": "Compendium.sf2e.deities.Item.OSQPUVZrtxJUisPa"
+    },
+    {
+        "slug": "urgathoa",
+        "uuid": "Compendium.sf2e.deities.Item.22n3N47sqbqbDxbp"
+    },
+    {
+        "slug": "weydan",
+        "uuid": "Compendium.sf2e.deities.Item.hrqNoz1QiA6z9LMV"
+    },
+    {
+        "slug": "yaraesa",
+        "uuid": "Compendium.sf2e.deities.Item.YiV6Wd2OxCOxy00A"
+    },
+    {
+        "slug": "zon-shelyn",
+        "uuid": "Compendium.sf2e.deities.Item.P8SXe1RC7PTR2384"
     }
 ]

@@ -2,6 +2,7 @@
     "name": "pf2e-assistant",
     "scripts": {
         "build": "tsc --noEmit && vite build",
+        "check:compendium": "node ./build/check-compendium.ts",
         "changelog:create": "changelog --format markdownlint --create",
         "changelog:release": "changelog --format markdownlint --release",
         "compendium-packs": "node ./build/compendium-packs.ts",

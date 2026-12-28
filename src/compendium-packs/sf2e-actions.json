@@ -1,119 +1,483 @@
 [
     {
-        "slug": "beginners-luck",
-        "uuid": "Compendium.sf2e.actions.Item.00RryKnz4fXq455m"
+        "slug": "absorb-light",
+        "uuid": "Compendium.sf2e.actions.Item.JdLNIaTM4eyI9Luo"
     },
     {
-        "slug": "focus-senses",
-        "uuid": "Compendium.sf2e.actions.Item.0vqXr3SYakIa19k3"
+        "slug": "access-infosphere",
+        "uuid": "Compendium.sf2e.actions.Item.Yn4jLPVWVE1vtAaF"
     },
     {
-        "slug": "recall-knowledge",
-        "uuid": "Compendium.sf2e.actions.Item.1OagaWtBpVXExToo"
+        "slug": "activate-thrusters",
+        "uuid": "Compendium.sf2e.actions.Item.x8jlqzfOXEYzJ0Mp"
     },
     {
-        "slug": "treat-wounds",
-        "uuid": "Compendium.sf2e.actions.Item.1kGNdIIhuglAjIp9"
+        "slug": "adaptive-locomotion",
+        "uuid": "Compendium.sf2e.actions.Item.iIESt0oV0vobl41N"
     },
     {
-        "slug": "into-position",
-        "uuid": "Compendium.sf2e.actions.Item.1lkfbLoteDlzoqxb"
+        "slug": "administer-first-aid",
+        "uuid": "Compendium.sf2e.actions.Item.MHLuKy4nQO2Z4Am1"
     },
     {
-        "slug": "sense-motive",
-        "uuid": "Compendium.sf2e.actions.Item.1xRFPTFtWtGJ9ELw"
+        "slug": "aid",
+        "uuid": "Compendium.sf2e.actions.Item.HCl3pzVefiv9ZKQW"
     },
     {
-        "slug": "tumble-through",
-        "uuid": "Compendium.sf2e.actions.Item.21WIfSu7Xd7uKqV8"
+        "slug": "aim",
+        "uuid": "Compendium.sf2e.actions.Item.sLikawnrJJzHMYeC"
     },
     {
-        "slug": "retraining",
-        "uuid": "Compendium.sf2e.actions.Item.24PSsn1SKpUwYA1X"
+        "slug": "analyze-environment",
+        "uuid": "Compendium.sf2e.actions.Item.PKu1HhCbmhuwm82o"
     },
     {
-        "slug": "pick-a-lock",
-        "uuid": "Compendium.sf2e.actions.Item.2EE4aF4SZpYf0R6H"
+        "slug": "ancestry",
+        "uuid": "Compendium.sf2e.actions.Item.rNNBdDwRx7hiA7HV"
     },
     {
-        "slug": "high-jump",
-        "uuid": "Compendium.sf2e.actions.Item.2HJ4yuEFY1Cast4h"
+        "slug": "android",
+        "uuid": "Compendium.sf2e.actions.Item.vmj2HJrTXdCC0T8D"
     },
     {
-        "slug": "demoralize",
-        "uuid": "Compendium.sf2e.actions.Item.2u915NdUyQan6uKF"
+        "slug": "archetype",
+        "uuid": "Compendium.sf2e.actions.Item.CQ7zIBjgLSrzniYh"
     },
     {
-        "slug": "quantum-pulse",
-        "uuid": "Compendium.sf2e.actions.Item.30Nw5q4vWKCQIBIZ"
+        "slug": "area-fire",
+        "uuid": "Compendium.sf2e.actions.Item.oc0ZKnk5zD0GXqZi"
     },
     {
-        "slug": "change-shape",
-        "uuid": "Compendium.sf2e.actions.Item.34E7k2YRcsOU5uyl"
+        "slug": "arrest-a-fall",
+        "uuid": "Compendium.sf2e.actions.Item.qm7xptMSozAinnPS"
     },
     {
-        "slug": "feign-prone",
-        "uuid": "Compendium.sf2e.actions.Item.3In9EAqKoYiCDmz4"
-    },
-    {
-        "slug": "sustain",
-        "uuid": "Compendium.sf2e.actions.Item.3f5DMFu8fPiqHpRg"
+        "slug": "atraxid",
+        "uuid": "Compendium.sf2e.actions.Item.tS9y20YqwOFyQzbc"
     },
     {
         "slug": "attune",
         "uuid": "Compendium.sf2e.actions.Item.3xDhpvORBmK6AtcI"
     },
     {
-        "slug": "grab-an-edge",
-        "uuid": "Compendium.sf2e.actions.Item.3yoajuKjwHZ9ApUY"
+        "slug": "auto-fire",
+        "uuid": "Compendium.sf2e.actions.Item.6ctkxUnVwqooSvgg"
     },
     {
-        "slug": "subsist",
-        "uuid": "Compendium.sf2e.actions.Item.49y9Ec4bDii8pcD3"
+        "slug": "avert-gaze",
+        "uuid": "Compendium.sf2e.actions.Item.UWdRX1VelipCzrCg"
+    },
+    {
+        "slug": "avoid-notice",
+        "uuid": "Compendium.sf2e.actions.Item.IE2nThCmoyhQA0Jn"
+    },
+    {
+        "slug": "balance",
+        "uuid": "Compendium.sf2e.actions.Item.M76ycLAqHoAgbcej"
+    },
+    {
+        "slug": "barathu",
+        "uuid": "Compendium.sf2e.actions.Item.RHeKgMn8LO4ALp9W"
+    },
+    {
+        "slug": "basic",
+        "uuid": "Compendium.sf2e.actions.Item.1pu21KK6VviYz7fB"
+    },
+    {
+        "slug": "battle-gobbing",
+        "uuid": "Compendium.sf2e.actions.Item.fz1XOiQr3FJYRxJh"
+    },
+    {
+        "slug": "become-ooze",
+        "uuid": "Compendium.sf2e.actions.Item.pO1wkgklxp9j1taY"
+    },
+    {
+        "slug": "beginners-luck",
+        "uuid": "Compendium.sf2e.actions.Item.00RryKnz4fXq455m"
+    },
+    {
+        "slug": "big-wet-eye-blink",
+        "uuid": "Compendium.sf2e.actions.Item.VPUwqRHwijGcMVOH"
+    },
+    {
+        "slug": "board",
+        "uuid": "Compendium.sf2e.actions.Item.bG91dbtbgOnw7Ofx"
+    },
+    {
+        "slug": "borai",
+        "uuid": "Compendium.sf2e.actions.Item.v5qh3AHEIv66cxUZ"
+    },
+    {
+        "slug": "borrow-an-arcane-spell",
+        "uuid": "Compendium.sf2e.actions.Item.OizxuPb44g3eHPFh"
+    },
+    {
+        "slug": "bounce-back",
+        "uuid": "Compendium.sf2e.actions.Item.qOh7Oq5r9uc3EswW"
+    },
+    {
+        "slug": "brenneri",
+        "uuid": "Compendium.sf2e.actions.Item.9W1GmvcFuQUmzjgu"
+    },
+    {
+        "slug": "bribe-contact",
+        "uuid": "Compendium.sf2e.actions.Item.IGPbMkKjnlFW1w1a"
+    },
+    {
+        "slug": "burrow",
+        "uuid": "Compendium.sf2e.actions.Item.H6v1VgowHaKHnVlG"
+    },
+    {
+        "slug": "burrowing-charge",
+        "uuid": "Compendium.sf2e.actions.Item.7yLIUg2fqyn1GPYt"
+    },
+    {
+        "slug": "cartoonish-stretch",
+        "uuid": "Compendium.sf2e.actions.Item.gNTUSvR7Rnbz2qEW"
+    },
+    {
+        "slug": "cast-a-spell",
+        "uuid": "Compendium.sf2e.actions.Item.aBQ8ajvEBByv45yz"
+    },
+    {
+        "slug": "change-posture",
+        "uuid": "Compendium.sf2e.actions.Item.L2k363LraGLUZIgM"
+    },
+    {
+        "slug": "change-shape",
+        "uuid": "Compendium.sf2e.actions.Item.34E7k2YRcsOU5uyl"
+    },
+    {
+        "slug": "class",
+        "uuid": "Compendium.sf2e.actions.Item.pcrYSK7qHYMo6YmC"
+    },
+    {
+        "slug": "climb",
+        "uuid": "Compendium.sf2e.actions.Item.pprgrYQ1QnIDGZiy"
+    },
+    {
+        "slug": "coerce",
+        "uuid": "Compendium.sf2e.actions.Item.tHCqgwjtQtzNqVvd"
+    },
+    {
+        "slug": "command-an-animal",
+        "uuid": "Compendium.sf2e.actions.Item.q9nbyIF0PEBqMtYe"
+    },
+    {
+        "slug": "computers",
+        "uuid": "Compendium.sf2e.actions.Item.ObyQ5FYp8HIg42Nf"
+    },
+    {
+        "slug": "conceal-an-object",
+        "uuid": "Compendium.sf2e.actions.Item.qVNVSmsgpKFGk9hV"
+    },
+    {
+        "slug": "concentrate-light",
+        "uuid": "Compendium.sf2e.actions.Item.K37N5t6v7kgImnDN"
+    },
+    {
+        "slug": "contaminate",
+        "uuid": "Compendium.sf2e.actions.Item.lizh6clVUQm76uvK"
+    },
+    {
+        "slug": "contemplative",
+        "uuid": "Compendium.sf2e.actions.Item.RItQGbkREhQf1R1i"
+    },
+    {
+        "slug": "controlled-rage",
+        "uuid": "Compendium.sf2e.actions.Item.Mfih4GjatO1sw2Ug"
+    },
+    {
+        "slug": "coordinated-ambush",
+        "uuid": "Compendium.sf2e.actions.Item.8mIyIlniGH2SMO6B"
+    },
+    {
+        "slug": "copaxi",
+        "uuid": "Compendium.sf2e.actions.Item.JBX5zokBOqq8USWf"
+    },
+    {
+        "slug": "cosmic-blast",
+        "uuid": "Compendium.sf2e.actions.Item.VQH9rEQuNb06NQ4b"
+    },
+    {
+        "slug": "cover-tracks",
+        "uuid": "Compendium.sf2e.actions.Item.SB7cMECVtE06kByk"
+    },
+    {
+        "slug": "craft",
+        "uuid": "Compendium.sf2e.actions.Item.rmwa3OyhTZ2i2AHl"
+    },
+    {
+        "slug": "crawl",
+        "uuid": "Compendium.sf2e.actions.Item.Tj055UcNm6UEgtCg"
+    },
+    {
+        "slug": "create-a-diversion",
+        "uuid": "Compendium.sf2e.actions.Item.GkmbTGfg8KcgynOA"
+    },
+    {
+        "slug": "create-forgery",
+        "uuid": "Compendium.sf2e.actions.Item.ftG89SjTSa9DYDOD"
+    },
+    {
+        "slug": "dance-partner",
+        "uuid": "Compendium.sf2e.actions.Item.rlhZC1VPq3XixagS"
+    },
+    {
+        "slug": "dazzling-shell",
+        "uuid": "Compendium.sf2e.actions.Item.e2lugcxHnxTkQeMc"
+    },
+    {
+        "slug": "decipher-writing",
+        "uuid": "Compendium.sf2e.actions.Item.d9gbpiQjChYDYA2L"
+    },
+    {
+        "slug": "defend",
+        "uuid": "Compendium.sf2e.actions.Item.cYtYKa1gDEl7y2N0"
+    },
+    {
+        "slug": "deflect-force",
+        "uuid": "Compendium.sf2e.actions.Item.Hq7duW66un55uGoA"
+    },
+    {
+        "slug": "delay",
+        "uuid": "Compendium.sf2e.actions.Item.A72nHGUtNXgY5Ey9"
+    },
+    {
+        "slug": "demoralize",
+        "uuid": "Compendium.sf2e.actions.Item.2u915NdUyQan6uKF"
+    },
+    {
+        "slug": "deny-failure",
+        "uuid": "Compendium.sf2e.actions.Item.SdPRiTobzR8adtXq"
+    },
+    {
+        "slug": "deploy-mine",
+        "uuid": "Compendium.sf2e.actions.Item.ljJlGPTH8ZNH6DZj"
+    },
+    {
+        "slug": "deploy-turret",
+        "uuid": "Compendium.sf2e.actions.Item.i2EksIx4It5FW2NM"
+    },
+    {
+        "slug": "detect-magic",
+        "uuid": "Compendium.sf2e.actions.Item.Yb0C1uLzeHrVLl7a"
+    },
+    {
+        "slug": "detonate-mine",
+        "uuid": "Compendium.sf2e.actions.Item.x1XORr76jCEEDJJV"
     },
     {
         "slug": "digital-assessment",
         "uuid": "Compendium.sf2e.actions.Item.4oIErnhDm0qCCpxs"
     },
     {
-        "slug": "listen",
-        "uuid": "Compendium.sf2e.actions.Item.4yWUVp205mJWuqNI"
+        "slug": "disable-a-device",
+        "uuid": "Compendium.sf2e.actions.Item.cYdz2grcOcRt4jk6"
     },
     {
-        "slug": "game-face",
-        "uuid": "Compendium.sf2e.actions.Item.4yr6PSebbNdw9ofY"
+        "slug": "disable-hardlight-projector",
+        "uuid": "Compendium.sf2e.actions.Item.ojicKYAURtjCsFbD"
     },
     {
-        "slug": "influence",
-        "uuid": "Compendium.sf2e.actions.Item.6Oe9dg3Lu10slyeC"
+        "slug": "disarm",
+        "uuid": "Compendium.sf2e.actions.Item.Dt6B1slsBy8ipJu9"
     },
     {
-        "slug": "auto-fire",
-        "uuid": "Compendium.sf2e.actions.Item.6ctkxUnVwqooSvgg"
+        "slug": "discover",
+        "uuid": "Compendium.sf2e.actions.Item.JLPY5hl4qiJ1zLi1"
     },
     {
-        "slug": "puff-up",
-        "uuid": "Compendium.sf2e.actions.Item.6fsMvO0jXtK8gYkH"
+        "slug": "dismiss",
+        "uuid": "Compendium.sf2e.actions.Item.AjLSHZSWQ90exdLo"
     },
     {
-        "slug": "stunt",
-        "uuid": "Compendium.sf2e.actions.Item.7KMyRISNqp7JTzMn"
+        "slug": "doomsayers-litany",
+        "uuid": "Compendium.sf2e.actions.Item.CPO4LgkZPHIHQEB4"
     },
     {
-        "slug": "shove",
-        "uuid": "Compendium.sf2e.actions.Item.7blmbDrQFNfdT731"
+        "slug": "download-spell",
+        "uuid": "Compendium.sf2e.actions.Item.oXWJZMspGhDK93Nz"
+    },
+    {
+        "slug": "downtime",
+        "uuid": "Compendium.sf2e.actions.Item.2vLo7V44Xljj0RpH"
+    },
+    {
+        "slug": "dragon-breath-dragon-form",
+        "uuid": "Compendium.sf2e.actions.Item.yMt7EeLqxzM3WLgn"
+    },
+    {
+        "slug": "drill-rush",
+        "uuid": "Compendium.sf2e.actions.Item.JZGy20v74pSYR7yF"
+    },
+    {
+        "slug": "drive",
+        "uuid": "Compendium.sf2e.actions.Item.uS3qDAgOkZ7b8ERL"
+    },
+    {
+        "slug": "drop-prone",
+        "uuid": "Compendium.sf2e.actions.Item.HYNhdaPtF1QmQbR3"
+    },
+    {
+        "slug": "earn-income",
+        "uuid": "Compendium.sf2e.actions.Item.QyzlsLrqM0EEwd7j"
+    },
+    {
+        "slug": "eccentric-orbit",
+        "uuid": "Compendium.sf2e.actions.Item.fQJ8xyZH3Dch5xtN"
+    },
+    {
+        "slug": "elebrian",
+        "uuid": "Compendium.sf2e.actions.Item.YJj6PYNUfGK9x7vc"
+    },
+    {
+        "slug": "electrical-discharge",
+        "uuid": "Compendium.sf2e.actions.Item.CBULws7KXkyaDjxx"
+    },
+    {
+        "slug": "emoji-burst",
+        "uuid": "Compendium.sf2e.actions.Item.v6ITmtsDt1ZvGmK6"
+    },
+    {
+        "slug": "empathic-assistance",
+        "uuid": "Compendium.sf2e.actions.Item.ntmBjxw7Hw81Fogq"
+    },
+    {
+        "slug": "entu-colony",
+        "uuid": "Compendium.sf2e.actions.Item.96zlgYsqXA9ntgFb"
+    },
+    {
+        "slug": "envoy",
+        "uuid": "Compendium.sf2e.actions.Item.0U62F6g8AM76yfbe"
+    },
+    {
+        "slug": "escape",
+        "uuid": "Compendium.sf2e.actions.Item.SkZAQRkLLkmBQNB9"
+    },
+    {
+        "slug": "eureka",
+        "uuid": "Compendium.sf2e.actions.Item.IiZ5mIM3AG77E09x"
+    },
+    {
+        "slug": "exploration",
+        "uuid": "Compendium.sf2e.actions.Item.tb9l5w0TxpwAJnk6"
+    },
+    {
+        "slug": "feign-prone",
+        "uuid": "Compendium.sf2e.actions.Item.3In9EAqKoYiCDmz4"
+    },
+    {
+        "slug": "feint",
+        "uuid": "Compendium.sf2e.actions.Item.QNAVeNKtHA0EUw4X"
+    },
+    {
+        "slug": "fidget",
+        "uuid": "Compendium.sf2e.actions.Item.gS62Drm7DuTrc9Y3"
+    },
+    {
+        "slug": "final-spite",
+        "uuid": "Compendium.sf2e.actions.Item.OZeiSC96aXiglPBK"
+    },
+    {
+        "slug": "fly",
+        "uuid": "Compendium.sf2e.actions.Item.cS9nfDRGD83bNU1p"
+    },
+    {
+        "slug": "focus-senses",
+        "uuid": "Compendium.sf2e.actions.Item.0vqXr3SYakIa19k3"
+    },
+    {
+        "slug": "follow-the-expert",
+        "uuid": "Compendium.sf2e.actions.Item.tfa4Sh7wcxCEqL29"
+    },
+    {
+        "slug": "force-open",
+        "uuid": "Compendium.sf2e.actions.Item.SjmKHgI7a5Z9JzBx"
+    },
+    {
+        "slug": "foresight",
+        "uuid": "Compendium.sf2e.actions.Item.VOEWhPQfN3lvHivK"
     },
     {
         "slug": "forge-credentials",
         "uuid": "Compendium.sf2e.actions.Item.7dq6bpYvLArJ5odx"
     },
     {
-        "slug": "tactical-symbiosis",
-        "uuid": "Compendium.sf2e.actions.Item.81EiW8ycG0Tmyl7x"
+        "slug": "g-folian",
+        "uuid": "Compendium.sf2e.actions.Item.PKwO1n9rSUzny9Cm"
     },
     {
-        "slug": "coordinated-ambush",
-        "uuid": "Compendium.sf2e.actions.Item.8mIyIlniGH2SMO6B"
+        "slug": "gain-contact",
+        "uuid": "Compendium.sf2e.actions.Item.MLchOIG6uLvzK3r0"
+    },
+    {
+        "slug": "game-face",
+        "uuid": "Compendium.sf2e.actions.Item.4yr6PSebbNdw9ofY"
+    },
+    {
+        "slug": "gather-information",
+        "uuid": "Compendium.sf2e.actions.Item.plBGdZhqq5JBl1D8"
+    },
+    {
+        "slug": "gear-array",
+        "uuid": "Compendium.sf2e.actions.Item.qeB3FN9AcGzEICjE"
+    },
+    {
+        "slug": "get-em",
+        "uuid": "Compendium.sf2e.actions.Item.cmCtfURzpbzkxWsy"
+    },
+    {
+        "slug": "ghost-tap",
+        "uuid": "Compendium.sf2e.actions.Item.JXQaCPCd10sE0Gaa"
+    },
+    {
+        "slug": "gnarefuroid",
+        "uuid": "Compendium.sf2e.actions.Item.0b8SM7O8WIhMEycv"
+    },
+    {
+        "slug": "goblin",
+        "uuid": "Compendium.sf2e.actions.Item.Y55Ckh8l1GOeT95o"
+    },
+    {
+        "slug": "goo-grab",
+        "uuid": "Compendium.sf2e.actions.Item.6YOkLkTcNWxROKEG"
+    },
+    {
+        "slug": "gossip",
+        "uuid": "Compendium.sf2e.actions.Item.BCp3tn2HATUOUEdQ"
+    },
+    {
+        "slug": "grab-an-edge",
+        "uuid": "Compendium.sf2e.actions.Item.3yoajuKjwHZ9ApUY"
+    },
+    {
+        "slug": "grapple",
+        "uuid": "Compendium.sf2e.actions.Item.PMbdMWc2QroouFGD"
+    },
+    {
+        "slug": "grenadier",
+        "uuid": "Compendium.sf2e.actions.Item.wDKwslHK0oiHhB3V"
+    },
+    {
+        "slug": "gunk-spray",
+        "uuid": "Compendium.sf2e.actions.Item.Wt3PzHoo3BauvifP"
+    },
+    {
+        "slug": "hack",
+        "uuid": "Compendium.sf2e.actions.Item.RF8xNJ8QsMwogerB"
+    },
+    {
+        "slug": "halfling",
+        "uuid": "Compendium.sf2e.actions.Item.56Rz12nJTwbU5pMS"
+    },
+    {
+        "slug": "hide",
+        "uuid": "Compendium.sf2e.actions.Item.XMcnh4cSI32tljXa"
+    },
+    {
+        "slug": "high-jump",
+        "uuid": "Compendium.sf2e.actions.Item.2HJ4yuEFY1Cast4h"
     },
     {
         "slug": "holo-roger",
@@ -124,783 +488,827 @@
         "uuid": "Compendium.sf2e.actions.Item.91vmptukrSFX9LLQ"
     },
     {
-        "slug": "tuck-and-roll",
-        "uuid": "Compendium.sf2e.actions.Item.9MaexGGEFV3tw5ea"
-    },
-    {
-        "slug": "redirect-energy",
-        "uuid": "Compendium.sf2e.actions.Item.9P2ZptR0PrYyiJFl"
-    },
-    {
-        "slug": "stop",
-        "uuid": "Compendium.sf2e.actions.Item.9gDMkIfDifh61yLz"
-    },
-    {
-        "slug": "skitter-idol-transformation",
-        "uuid": "Compendium.sf2e.actions.Item.9moYuimhiXJTkkkc"
-    },
-    {
-        "slug": "undo-undo",
-        "uuid": "Compendium.sf2e.actions.Item.A2T7BjMzvTg8KMMd"
-    },
-    {
-        "slug": "delay",
-        "uuid": "Compendium.sf2e.actions.Item.A72nHGUtNXgY5Ey9"
-    },
-    {
-        "slug": "impersonate",
-        "uuid": "Compendium.sf2e.actions.Item.AJstokjdG6iDjVjE"
-    },
-    {
-        "slug": "lucky-break",
-        "uuid": "Compendium.sf2e.actions.Item.AWjKNTF00nagdA7j"
-    },
-    {
-        "slug": "dismiss",
-        "uuid": "Compendium.sf2e.actions.Item.AjLSHZSWQ90exdLo"
-    },
-    {
-        "slug": "gossip",
-        "uuid": "Compendium.sf2e.actions.Item.BCp3tn2HATUOUEdQ"
-    },
-    {
-        "slug": "stride",
-        "uuid": "Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6"
-    },
-    {
-        "slug": "seek",
-        "uuid": "Compendium.sf2e.actions.Item.BlAOM2X92SI6HMtJ"
-    },
-    {
-        "slug": "doomsayers-litany",
-        "uuid": "Compendium.sf2e.actions.Item.CPO4LgkZPHIHQEB4"
-    },
-    {
-        "slug": "one-up",
-        "uuid": "Compendium.sf2e.actions.Item.CwOcMVOyIIWuJn0R"
-    },
-    {
-        "slug": "request",
-        "uuid": "Compendium.sf2e.actions.Item.DCb62iCBrJXy0Ik6"
-    },
-    {
-        "slug": "mucous-spurt",
-        "uuid": "Compendium.sf2e.actions.Item.DQSW4YEotxrLJIEl"
-    },
-    {
-        "slug": "disarm",
-        "uuid": "Compendium.sf2e.actions.Item.Dt6B1slsBy8ipJu9"
-    },
-    {
-        "slug": "isolated-spell-matrix",
-        "uuid": "Compendium.sf2e.actions.Item.E7HvICcH9CRAVzGc"
-    },
-    {
-        "slug": "track",
-        "uuid": "Compendium.sf2e.actions.Item.EA5vuSgJfiHH7plD"
-    },
-    {
-        "slug": "perform",
-        "uuid": "Compendium.sf2e.actions.Item.EEDElIyin4z60PXx"
-    },
-    {
-        "slug": "scout-location",
-        "uuid": "Compendium.sf2e.actions.Item.EcDcowQ8vS6cEfXd"
-    },
-    {
-        "slug": "investigate",
-        "uuid": "Compendium.sf2e.actions.Item.EwgTZBWsc8qKaViP"
-    },
-    {
-        "slug": "push-off",
-        "uuid": "Compendium.sf2e.actions.Item.FF5KgZHj345s2moq"
-    },
-    {
-        "slug": "create-a-diversion",
-        "uuid": "Compendium.sf2e.actions.Item.GkmbTGfg8KcgynOA"
-    },
-    {
-        "slug": "burrow",
-        "uuid": "Compendium.sf2e.actions.Item.H6v1VgowHaKHnVlG"
-    },
-    {
-        "slug": "aid",
-        "uuid": "Compendium.sf2e.actions.Item.HCl3pzVefiv9ZKQW"
-    },
-    {
-        "slug": "drop-prone",
-        "uuid": "Compendium.sf2e.actions.Item.HYNhdaPtF1QmQbR3"
-    },
-    {
-        "slug": "search-infosphere",
-        "uuid": "Compendium.sf2e.actions.Item.HnuFb8wzkKD0dRPN"
-    },
-    {
-        "slug": "deflect-force",
-        "uuid": "Compendium.sf2e.actions.Item.Hq7duW66un55uGoA"
-    },
-    {
-        "slug": "avoid-notice",
-        "uuid": "Compendium.sf2e.actions.Item.IE2nThCmoyhQA0Jn"
-    },
-    {
-        "slug": "bribe-contact",
-        "uuid": "Compendium.sf2e.actions.Item.IGPbMkKjnlFW1w1a"
-    },
-    {
-        "slug": "burrowing-charge",
-        "uuid": null
-    },
-    {
-        "slug": "implant-augmentation",
-        "uuid": "Compendium.sf2e.actions.Item.Iy3IsWEfMLGiVAPv"
-    },
-    {
-        "slug": "discover",
-        "uuid": "Compendium.sf2e.actions.Item.JLPY5hl4qiJ1zLi1"
-    },
-    {
-        "slug": "long-jump",
-        "uuid": "Compendium.sf2e.actions.Item.JUvAvruz7yRQXfz2"
-    },
-    {
-        "slug": "ghost-tap",
-        "uuid": "Compendium.sf2e.actions.Item.JXQaCPCd10sE0Gaa"
-    },
-    {
-        "slug": "drill-rush",
-        "uuid": "Compendium.sf2e.actions.Item.JZGy20v74pSYR7yF"
-    },
-    {
-        "slug": "absorb-light",
-        "uuid": "Compendium.sf2e.actions.Item.JdLNIaTM4eyI9Luo"
+        "slug": "hug-the-world",
+        "uuid": "Compendium.sf2e.actions.Item.e7Io0ZnzHuFD6yek"
     },
     {
         "slug": "hustle",
         "uuid": "Compendium.sf2e.actions.Item.JuqmIAnkL9hVGai8"
     },
     {
-        "slug": "line-up-the-shot",
-        "uuid": "Compendium.sf2e.actions.Item.K2wMNyK4JGwgrjVL"
+        "slug": "identify-magic",
+        "uuid": "Compendium.sf2e.actions.Item.eReSHVEPCsdkSL4G"
     },
     {
-        "slug": "concentrate-light",
-        "uuid": "Compendium.sf2e.actions.Item.K37N5t6v7kgImnDN"
+        "slug": "ijtikri",
+        "uuid": "Compendium.sf2e.actions.Item.3GHqFZTVzZNZi37U"
     },
     {
-        "slug": "reactive-strike",
-        "uuid": "Compendium.sf2e.actions.Item.KAVf7AmRnbCAHrkT"
+        "slug": "ikeshti",
+        "uuid": "Compendium.sf2e.actions.Item.c904cygIXTpMu3bK"
     },
     {
-        "slug": "mini-nova",
-        "uuid": "Compendium.sf2e.actions.Item.KhX0FDMxGVgHjXdU"
+        "slug": "impersonate",
+        "uuid": "Compendium.sf2e.actions.Item.AJstokjdG6iDjVjE"
     },
     {
-        "slug": "treat-poison",
-        "uuid": "Compendium.sf2e.actions.Item.KjoCEEmPGTeFE4hh"
-    },
-    {
-        "slug": "siphon-poison",
-        "uuid": "Compendium.sf2e.actions.Item.L0MLZNUoJ6lTlBZu"
-    },
-    {
-        "slug": "change-posture",
-        "uuid": "Compendium.sf2e.actions.Item.L2k363LraGLUZIgM"
-    },
-    {
-        "slug": "plot-course",
-        "uuid": "Compendium.sf2e.actions.Item.LXqcXRayK58inaKo"
-    },
-    {
-        "slug": "balance",
-        "uuid": "Compendium.sf2e.actions.Item.M76ycLAqHoAgbcej"
-    },
-    {
-        "slug": "administer-first-aid",
-        "uuid": "Compendium.sf2e.actions.Item.MHLuKy4nQO2Z4Am1"
-    },
-    {
-        "slug": "gain-contact",
-        "uuid": "Compendium.sf2e.actions.Item.MLchOIG6uLvzK3r0"
-    },
-    {
-        "slug": "silver-tongue",
-        "uuid": "Compendium.sf2e.actions.Item.MZ65QZDqa9ignWXm"
-    },
-    {
-        "slug": "controlled-rage",
-        "uuid": "Compendium.sf2e.actions.Item.Mfih4GjatO1sw2Ug"
-    },
-    {
-        "slug": "madrosarai-tenacity",
-        "uuid": "Compendium.sf2e.actions.Item.NAqdTW3tC0eqGiIq"
-    },
-    {
-        "slug": "manifest-energy-wings",
-        "uuid": "Compendium.sf2e.actions.Item.NEYVJWYtgl0rRSwg"
-    },
-    {
-        "slug": "nourishing-light",
-        "uuid": "Compendium.sf2e.actions.Item.NhqAjQ2qP6a2G1Sk"
-    },
-    {
-        "slug": "repeat-a-spell",
-        "uuid": "Compendium.sf2e.actions.Item.OQaFzDtVEOMWizJJ"
-    },
-    {
-        "slug": "refocus",
-        "uuid": "Compendium.sf2e.actions.Item.OSefkMgojBLqmRDh"
-    },
-    {
-        "slug": "make-an-impression",
-        "uuid": "Compendium.sf2e.actions.Item.OX4fy22hQgUHDr0q"
-    },
-    {
-        "slug": "final-spite",
-        "uuid": "Compendium.sf2e.actions.Item.OZeiSC96aXiglPBK"
-    },
-    {
-        "slug": "stand",
-        "uuid": "Compendium.sf2e.actions.Item.OdIUybJ3ddfL7wzj"
-    },
-    {
-        "slug": "photon-accelerator",
-        "uuid": "Compendium.sf2e.actions.Item.OdKGpXP83uA1wdES"
-    },
-    {
-        "slug": "borrow-an-arcane-spell",
-        "uuid": "Compendium.sf2e.actions.Item.OizxuPb44g3eHPFh"
-    },
-    {
-        "slug": "seize-object",
-        "uuid": "Compendium.sf2e.actions.Item.P5FKQOFiuApG9QyG"
-    },
-    {
-        "slug": "light-speed",
-        "uuid": "Compendium.sf2e.actions.Item.P95mzZ3VV40cXbx5"
-    },
-    {
-        "slug": "analyze-environment",
-        "uuid": "Compendium.sf2e.actions.Item.PKu1HhCbmhuwm82o"
-    },
-    {
-        "slug": "mount",
-        "uuid": "Compendium.sf2e.actions.Item.PM5jvValFkbFH3TV"
-    },
-    {
-        "slug": "grapple",
-        "uuid": "Compendium.sf2e.actions.Item.PMbdMWc2QroouFGD"
-    },
-    {
-        "slug": "wail",
-        "uuid": "Compendium.sf2e.actions.Item.Pdam8vyOw6KSQvRe"
-    },
-    {
-        "slug": "learn-a-spell",
-        "uuid": "Compendium.sf2e.actions.Item.Q5iIYCFdqJFM31GW"
-    },
-    {
-        "slug": "pardon-me",
-        "uuid": "Compendium.sf2e.actions.Item.QMxO5Y1b9ORvlogx"
-    },
-    {
-        "slug": "feint",
-        "uuid": "Compendium.sf2e.actions.Item.QNAVeNKtHA0EUw4X"
-    },
-    {
-        "slug": "once-more-with-feeling",
-        "uuid": "Compendium.sf2e.actions.Item.QQSO7DzeNKCWf9XW"
-    },
-    {
-        "slug": "thoughts-of-a-lost-home",
-        "uuid": "Compendium.sf2e.actions.Item.QYBx5xYENl3hXZPB"
-    },
-    {
-        "slug": "maneuver-in-flight",
-        "uuid": "Compendium.sf2e.actions.Item.Qf1ylAbdVi1rkc8M"
-    },
-    {
-        "slug": "earn-income",
-        "uuid": "Compendium.sf2e.actions.Item.QyzlsLrqM0EEwd7j"
-    },
-    {
-        "slug": "steal",
-        "uuid": "Compendium.sf2e.actions.Item.RDXXE7wMrSPCLv5k"
-    },
-    {
-        "slug": "hack",
-        "uuid": "Compendium.sf2e.actions.Item.RF8xNJ8QsMwogerB"
-    },
-    {
-        "slug": "polyp-print",
-        "uuid": "Compendium.sf2e.actions.Item.RNEFfOL4d6WkTTpP"
-    },
-    {
-        "slug": "ready-arms",
-        "uuid": "Compendium.sf2e.actions.Item.RNilk6Evoi0xNbWX"
-    },
-    {
-        "slug": "cover-tracks",
-        "uuid": "Compendium.sf2e.actions.Item.SB7cMECVtE06kByk"
-    },
-    {
-        "slug": "deny-failure",
-        "uuid": "Compendium.sf2e.actions.Item.SdPRiTobzR8adtXq"
-    },
-    {
-        "slug": "force-open",
-        "uuid": "Compendium.sf2e.actions.Item.SjmKHgI7a5Z9JzBx"
-    },
-    {
-        "slug": "escape",
-        "uuid": "Compendium.sf2e.actions.Item.SkZAQRkLLkmBQNB9"
-    },
-    {
-        "slug": "oppressive-presence",
-        "uuid": "Compendium.sf2e.actions.Item.TBLHu4RhvhPrKid6"
-    },
-    {
-        "slug": "treat-disease",
-        "uuid": "Compendium.sf2e.actions.Item.TC7OcDa7JlWbqMaN"
-    },
-    {
-        "slug": "search",
-        "uuid": "Compendium.sf2e.actions.Item.TiNDYUGlMmxzxBYU"
-    },
-    {
-        "slug": "crawl",
-        "uuid": "Compendium.sf2e.actions.Item.Tj055UcNm6UEgtCg"
-    },
-    {
-        "slug": "step",
-        "uuid": "Compendium.sf2e.actions.Item.UHpkTuCtyaPqiCAB"
-    },
-    {
-        "slug": "avert-gaze",
-        "uuid": "Compendium.sf2e.actions.Item.UWdRX1VelipCzrCg"
-    },
-    {
-        "slug": "transfer-vitality",
-        "uuid": "Compendium.sf2e.actions.Item.UeMHbnnaXDa3sGfG"
-    },
-    {
-        "slug": "targeted-immunization",
-        "uuid": "Compendium.sf2e.actions.Item.VIv5Gt3yndrk0qgb"
-    },
-    {
-        "slug": "sneak",
-        "uuid": "Compendium.sf2e.actions.Item.VMozDqMMuK5kpoX4"
-    },
-    {
-        "slug": "foresight",
-        "uuid": "Compendium.sf2e.actions.Item.VOEWhPQfN3lvHivK"
-    },
-    {
-        "slug": "big-wet-eye-blink",
-        "uuid": "Compendium.sf2e.actions.Item.VPUwqRHwijGcMVOH"
-    },
-    {
-        "slug": "cosmic-blast",
-        "uuid": "Compendium.sf2e.actions.Item.VQH9rEQuNb06NQ4b"
-    },
-    {
-        "slug": "strike",
-        "uuid": "Compendium.sf2e.actions.Item.VjxZFuUXrCU94MWR"
+        "slug": "implant-augmentation",
+        "uuid": "Compendium.sf2e.actions.Item.Iy3IsWEfMLGiVAPv"
     },
     {
         "slug": "improvised-mastery",
         "uuid": "Compendium.sf2e.actions.Item.WFFYDg0sgjaXCeq6"
     },
     {
-        "slug": "hide",
-        "uuid": "Compendium.sf2e.actions.Item.XMcnh4cSI32tljXa"
+        "slug": "infiltration",
+        "uuid": "Compendium.sf2e.actions.Item.Xhj5WM29VwMJj0OV"
     },
     {
-        "slug": "network-spell",
-        "uuid": "Compendium.sf2e.actions.Item.XSMTalRsPwQ0beIE"
+        "slug": "influence",
+        "uuid": "Compendium.sf2e.actions.Item.6Oe9dg3Lu10slyeC"
     },
     {
-        "slug": "living-submersible",
-        "uuid": "Compendium.sf2e.actions.Item.XYLK5aZ2WAMJGRAc"
+        "slug": "influence",
+        "uuid": "Compendium.sf2e.actions.Item.IOP1gNpEafcT78SL"
     },
     {
-        "slug": "detect-magic",
-        "uuid": "Compendium.sf2e.actions.Item.Yb0C1uLzeHrVLl7a"
-    },
-    {
-        "slug": "access-infosphere",
-        "uuid": "Compendium.sf2e.actions.Item.Yn4jLPVWVE1vtAaF"
-    },
-    {
-        "slug": "plate-deflection",
-        "uuid": "Compendium.sf2e.actions.Item.Z8GMkB50OfXBX67a"
-    },
-    {
-        "slug": "piercing-spikes",
-        "uuid": "Compendium.sf2e.actions.Item.ZVzoIaWpXs62QVcu"
-    },
-    {
-        "slug": "warp-reality",
-        "uuid": "Compendium.sf2e.actions.Item.ZoMpqQgDdlT13Jp0"
-    },
-    {
-        "slug": "cast-a-spell",
-        "uuid": "Compendium.sf2e.actions.Item.aBQ8ajvEBByv45yz"
-    },
-    {
-        "slug": "instantaneous-adaptation",
-        "uuid": "Compendium.sf2e.actions.Item.aswV37TglbLLXmAA"
-    },
-    {
-        "slug": "board",
-        "uuid": "Compendium.sf2e.actions.Item.bG91dbtbgOnw7Ofx"
-    },
-    {
-        "slug": "repair",
-        "uuid": "Compendium.sf2e.actions.Item.bT3skovyLUtP22ME"
-    },
-    {
-        "slug": "pickle-switch",
-        "uuid": "Compendium.sf2e.actions.Item.bWD4NpW0NB8aDwZF"
-    },
-    {
-        "slug": "shine",
-        "uuid": "Compendium.sf2e.actions.Item.bXLJtouJRWQXxLUP"
-    },
-    {
-        "slug": "swim",
-        "uuid": "Compendium.sf2e.actions.Item.c8TGiZ48ygoSPofx"
-    },
-    {
-        "slug": "fly",
-        "uuid": "Compendium.sf2e.actions.Item.cS9nfDRGD83bNU1p"
-    },
-    {
-        "slug": "toxic-tear",
-        "uuid": "Compendium.sf2e.actions.Item.cShf7HifoNI7XzKd"
-    },
-    {
-        "slug": "disable-a-device",
-        "uuid": "Compendium.sf2e.actions.Item.cYdz2grcOcRt4jk6"
-    },
-    {
-        "slug": "defend",
-        "uuid": "Compendium.sf2e.actions.Item.cYtYKa1gDEl7y2N0"
-    },
-    {
-        "slug": "get-em",
-        "uuid": "Compendium.sf2e.actions.Item.cmCtfURzpbzkxWsy"
-    },
-    {
-        "slug": "self-soothe",
-        "uuid": "Compendium.sf2e.actions.Item.cx5V4zwJFbsKG1ri"
+        "slug": "inject-nanites",
+        "uuid": "Compendium.sf2e.actions.Item.q9JILsKl2R4MyCQJ"
     },
     {
         "slug": "install-upgrade",
         "uuid": "Compendium.sf2e.actions.Item.d4vJxq49lUb7fGXq"
     },
     {
-        "slug": "leap",
-        "uuid": "Compendium.sf2e.actions.Item.d5I6018Mci2SWokk"
-    },
-    {
-        "slug": "decipher-writing",
-        "uuid": "Compendium.sf2e.actions.Item.d9gbpiQjChYDYA2L"
-    },
-    {
-        "slug": "ready",
-        "uuid": "Compendium.sf2e.actions.Item.dLgAMt3TbkmLkUqE"
-    },
-    {
-        "slug": "dazzling-shell",
-        "uuid": "Compendium.sf2e.actions.Item.e2lugcxHnxTkQeMc"
-    },
-    {
-        "slug": "hug-the-world",
-        "uuid": "Compendium.sf2e.actions.Item.e7Io0ZnzHuFD6yek"
-    },
-    {
-        "slug": "reactive-step",
-        "uuid": "Compendium.sf2e.actions.Item.eBxEPfTafaJaK4Kf"
-    },
-    {
-        "slug": "identify-magic",
-        "uuid": "Compendium.sf2e.actions.Item.eReSHVEPCsdkSL4G"
-    },
-    {
-        "slug": "lie",
-        "uuid": "Compendium.sf2e.actions.Item.ewwCglB7XOPLUz72"
-    },
-    {
-        "slug": "sense-direction",
-        "uuid": "Compendium.sf2e.actions.Item.fJImDBQfqfjKJOhk"
-    },
-    {
-        "slug": "eccentric-orbit",
-        "uuid": "Compendium.sf2e.actions.Item.fQJ8xyZH3Dch5xtN"
-    },
-    {
-        "slug": "create-forgery",
-        "uuid": "Compendium.sf2e.actions.Item.ftG89SjTSa9DYDOD"
-    },
-    {
-        "slug": "battle-gobbing",
-        "uuid": "Compendium.sf2e.actions.Item.fz1XOiQr3FJYRxJh"
-    },
-    {
-        "slug": "telekinetic-lift",
-        "uuid": "Compendium.sf2e.actions.Item.gNUrQ8jimAvAA0xg"
-    },
-    {
-        "slug": "fidget",
-        "uuid": "Compendium.sf2e.actions.Item.gS62Drm7DuTrc9Y3"
-    },
-    {
-        "slug": "steel-yourselves",
-        "uuid": "Compendium.sf2e.actions.Item.gZr207z8Q7AuH2RT"
-    },
-    {
-        "slug": "trip",
-        "uuid": "Compendium.sf2e.actions.Item.ge56Lu1xXVFYUnLP"
-    },
-    {
-        "slug": "navigate",
-        "uuid": "Compendium.sf2e.actions.Item.hsUKPqTdAvWwsqH2"
-    },
-    {
-        "slug": "secure-disguises",
-        "uuid": "Compendium.sf2e.actions.Item.iEYZ5PAim5Cvbila"
-    },
-    {
-        "slug": "adaptive-locomotion",
-        "uuid": "Compendium.sf2e.actions.Item.iIESt0oV0vobl41N"
-    },
-    {
-        "slug": "palm-an-object",
-        "uuid": "Compendium.sf2e.actions.Item.ijZ0DDFpMkWqaShd"
-    },
-    {
-        "slug": "unbound-mind",
-        "uuid": "Compendium.sf2e.actions.Item.j1FsKMy7CTtrp3Fu"
-    },
-    {
-        "slug": "soul-shield",
-        "uuid": "Compendium.sf2e.actions.Item.kF6CV5Jo4gfz4gVs"
-    },
-    {
-        "slug": "squeeze",
-        "uuid": "Compendium.sf2e.actions.Item.kMcV8e5EZUxa6evt"
-    },
-    {
-        "slug": "scout",
-        "uuid": "Compendium.sf2e.actions.Item.kV3XM0YJeS2KCSOb"
-    },
-    {
-        "slug": "phasic-flurry",
-        "uuid": "Compendium.sf2e.actions.Item.lDfffQX5QYWnNVA6"
-    },
-    {
-        "slug": "run-over",
-        "uuid": "Compendium.sf2e.actions.Item.lID4rJHAVZB6tavf"
-    },
-    {
-        "slug": "shimmering-dazzle",
-        "uuid": "Compendium.sf2e.actions.Item.lIZ9DhrkzM3AEQmX"
-    },
-    {
-        "slug": "living-shield",
-        "uuid": "Compendium.sf2e.actions.Item.lNcZ7j1T2YmMwXF7"
-    },
-    {
-        "slug": "reposition",
-        "uuid": "Compendium.sf2e.actions.Item.lOE4yjUnETTdaf2T"
-    },
-    {
-        "slug": "unleash-majesty",
-        "uuid": "Compendium.sf2e.actions.Item.lTxbKyZoxEJWqHjX"
-    },
-    {
-        "slug": "contaminate",
-        "uuid": "Compendium.sf2e.actions.Item.lizh6clVUQm76uvK"
-    },
-    {
-        "slug": "overwhelming-strike",
-        "uuid": "Compendium.sf2e.actions.Item.m4IGOcYt8TBpYD8T"
-    },
-    {
-        "slug": "nanite-form-strike",
-        "uuid": "Compendium.sf2e.actions.Item.mbRH3JIu44z8nxXj"
-    },
-    {
-        "slug": "redirect-current",
-        "uuid": "Compendium.sf2e.actions.Item.mrcKklMzhRG4WcbH"
-    },
-    {
-        "slug": "livestream",
-        "uuid": "Compendium.sf2e.actions.Item.n2QwzNZLrpVnM58K"
-    },
-    {
-        "slug": "rebellious-defiance",
-        "uuid": "Compendium.sf2e.actions.Item.nAJeT29ZJvqeg98h"
-    },
-    {
-        "slug": "living-capsule",
-        "uuid": "Compendium.sf2e.actions.Item.nPn7rGTTao4cFYDr"
-    },
-    {
-        "slug": "empathic-assistance",
-        "uuid": "Compendium.sf2e.actions.Item.ntmBjxw7Hw81Fogq"
-    },
-    {
-        "slug": "slitherskin",
-        "uuid": "Compendium.sf2e.actions.Item.oKLA4xGqOkugw45C"
-    },
-    {
-        "slug": "keep-on-keeping-on",
-        "uuid": "Compendium.sf2e.actions.Item.oRdDgSC3RVpNgisd"
-    },
-    {
-        "slug": "switch-hands",
-        "uuid": "Compendium.sf2e.actions.Item.oW81CfM9ebxXnrw3"
-    },
-    {
-        "slug": "area-fire",
-        "uuid": "Compendium.sf2e.actions.Item.oc0ZKnk5zD0GXqZi"
-    },
-    {
-        "slug": "volosian-spit",
-        "uuid": "Compendium.sf2e.actions.Item.oxYfBuSCruRWTqJ9"
-    },
-    {
-        "slug": "become-ooze",
-        "uuid": "Compendium.sf2e.actions.Item.pO1wkgklxp9j1taY"
-    },
-    {
-        "slug": "shifthide-camouflage",
-        "uuid": "Compendium.sf2e.actions.Item.pWMwGj8lnOpkU3Hr"
-    },
-    {
-        "slug": "gather-information",
-        "uuid": "Compendium.sf2e.actions.Item.plBGdZhqq5JBl1D8"
-    },
-    {
-        "slug": "climb",
-        "uuid": "Compendium.sf2e.actions.Item.pprgrYQ1QnIDGZiy"
+        "slug": "instantaneous-adaptation",
+        "uuid": "Compendium.sf2e.actions.Item.aswV37TglbLLXmAA"
     },
     {
         "slug": "interact",
         "uuid": "Compendium.sf2e.actions.Item.pvQ5rY2zrtPI614F"
     },
     {
-        "slug": "nimbus-surge",
-        "uuid": "Compendium.sf2e.actions.Item.q7UDeO9Ko1EbPRWm"
+        "slug": "into-position",
+        "uuid": "Compendium.sf2e.actions.Item.1lkfbLoteDlzoqxb"
     },
     {
-        "slug": "command-an-animal",
-        "uuid": "Compendium.sf2e.actions.Item.q9nbyIF0PEBqMtYe"
+        "slug": "investigate",
+        "uuid": "Compendium.sf2e.actions.Item.EwgTZBWsc8qKaViP"
     },
     {
-        "slug": "bounce-back",
-        "uuid": "Compendium.sf2e.actions.Item.qOh7Oq5r9uc3EswW"
+        "slug": "isolated-spell-matrix",
+        "uuid": "Compendium.sf2e.actions.Item.E7HvICcH9CRAVzGc"
     },
     {
-        "slug": "conceal-an-object",
-        "uuid": "Compendium.sf2e.actions.Item.qVNVSmsgpKFGk9hV"
+        "slug": "izalguun",
+        "uuid": "Compendium.sf2e.actions.Item.bsJKHdVt5v62xLza"
     },
     {
-        "slug": "sabotage",
-        "uuid": "Compendium.sf2e.actions.Item.qbyer2woEdGXZzoR"
+        "slug": "jailbreak-spell",
+        "uuid": "Compendium.sf2e.actions.Item.j1Ag9v0ze3gTYApw"
     },
     {
-        "slug": "static-shield",
-        "uuid": "Compendium.sf2e.actions.Item.qjcTcdQpCVMJcNgi"
+        "slug": "kalo",
+        "uuid": "Compendium.sf2e.actions.Item.SPa1urwyw7WROpbP"
     },
     {
-        "slug": "arrest-a-fall",
-        "uuid": "Compendium.sf2e.actions.Item.qm7xptMSozAinnPS"
+        "slug": "kasatha",
+        "uuid": "Compendium.sf2e.actions.Item.FobipW9EaQat2B8k"
     },
     {
-        "slug": "telekinetic-sprint",
-        "uuid": "Compendium.sf2e.actions.Item.r1bUsyDwcwuN3MUG"
+        "slug": "keep-on-keeping-on",
+        "uuid": "Compendium.sf2e.actions.Item.oRdDgSC3RVpNgisd"
     },
     {
-        "slug": "dance-partner",
-        "uuid": "Compendium.sf2e.actions.Item.rlhZC1VPq3XixagS"
+        "slug": "lashunta",
+        "uuid": "Compendium.sf2e.actions.Item.lyupanJPUFepz8yZ"
     },
     {
-        "slug": "craft",
-        "uuid": "Compendium.sf2e.actions.Item.rmwa3OyhTZ2i2AHl"
+        "slug": "leap",
+        "uuid": "Compendium.sf2e.actions.Item.d5I6018Mci2SWokk"
     },
     {
-        "slug": "aim",
-        "uuid": "Compendium.sf2e.actions.Item.sLikawnrJJzHMYeC"
+        "slug": "learn-a-spell",
+        "uuid": "Compendium.sf2e.actions.Item.Q5iIYCFdqJFM31GW"
     },
     {
-        "slug": "point-out",
-        "uuid": "Compendium.sf2e.actions.Item.sn2hIy1iIJX9Vpgj"
+        "slug": "leshy",
+        "uuid": "Compendium.sf2e.actions.Item.K8ZYOlkJsspAFQR9"
     },
     {
-        "slug": "research",
-        "uuid": "Compendium.sf2e.actions.Item.t5nBkpjroaq7QBGK"
+        "slug": "let-me-hear-you-cheer",
+        "uuid": "Compendium.sf2e.actions.Item.ixBOSnRNcdfDVygI"
     },
     {
-        "slug": "coerce",
-        "uuid": "Compendium.sf2e.actions.Item.tHCqgwjtQtzNqVvd"
+        "slug": "lie",
+        "uuid": "Compendium.sf2e.actions.Item.ewwCglB7XOPLUz72"
     },
     {
-        "slug": "follow-the-expert",
-        "uuid": "Compendium.sf2e.actions.Item.tfa4Sh7wcxCEqL29"
+        "slug": "light-speed",
+        "uuid": "Compendium.sf2e.actions.Item.P95mzZ3VV40cXbx5"
     },
     {
-        "slug": "umbral-stride",
-        "uuid": "Compendium.sf2e.actions.Item.u9NU2bULHg3S5FaP"
+        "slug": "line-up-the-shot",
+        "uuid": "Compendium.sf2e.actions.Item.K2wMNyK4JGwgrjVL"
     },
     {
-        "slug": "drive",
-        "uuid": "Compendium.sf2e.actions.Item.uS3qDAgOkZ7b8ERL"
+        "slug": "listen",
+        "uuid": "Compendium.sf2e.actions.Item.4yWUVp205mJWuqNI"
     },
     {
-        "slug": "take-cover",
-        "uuid": "Compendium.sf2e.actions.Item.ust1jJSCZQUhBZIz"
+        "slug": "livestream",
+        "uuid": "Compendium.sf2e.actions.Item.n2QwzNZLrpVnM58K"
     },
     {
-        "slug": "re-forge-solar-weapon",
-        "uuid": "Compendium.sf2e.actions.Item.uvtdqSfKD6oXNA29"
+        "slug": "living-capsule",
+        "uuid": "Compendium.sf2e.actions.Item.nPn7rGTTao4cFYDr"
     },
     {
-        "slug": "tap-wellspring",
-        "uuid": "Compendium.sf2e.actions.Item.vOQ6BYpQpHd4IycO"
+        "slug": "living-hologram",
+        "uuid": "Compendium.sf2e.actions.Item.3TLO16cPuubY9eYs"
     },
     {
-        "slug": "shielding-arrogance",
-        "uuid": "Compendium.sf2e.actions.Item.wI0g2nRfu2d0YFAd"
+        "slug": "living-shield",
+        "uuid": "Compendium.sf2e.actions.Item.lNcZ7j1T2YmMwXF7"
     },
     {
-        "slug": "release",
-        "uuid": "Compendium.sf2e.actions.Item.wQYmDStjdjn0I26t"
+        "slug": "living-submersible",
+        "uuid": "Compendium.sf2e.actions.Item.XYLK5aZ2WAMJGRAc"
     },
     {
-        "slug": "operate-device",
-        "uuid": "Compendium.sf2e.actions.Item.wWtBcshahm11stMY"
+        "slug": "long-jump",
+        "uuid": "Compendium.sf2e.actions.Item.JUvAvruz7yRQXfz2"
     },
     {
-        "slug": "raise-a-shield",
-        "uuid": "Compendium.sf2e.actions.Item.xjGwis0uaC2305pm"
+        "slug": "lucky-break",
+        "uuid": "Compendium.sf2e.actions.Item.AWjKNTF00nagdA7j"
     },
     {
-        "slug": "dragon-breath-dragon-form",
-        "uuid": "Compendium.sf2e.actions.Item.yMt7EeLqxzM3WLgn"
+        "slug": "madrosarai",
+        "uuid": "Compendium.sf2e.actions.Item.IHidULAbw5YMrZYZ"
     },
     {
-        "slug": "recharge",
-        "uuid": "Compendium.sf2e.actions.Item.ydUK0TjHlK8VKgbs"
+        "slug": "madrosarai-tenacity",
+        "uuid": "Compendium.sf2e.actions.Item.NAqdTW3tC0eqGiIq"
+    },
+    {
+        "slug": "make-an-impression",
+        "uuid": "Compendium.sf2e.actions.Item.OX4fy22hQgUHDr0q"
+    },
+    {
+        "slug": "maneuver-in-flight",
+        "uuid": "Compendium.sf2e.actions.Item.Qf1ylAbdVi1rkc8M"
+    },
+    {
+        "slug": "manifest-energy-wings",
+        "uuid": "Compendium.sf2e.actions.Item.NEYVJWYtgl0rRSwg"
+    },
+    {
+        "slug": "maraquoi",
+        "uuid": "Compendium.sf2e.actions.Item.NDRLWTWmJqAvkWyW"
+    },
+    {
+        "slug": "mechanic",
+        "uuid": "Compendium.sf2e.actions.Item.28eftQJktCfXIBzv"
+    },
+    {
+        "slug": "mini-nova",
+        "uuid": "Compendium.sf2e.actions.Item.KhX0FDMxGVgHjXdU"
+    },
+    {
+        "slug": "miraculous-activation",
+        "uuid": "Compendium.sf2e.actions.Item.xVWuEj4nSfZ5vAOi"
+    },
+    {
+        "slug": "mobile-reconfiguration",
+        "uuid": "Compendium.sf2e.actions.Item.xEBikxg5d7GygQiM"
+    },
+    {
+        "slug": "modify",
+        "uuid": "Compendium.sf2e.actions.Item.uVDYsnxq3hNNtYB2"
+    },
+    {
+        "slug": "mount",
+        "uuid": "Compendium.sf2e.actions.Item.PM5jvValFkbFH3TV"
+    },
+    {
+        "slug": "mucous-spurt",
+        "uuid": "Compendium.sf2e.actions.Item.DQSW4YEotxrLJIEl"
+    },
+    {
+        "slug": "multi-legged-recovery",
+        "uuid": "Compendium.sf2e.actions.Item.bQsL08HI1h8W0s2B"
+    },
+    {
+        "slug": "mystic",
+        "uuid": "Compendium.sf2e.actions.Item.rOZXNBZXm8qPmmH4"
+    },
+    {
+        "slug": "nanite-form-strike",
+        "uuid": "Compendium.sf2e.actions.Item.mbRH3JIu44z8nxXj"
+    },
+    {
+        "slug": "nanocyte",
+        "uuid": "Compendium.sf2e.actions.Item.2al3SFQ22Q4c8g9U"
+    },
+    {
+        "slug": "navigate",
+        "uuid": "Compendium.sf2e.actions.Item.hsUKPqTdAvWwsqH2"
+    },
+    {
+        "slug": "network-spell",
+        "uuid": "Compendium.sf2e.actions.Item.XSMTalRsPwQ0beIE"
     },
     {
         "slug": "new-plan",
         "uuid": "Compendium.sf2e.actions.Item.ygvLiQmneqp1pjWb"
     },
     {
+        "slug": "nimbus-surge",
+        "uuid": "Compendium.sf2e.actions.Item.q7UDeO9Ko1EbPRWm"
+    },
+    {
+        "slug": "nourishing-light",
+        "uuid": "Compendium.sf2e.actions.Item.NhqAjQ2qP6a2G1Sk"
+    },
+    {
+        "slug": "novian",
+        "uuid": "Compendium.sf2e.actions.Item.UZoQjfALlEUmHHP7"
+    },
+    {
+        "slug": "once-more-with-feeling",
+        "uuid": "Compendium.sf2e.actions.Item.QQSO7DzeNKCWf9XW"
+    },
+    {
+        "slug": "one-up",
+        "uuid": "Compendium.sf2e.actions.Item.CwOcMVOyIIWuJn0R"
+    },
+    {
+        "slug": "operate-device",
+        "uuid": "Compendium.sf2e.actions.Item.wWtBcshahm11stMY"
+    },
+    {
+        "slug": "operative",
+        "uuid": "Compendium.sf2e.actions.Item.xyoakz4rPK2YBlZP"
+    },
+    {
+        "slug": "oppressive-presence",
+        "uuid": "Compendium.sf2e.actions.Item.TBLHu4RhvhPrKid6"
+    },
+    {
+        "slug": "orocoran",
+        "uuid": "Compendium.sf2e.actions.Item.k5WcedpaeQHl3ED7"
+    },
+    {
+        "slug": "osharu",
+        "uuid": "Compendium.sf2e.actions.Item.s5PcxDlc4z9lvCeH"
+    },
+    {
+        "slug": "overclock-armor",
+        "uuid": "Compendium.sf2e.actions.Item.KrIiXedjHfKTDUIS"
+    },
+    {
+        "slug": "overclock-bot",
+        "uuid": "Compendium.sf2e.actions.Item.XoyXIwWhsdlcr6Pu"
+    },
+    {
+        "slug": "overclock-gear",
+        "uuid": "Compendium.sf2e.actions.Item.YAK0MtCcXeDuGmGw"
+    },
+    {
+        "slug": "overclock-spell-gear",
+        "uuid": "Compendium.sf2e.actions.Item.6CRalChSFSJEZGKh"
+    },
+    {
+        "slug": "overclock-weapon",
+        "uuid": "Compendium.sf2e.actions.Item.TgBnkipg673oarl5"
+    },
+    {
+        "slug": "overload-thrusters",
+        "uuid": "Compendium.sf2e.actions.Item.bVqCuQjMwAhk6pgB"
+    },
+    {
+        "slug": "overwhelming-strike",
+        "uuid": "Compendium.sf2e.actions.Item.m4IGOcYt8TBpYD8T"
+    },
+    {
+        "slug": "pahtra",
+        "uuid": "Compendium.sf2e.actions.Item.9hwo0QqB2Tm7toKS"
+    },
+    {
+        "slug": "palm-an-object",
+        "uuid": "Compendium.sf2e.actions.Item.ijZ0DDFpMkWqaShd"
+    },
+    {
+        "slug": "pardon-me",
+        "uuid": "Compendium.sf2e.actions.Item.QMxO5Y1b9ORvlogx"
+    },
+    {
+        "slug": "perform",
+        "uuid": "Compendium.sf2e.actions.Item.EEDElIyin4z60PXx"
+    },
+    {
+        "slug": "phasic-flurry",
+        "uuid": "Compendium.sf2e.actions.Item.lDfffQX5QYWnNVA6"
+    },
+    {
+        "slug": "photon-accelerator",
+        "uuid": "Compendium.sf2e.actions.Item.OdKGpXP83uA1wdES"
+    },
+    {
+        "slug": "pick-a-lock",
+        "uuid": "Compendium.sf2e.actions.Item.2EE4aF4SZpYf0R6H"
+    },
+    {
+        "slug": "pickle-switch",
+        "uuid": "Compendium.sf2e.actions.Item.bWD4NpW0NB8aDwZF"
+    },
+    {
+        "slug": "piercing-spikes",
+        "uuid": "Compendium.sf2e.actions.Item.ZVzoIaWpXs62QVcu"
+    },
+    {
+        "slug": "piloting",
+        "uuid": "Compendium.sf2e.actions.Item.p5ShLzWd7zIFWOjv"
+    },
+    {
+        "slug": "plate-deflection",
+        "uuid": "Compendium.sf2e.actions.Item.Z8GMkB50OfXBX67a"
+    },
+    {
+        "slug": "plot-course",
+        "uuid": "Compendium.sf2e.actions.Item.LXqcXRayK58inaKo"
+    },
+    {
+        "slug": "point-out",
+        "uuid": "Compendium.sf2e.actions.Item.sn2hIy1iIJX9Vpgj"
+    },
+    {
+        "slug": "polyp-print",
+        "uuid": "Compendium.sf2e.actions.Item.RNEFfOL4d6WkTTpP"
+    },
+    {
+        "slug": "prismeni",
+        "uuid": "Compendium.sf2e.actions.Item.wrQIccOU8OkeNcfT"
+    },
+    {
+        "slug": "project-hardlight-body",
+        "uuid": "Compendium.sf2e.actions.Item.sO7Jd4scwpQdTcgy"
+    },
+    {
+        "slug": "puff-up",
+        "uuid": "Compendium.sf2e.actions.Item.6fsMvO0jXtK8gYkH"
+    },
+    {
+        "slug": "punch-it",
+        "uuid": "Compendium.sf2e.actions.Item.5q9ueI3PtkhSJBRz"
+    },
+    {
+        "slug": "push-off",
+        "uuid": "Compendium.sf2e.actions.Item.FF5KgZHj345s2moq"
+    },
+    {
+        "slug": "quantum-pulse",
+        "uuid": "Compendium.sf2e.actions.Item.30Nw5q4vWKCQIBIZ"
+    },
+    {
+        "slug": "quick-toss",
+        "uuid": "Compendium.sf2e.actions.Item.OST8EbXzznPoGw9g"
+    },
+    {
+        "slug": "raise-a-shield",
+        "uuid": "Compendium.sf2e.actions.Item.xjGwis0uaC2305pm"
+    },
+    {
+        "slug": "re-forge-solar-weapon",
+        "uuid": "Compendium.sf2e.actions.Item.uvtdqSfKD6oXNA29"
+    },
+    {
+        "slug": "reactive-step",
+        "uuid": "Compendium.sf2e.actions.Item.eBxEPfTafaJaK4Kf"
+    },
+    {
+        "slug": "reactive-strike",
+        "uuid": "Compendium.sf2e.actions.Item.KAVf7AmRnbCAHrkT"
+    },
+    {
+        "slug": "ready",
+        "uuid": "Compendium.sf2e.actions.Item.dLgAMt3TbkmLkUqE"
+    },
+    {
+        "slug": "ready-arms",
+        "uuid": "Compendium.sf2e.actions.Item.RNilk6Evoi0xNbWX"
+    },
+    {
+        "slug": "rebellious-defiance",
+        "uuid": "Compendium.sf2e.actions.Item.nAJeT29ZJvqeg98h"
+    },
+    {
+        "slug": "rebound-kinetic-energy",
+        "uuid": "Compendium.sf2e.actions.Item.g9ZIUSXrLNGhS5Lh"
+    },
+    {
+        "slug": "recall-knowledge",
+        "uuid": "Compendium.sf2e.actions.Item.1OagaWtBpVXExToo"
+    },
+    {
+        "slug": "recharge",
+        "uuid": "Compendium.sf2e.actions.Item.ydUK0TjHlK8VKgbs"
+    },
+    {
+        "slug": "redirect-current",
+        "uuid": "Compendium.sf2e.actions.Item.mrcKklMzhRG4WcbH"
+    },
+    {
+        "slug": "redirect-energy",
+        "uuid": "Compendium.sf2e.actions.Item.9P2ZptR0PrYyiJFl"
+    },
+    {
+        "slug": "reflect-damage",
+        "uuid": "Compendium.sf2e.actions.Item.mlWK8VSSJm3iumy6"
+    },
+    {
+        "slug": "refocus",
+        "uuid": "Compendium.sf2e.actions.Item.OSefkMgojBLqmRDh"
+    },
+    {
+        "slug": "release",
+        "uuid": "Compendium.sf2e.actions.Item.wQYmDStjdjn0I26t"
+    },
+    {
+        "slug": "repair",
+        "uuid": "Compendium.sf2e.actions.Item.bT3skovyLUtP22ME"
+    },
+    {
+        "slug": "repeat-a-spell",
+        "uuid": "Compendium.sf2e.actions.Item.OQaFzDtVEOMWizJJ"
+    },
+    {
+        "slug": "reposition",
+        "uuid": "Compendium.sf2e.actions.Item.lOE4yjUnETTdaf2T"
+    },
+    {
+        "slug": "reposition-exocortex",
+        "uuid": "Compendium.sf2e.actions.Item.36WO6WJzTz2Qsm16"
+    },
+    {
+        "slug": "request",
+        "uuid": "Compendium.sf2e.actions.Item.DCb62iCBrJXy0Ik6"
+    },
+    {
+        "slug": "research",
+        "uuid": "Compendium.sf2e.actions.Item.t5nBkpjroaq7QBGK"
+    },
+    {
+        "slug": "retraining",
+        "uuid": "Compendium.sf2e.actions.Item.24PSsn1SKpUwYA1X"
+    },
+    {
+        "slug": "run-over",
+        "uuid": "Compendium.sf2e.actions.Item.lID4rJHAVZB6tavf"
+    },
+    {
+        "slug": "sabotage",
+        "uuid": "Compendium.sf2e.actions.Item.qbyer2woEdGXZzoR"
+    },
+    {
+        "slug": "sarcesian",
+        "uuid": "Compendium.sf2e.actions.Item.7eHk4eqIuXOMivwT"
+    },
+    {
+        "slug": "scout",
+        "uuid": "Compendium.sf2e.actions.Item.kV3XM0YJeS2KCSOb"
+    },
+    {
+        "slug": "scout-location",
+        "uuid": "Compendium.sf2e.actions.Item.EcDcowQ8vS6cEfXd"
+    },
+    {
+        "slug": "search",
+        "uuid": "Compendium.sf2e.actions.Item.TiNDYUGlMmxzxBYU"
+    },
+    {
+        "slug": "search-infosphere",
+        "uuid": "Compendium.sf2e.actions.Item.HnuFb8wzkKD0dRPN"
+    },
+    {
+        "slug": "secure-disguises",
+        "uuid": "Compendium.sf2e.actions.Item.iEYZ5PAim5Cvbila"
+    },
+    {
+        "slug": "seek",
+        "uuid": "Compendium.sf2e.actions.Item.BlAOM2X92SI6HMtJ"
+    },
+    {
+        "slug": "seize-object",
+        "uuid": "Compendium.sf2e.actions.Item.P5FKQOFiuApG9QyG"
+    },
+    {
+        "slug": "self-soothe",
+        "uuid": "Compendium.sf2e.actions.Item.cx5V4zwJFbsKG1ri"
+    },
+    {
+        "slug": "sense-direction",
+        "uuid": "Compendium.sf2e.actions.Item.fJImDBQfqfjKJOhk"
+    },
+    {
+        "slug": "sense-motive",
+        "uuid": "Compendium.sf2e.actions.Item.1xRFPTFtWtGJ9ELw"
+    },
+    {
+        "slug": "shared",
+        "uuid": "Compendium.sf2e.actions.Item.mbyY4IHblvI3wYlS"
+    },
+    {
+        "slug": "shared",
+        "uuid": "Compendium.sf2e.actions.Item.oW4Ab72BXn2iYMH4"
+    },
+    {
+        "slug": "shielding-arrogance",
+        "uuid": "Compendium.sf2e.actions.Item.wI0g2nRfu2d0YFAd"
+    },
+    {
+        "slug": "shift-skin",
+        "uuid": "Compendium.sf2e.actions.Item.3Zlu3WSRHqS32mlr"
+    },
+    {
+        "slug": "shifthide-camouflage",
+        "uuid": "Compendium.sf2e.actions.Item.pWMwGj8lnOpkU3Hr"
+    },
+    {
+        "slug": "shimmering-dazzle",
+        "uuid": "Compendium.sf2e.actions.Item.lIZ9DhrkzM3AEQmX"
+    },
+    {
+        "slug": "shine",
+        "uuid": "Compendium.sf2e.actions.Item.bXLJtouJRWQXxLUP"
+    },
+    {
+        "slug": "shirren",
+        "uuid": "Compendium.sf2e.actions.Item.mlMShx6uO7Kg8kym"
+    },
+    {
+        "slug": "shove",
+        "uuid": "Compendium.sf2e.actions.Item.7blmbDrQFNfdT731"
+    },
+    {
+        "slug": "silver-tongue",
+        "uuid": "Compendium.sf2e.actions.Item.MZ65QZDqa9ignWXm"
+    },
+    {
+        "slug": "siphon-poison",
+        "uuid": "Compendium.sf2e.actions.Item.L0MLZNUoJ6lTlBZu"
+    },
+    {
+        "slug": "skill",
+        "uuid": "Compendium.sf2e.actions.Item.QNHSUmufc5pqlALV"
+    },
+    {
+        "slug": "skitter-idol-transformation",
+        "uuid": "Compendium.sf2e.actions.Item.9moYuimhiXJTkkkc"
+    },
+    {
+        "slug": "skittermander",
+        "uuid": "Compendium.sf2e.actions.Item.zBwnkLf5lgHUV7HU"
+    },
+    {
+        "slug": "slitherskin",
+        "uuid": "Compendium.sf2e.actions.Item.oKLA4xGqOkugw45C"
+    },
+    {
+        "slug": "sneak",
+        "uuid": "Compendium.sf2e.actions.Item.VMozDqMMuK5kpoX4"
+    },
+    {
+        "slug": "solarian",
+        "uuid": "Compendium.sf2e.actions.Item.UwZefzAbVs0v3hbJ"
+    },
+    {
+        "slug": "soldier",
+        "uuid": "Compendium.sf2e.actions.Item.cQuA0Yg8Wke8GhuA"
+    },
+    {
+        "slug": "soul-shield",
+        "uuid": "Compendium.sf2e.actions.Item.kF6CV5Jo4gfz4gVs"
+    },
+    {
+        "slug": "space-pirate",
+        "uuid": "Compendium.sf2e.actions.Item.TL36spTDqKGYirmR"
+    },
+    {
+        "slug": "spells",
+        "uuid": "Compendium.sf2e.actions.Item.03q1RFVyw2oVh0F7"
+    },
+    {
+        "slug": "spin-to-win",
+        "uuid": "Compendium.sf2e.actions.Item.5QuJ5nh2ZfkB4m4e"
+    },
+    {
+        "slug": "squeeze",
+        "uuid": "Compendium.sf2e.actions.Item.kMcV8e5EZUxa6evt"
+    },
+    {
+        "slug": "sro",
+        "uuid": "Compendium.sf2e.actions.Item.bOEpGASp6XTfuaqR"
+    },
+    {
+        "slug": "stand",
+        "uuid": "Compendium.sf2e.actions.Item.OdIUybJ3ddfL7wzj"
+    },
+    {
+        "slug": "static-shield",
+        "uuid": "Compendium.sf2e.actions.Item.qjcTcdQpCVMJcNgi"
+    },
+    {
+        "slug": "steal",
+        "uuid": "Compendium.sf2e.actions.Item.RDXXE7wMrSPCLv5k"
+    },
+    {
+        "slug": "steel-yourselves",
+        "uuid": "Compendium.sf2e.actions.Item.gZr207z8Q7AuH2RT"
+    },
+    {
+        "slug": "step",
+        "uuid": "Compendium.sf2e.actions.Item.UHpkTuCtyaPqiCAB"
+    },
+    {
+        "slug": "stop",
+        "uuid": "Compendium.sf2e.actions.Item.9gDMkIfDifh61yLz"
+    },
+    {
+        "slug": "stride",
+        "uuid": "Compendium.sf2e.actions.Item.Bcxarzksqt9ezrs6"
+    },
+    {
+        "slug": "strike",
+        "uuid": "Compendium.sf2e.actions.Item.VjxZFuUXrCU94MWR"
+    },
+    {
+        "slug": "stunt",
+        "uuid": "Compendium.sf2e.actions.Item.7KMyRISNqp7JTzMn"
+    },
+    {
+        "slug": "subsist",
+        "uuid": "Compendium.sf2e.actions.Item.49y9Ec4bDii8pcD3"
+    },
+    {
+        "slug": "subsystems",
+        "uuid": "Compendium.sf2e.actions.Item.SmhFb7wkyXL8hXLP"
+    },
+    {
+        "slug": "sustain",
+        "uuid": "Compendium.sf2e.actions.Item.3f5DMFu8fPiqHpRg"
+    },
+    {
+        "slug": "swap",
+        "uuid": "Compendium.sf2e.actions.Item.bjsgzOPyKf0V8siE"
+    },
+    {
+        "slug": "swim",
+        "uuid": "Compendium.sf2e.actions.Item.c8TGiZ48ygoSPofx"
+    },
+    {
+        "slug": "switch-hands",
+        "uuid": "Compendium.sf2e.actions.Item.oW81CfM9ebxXnrw3"
+    },
+    {
+        "slug": "synchronized-step",
+        "uuid": "Compendium.sf2e.actions.Item.CZ3o2xTAZ4hlISya"
+    },
+    {
+        "slug": "tactical-symbiosis",
+        "uuid": "Compendium.sf2e.actions.Item.81EiW8ycG0Tmyl7x"
+    },
+    {
         "slug": "take-control",
         "uuid": "Compendium.sf2e.actions.Item.yh9O9BQjwWrAIiuf"
+    },
+    {
+        "slug": "take-cover",
+        "uuid": "Compendium.sf2e.actions.Item.ust1jJSCZQUhBZIz"
+    },
+    {
+        "slug": "talphi",
+        "uuid": "Compendium.sf2e.actions.Item.n6xAAibQJiIyiJfs"
+    },
+    {
+        "slug": "tap-wellspring",
+        "uuid": "Compendium.sf2e.actions.Item.vOQ6BYpQpHd4IycO"
+    },
+    {
+        "slug": "targeted-immunization",
+        "uuid": "Compendium.sf2e.actions.Item.VIv5Gt3yndrk0qgb"
+    },
+    {
+        "slug": "technomancer",
+        "uuid": "Compendium.sf2e.actions.Item.cWe0UUWJ9cMZNa8C"
+    },
+    {
+        "slug": "telekinetic-lift",
+        "uuid": "Compendium.sf2e.actions.Item.gNUrQ8jimAvAA0xg"
+    },
+    {
+        "slug": "telekinetic-sprint",
+        "uuid": "Compendium.sf2e.actions.Item.r1bUsyDwcwuN3MUG"
+    },
+    {
+        "slug": "temperature-acclimation",
+        "uuid": "Compendium.sf2e.actions.Item.1ZDs7fmPuhQejMGG"
+    },
+    {
+        "slug": "thoughts-of-a-lost-home",
+        "uuid": "Compendium.sf2e.actions.Item.QYBx5xYENl3hXZPB"
+    },
+    {
+        "slug": "toxic-tear",
+        "uuid": "Compendium.sf2e.actions.Item.cShf7HifoNI7XzKd"
+    },
+    {
+        "slug": "track",
+        "uuid": "Compendium.sf2e.actions.Item.EA5vuSgJfiHH7plD"
+    },
+    {
+        "slug": "transfer-vitality",
+        "uuid": "Compendium.sf2e.actions.Item.UeMHbnnaXDa3sGfG"
+    },
+    {
+        "slug": "treat-disease",
+        "uuid": "Compendium.sf2e.actions.Item.TC7OcDa7JlWbqMaN"
+    },
+    {
+        "slug": "treat-poison",
+        "uuid": "Compendium.sf2e.actions.Item.KjoCEEmPGTeFE4hh"
+    },
+    {
+        "slug": "treat-wounds",
+        "uuid": "Compendium.sf2e.actions.Item.1kGNdIIhuglAjIp9"
+    },
+    {
+        "slug": "trip",
+        "uuid": "Compendium.sf2e.actions.Item.ge56Lu1xXVFYUnLP"
+    },
+    {
+        "slug": "tuck-and-roll",
+        "uuid": "Compendium.sf2e.actions.Item.9MaexGGEFV3tw5ea"
+    },
+    {
+        "slug": "tumble-through",
+        "uuid": "Compendium.sf2e.actions.Item.21WIfSu7Xd7uKqV8"
+    },
+    {
+        "slug": "umbral-stride",
+        "uuid": "Compendium.sf2e.actions.Item.u9NU2bULHg3S5FaP"
+    },
+    {
+        "slug": "unbound-mind",
+        "uuid": "Compendium.sf2e.actions.Item.j1FsKMy7CTtrp3Fu"
+    },
+    {
+        "slug": "undo-undo",
+        "uuid": "Compendium.sf2e.actions.Item.A2T7BjMzvTg8KMMd"
+    },
+    {
+        "slug": "unleash-majesty",
+        "uuid": "Compendium.sf2e.actions.Item.lTxbKyZoxEJWqHjX"
+    },
+    {
+        "slug": "urog",
+        "uuid": "Compendium.sf2e.actions.Item.LVPVArT2aADrlk8w"
+    },
+    {
+        "slug": "vehicles",
+        "uuid": "Compendium.sf2e.actions.Item.AJkCnWRXFAUszY52"
+    },
+    {
+        "slug": "verthani",
+        "uuid": "Compendium.sf2e.actions.Item.EPYhHstNlvTK1S4L"
+    },
+    {
+        "slug": "vesk",
+        "uuid": "Compendium.sf2e.actions.Item.BI5SUATYxQZL3S0K"
+    },
+    {
+        "slug": "volosian-spit",
+        "uuid": "Compendium.sf2e.actions.Item.oxYfBuSCruRWTqJ9"
+    },
+    {
+        "slug": "wail",
+        "uuid": "Compendium.sf2e.actions.Item.Pdam8vyOw6KSQvRe"
+    },
+    {
+        "slug": "warp-reality",
+        "uuid": "Compendium.sf2e.actions.Item.ZoMpqQgDdlT13Jp0"
+    },
+    {
+        "slug": "witchwarper",
+        "uuid": "Compendium.sf2e.actions.Item.mdKxIDRDQ6lmPGBA"
+    },
+    {
+        "slug": "worlanisi",
+        "uuid": "Compendium.sf2e.actions.Item.IEjEC6GpYhgtAAWF"
+    },
+    {
+        "slug": "ysoki",
+        "uuid": "Compendium.sf2e.actions.Item.Rx3tRGMYWkb3Yitr"
     }
 ]

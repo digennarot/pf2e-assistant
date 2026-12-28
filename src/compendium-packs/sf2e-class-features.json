@@ -1,478 +1,674 @@
 [
     {
-        "slug": "unshakable-juggernaut",
-        "uuid": "Compendium.sf2e.class-features.Item.0XdFDw5UmkUgaNNG"
-    },
-    {
-        "slug": "gap-influenced",
-        "uuid": "Compendium.sf2e.class-features.Item.1E12XmyqzIK1jXrY"
-    },
-    {
-        "slug": "stellar-senses",
-        "uuid": "Compendium.sf2e.class-features.Item.1HTIyZc7ZTqiGzMt"
-    },
-    {
-        "slug": "ghost",
-        "uuid": "Compendium.sf2e.class-features.Item.1bgDbGzALewzo7cy"
-    },
-    {
-        "slug": "warped-infinities",
-        "uuid": "Compendium.sf2e.class-features.Item.2BkdnQRLTNf16bb0"
-    },
-    {
-        "slug": "resilient-soul",
-        "uuid": "Compendium.sf2e.class-features.Item.2vTSmlYIttoIEwjh"
-    },
-    {
-        "slug": "analyst",
-        "uuid": "Compendium.sf2e.class-features.Item.42tQJXhySw9QKcn6"
-    },
-    {
-        "slug": "quantum-will",
-        "uuid": "Compendium.sf2e.class-features.Item.5eGnpfSduO6QeFcZ"
-    },
-    {
-        "slug": "urban-operator",
-        "uuid": "Compendium.sf2e.class-features.Item.5fAXLfqq1dEbFiTj"
-    },
-    {
-        "slug": "close-quarters",
-        "uuid": "Compendium.sf2e.class-features.Item.5mOTKBsn8OsEvFaA"
-    },
-    {
-        "slug": "legendary-armor",
-        "uuid": "Compendium.sf2e.class-features.Item.5uMdhwOXbamPbNHA"
-    },
-    {
-        "slug": "connection",
-        "uuid": "Compendium.sf2e.class-features.Item.68j2yQ0lamRuR6oF"
-    },
-    {
-        "slug": "through-desperate-times",
-        "uuid": "Compendium.sf2e.class-features.Item.6cFaxZ4aAhuUbnwi"
-    },
-    {
-        "slug": "light-armor-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.71oZZ6lEyXnjaxpA"
-    },
-    {
-        "slug": "expert-spellcaster",
-        "uuid": "Compendium.sf2e.class-features.Item.74WbHKmCwJUBt2Ey"
-    },
-    {
-        "slug": "walking-armory",
-        "uuid": "Compendium.sf2e.class-features.Item.8E1y9iptQCmZDBHJ"
-    },
-    {
-        "slug": "operative-resilience",
-        "uuid": "Compendium.sf2e.class-features.Item.8OobrKN53cceDHmI"
-    },
-    {
-        "slug": "inscrutable",
-        "uuid": "Compendium.sf2e.class-features.Item.8bE9icPZbaqFDGlC"
-    },
-    {
-        "slug": "tactician",
-        "uuid": "Compendium.sf2e.class-features.Item.92UyrMU8lS21iZSO"
-    },
-    {
-        "slug": "perfect-harmony",
-        "uuid": "Compendium.sf2e.class-features.Item.99RXzaPifPIiZXv6"
-    },
-    {
-        "slug": "leaders-confidence",
-        "uuid": "Compendium.sf2e.class-features.Item.9g0pgy75Gd1hcrM8"
+        "slug": "action-hero",
+        "uuid": "Compendium.sf2e.class-features.Item.ajzZpzc8uMtgU6N8"
     },
     {
         "slug": "adaptive-talent",
         "uuid": "Compendium.sf2e.class-features.Item.9nO9EkhE1TiS0Yh6"
     },
     {
-        "slug": "elemental",
-        "uuid": "Compendium.sf2e.class-features.Item.AurhNoZmNNhHktx6"
-    },
-    {
-        "slug": "weapon-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.Ba1DqrvVyzbcvGJd"
-    },
-    {
-        "slug": "stellar-resilience",
-        "uuid": "Compendium.sf2e.class-features.Item.Cait1ugGIGFlZrPD"
-    },
-    {
-        "slug": "weapon-specialization",
-        "uuid": "Compendium.sf2e.class-features.Item.CuWlilUgT1MCZcIT"
-    },
-    {
-        "slug": "greater-resolve",
-        "uuid": "Compendium.sf2e.class-features.Item.DZJ6ufkpyIqanf82"
-    },
-    {
-        "slug": "initial-epiphany",
-        "uuid": "Compendium.sf2e.class-features.Item.DlE8xw6WF1t7ICny"
-    },
-    {
-        "slug": "operative-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.E8Nx7wgn1nxqiUcN"
-    },
-    {
-        "slug": "soldier-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.EDPwZPU83FuSZ89r"
-    },
-    {
-        "slug": "core-memories",
-        "uuid": "Compendium.sf2e.class-features.Item.ENxkQJEIkz35yuMT"
-    },
-    {
-        "slug": "striker",
-        "uuid": "Compendium.sf2e.class-features.Item.EpxKCi6G0KnWQhHP"
-    },
-    {
-        "slug": "erudite-warrior",
-        "uuid": "Compendium.sf2e.class-features.Item.FSAqTE67445EvyX8"
-    },
-    {
-        "slug": "leadership-style",
-        "uuid": "Compendium.sf2e.class-features.Item.Fni0F4rfaG08nO1Y"
-    },
-    {
-        "slug": "tactical-barrage",
-        "uuid": "Compendium.sf2e.class-features.Item.GBIcDtot2q7pQt5d"
-    },
-    {
-        "slug": "infosphere-director",
-        "uuid": "Compendium.sf2e.class-features.Item.GTmdHGLcuc11Bizi"
-    },
-    {
-        "slug": "armor-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.Gs1MRPZ3s3TXwEsX"
-    },
-    {
-        "slug": "skirmisher",
-        "uuid": "Compendium.sf2e.class-features.Item.HSKJ1VkPdlMkcqzc"
-    },
-    {
-        "slug": "mystic-spellcasting",
-        "uuid": "Compendium.sf2e.class-features.Item.HTPor4UvcZ2CBLGh"
-    },
-    {
-        "slug": "solarian-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.IzvRwi14ni4jgwZn"
-    },
-    {
-        "slug": "from-the-shadows",
-        "uuid": "Compendium.sf2e.class-features.Item.KEoTccJlfKzMk19l"
-    },
-    {
-        "slug": "stellar-partition",
-        "uuid": "Compendium.sf2e.class-features.Item.LZ5m0ykyzJbUr6bb"
-    },
-    {
-        "slug": "hidden-agenda",
-        "uuid": "Compendium.sf2e.class-features.Item.M9TRPDyDZI4dDFCJ"
-    },
-    {
-        "slug": "specialized-skill-set",
-        "uuid": "Compendium.sf2e.class-features.Item.N6fZPvGFrS8LZgnE"
-    },
-    {
-        "slug": "stellar-paragon",
-        "uuid": "Compendium.sf2e.class-features.Item.NU0g3Cmq8BSXneVA"
-    },
-    {
-        "slug": "greater-weapon-specialization",
-        "uuid": "Compendium.sf2e.class-features.Item.NeHbCZ99ss1XEESM"
-    },
-    {
-        "slug": "legendary-improvisation",
-        "uuid": "Compendium.sf2e.class-features.Item.Ng1FaH8JnQWwuA6g"
-    },
-    {
-        "slug": "quantum-thesis",
-        "uuid": "Compendium.sf2e.class-features.Item.NgXjtkNTKUcaGk6s"
-    },
-    {
-        "slug": "sniper",
-        "uuid": "Compendium.sf2e.class-features.Item.OCWsQQ95P7ecp7Rn"
-    },
-    {
-        "slug": "quantum-defenses",
-        "uuid": "Compendium.sf2e.class-features.Item.OTac5ufg6zuerW2U"
-    },
-    {
-        "slug": "solar-weapon-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.Pi0J21KfcqPi5z8N"
-    },
-    {
-        "slug": "light-armor-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.PmRhyxeb5t4PZOiw"
-    },
-    {
-        "slug": "resolve",
-        "uuid": "Compendium.sf2e.class-features.Item.Q9psrvRDIjobxOqO"
-    },
-    {
-        "slug": "isolated-spell-matrix",
-        "uuid": "Compendium.sf2e.class-features.Item.QslkWkHbHQEvWFCL"
-    },
-    {
-        "slug": "wise-to-the-game",
-        "uuid": "Compendium.sf2e.class-features.Item.R478sqSSEwGEzfML"
-    },
-    {
-        "slug": "in-the-spotlight",
-        "uuid": "Compendium.sf2e.class-features.Item.RIUhD5eldHzBsFIe"
-    },
-    {
-        "slug": "soldier-fighting-style",
-        "uuid": "Compendium.sf2e.class-features.Item.SDFjJXIoIdOSPMSc"
-    },
-    {
-        "slug": "galaxy-renowned",
-        "uuid": "Compendium.sf2e.class-features.Item.SfHIy6u6IYYCgK3w"
-    },
-    {
-        "slug": "armor-storm",
-        "uuid": "Compendium.sf2e.class-features.Item.T78VQC8oaD1Odz1k"
-    },
-    {
-        "slug": "paradox",
-        "uuid": "Compendium.sf2e.class-features.Item.TJ6x3cwFzlZmpglX"
-    },
-    {
-        "slug": "perception-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.TcyFiYq4Pd6dJsIl"
-    },
-    {
-        "slug": "weapon-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.VAwEU7gAry6nAJQt"
-    },
-    {
-        "slug": "bombard",
-        "uuid": "Compendium.sf2e.class-features.Item.VDEYb7aAwAjBp8Av"
-    },
-    {
-        "slug": "healing",
-        "uuid": "Compendium.sf2e.class-features.Item.XV8C2ASALC65G5MH"
-    },
-    {
-        "slug": "reflex-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.YTmqZw5pLTNnN7AU"
-    },
-    {
-        "slug": "sharpshooter",
-        "uuid": "Compendium.sf2e.class-features.Item.YWgkncF2cFzvqXKy"
-    },
-    {
-        "slug": "master-spellcaster",
-        "uuid": "Compendium.sf2e.class-features.Item.Yb2WhBQNv81nA83J"
-    },
-    {
-        "slug": "magical-fortitude",
-        "uuid": "Compendium.sf2e.class-features.Item.YtysHqoszmqq7L2K"
-    },
-    {
-        "slug": "tangible-object",
-        "uuid": "Compendium.sf2e.class-features.Item.Z1sThY5XgXiXQBIy"
-    },
-    {
-        "slug": "operatives-edge",
-        "uuid": "Compendium.sf2e.class-features.Item.ZAiCSJ8Vg4vgJODt"
-    },
-    {
-        "slug": "envoy-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.ZXDU1AYQakFVEovf"
-    },
-    {
-        "slug": "tough-as-nails",
-        "uuid": "Compendium.sf2e.class-features.Item.ZwyuKa2N7QJdPUzN"
-    },
-    {
-        "slug": "anchor",
-        "uuid": "Compendium.sf2e.class-features.Item.aBe79UixtYqZKwtv"
-    },
-    {
-        "slug": "gravitas",
-        "uuid": "Compendium.sf2e.class-features.Item.aDCKR3sl5dzTFa3S"
-    },
-    {
-        "slug": "silver-tongue",
-        "uuid": "Compendium.sf2e.class-features.Item.aNjblp6lHFILQY3e"
-    },
-    {
-        "slug": "action-hero",
-        "uuid": "Compendium.sf2e.class-features.Item.ajzZpzc8uMtgU6N8"
-    },
-    {
-        "slug": "soldier-weapon-expert",
-        "uuid": "Compendium.sf2e.class-features.Item.bqqCQKroiW9dGPzb"
-    },
-    {
-        "slug": "incredible-senses",
-        "uuid": "Compendium.sf2e.class-features.Item.bzZxqUzt5sjcbyZa"
-    },
-    {
-        "slug": "solarian-weapon-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.cC0kO5gP0FKFtdiF"
-    },
-    {
-        "slug": "transcendence",
-        "uuid": "Compendium.sf2e.class-features.Item.cI27Sd5IacN9OeDe"
-    },
-    {
-        "slug": "suppressing-fire",
-        "uuid": "Compendium.sf2e.class-features.Item.cJ8j2FKJxmL8HZG2"
-    },
-    {
-        "slug": "reflex-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.ckV4AMjqPv3a8i1J"
-    },
-    {
-        "slug": "precog",
-        "uuid": "Compendium.sf2e.class-features.Item.cxBVbSITniNRwfMi"
-    },
-    {
-        "slug": "legendary-gunner",
-        "uuid": "Compendium.sf2e.class-features.Item.e5vmlTZ2zbYak1Yp"
-    },
-    {
-        "slug": "envoy-directives",
-        "uuid": "Compendium.sf2e.class-features.Item.f9dNcZi9kzbaGl8M"
+        "slug": "administrator-privileges",
+        "uuid": "Compendium.sf2e.class-features.Item.KdzwKkQVTHDyx6cF"
     },
     {
         "slug": "akashic",
         "uuid": "Compendium.sf2e.class-features.Item.fM1vlupLq9Zlyt7C"
     },
     {
-        "slug": "focused",
-        "uuid": "Compendium.sf2e.class-features.Item.fkRGEE9raPLD8NpN"
+        "slug": "analyst",
+        "uuid": "Compendium.sf2e.class-features.Item.42tQJXhySw9QKcn6"
     },
     {
-        "slug": "witchwarper-spellcasting",
-        "uuid": "Compendium.sf2e.class-features.Item.h5toU3dCzHeSj50h"
+        "slug": "anchor",
+        "uuid": "Compendium.sf2e.class-features.Item.aBe79UixtYqZKwtv"
+    },
+    {
+        "slug": "anchors",
+        "uuid": "Compendium.sf2e.class-features.Item.n5CdR3msz8xgyzXJ"
     },
     {
         "slug": "anomaly",
         "uuid": "Compendium.sf2e.class-features.Item.hFIB6wlYGK93zl4g"
     },
     {
-        "slug": "vitality-network",
-        "uuid": "Compendium.sf2e.class-features.Item.hNnIAyBxfQ2Howp2"
+        "slug": "armor-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.vt4e3FdwvI3hNkEf"
     },
     {
-        "slug": "solarian-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.i4BxqSCrc7jj0Qzg"
+        "slug": "armor-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.Gs1MRPZ3s3TXwEsX"
     },
     {
-        "slug": "quantum-field",
-        "uuid": "Compendium.sf2e.class-features.Item.iDZVHCu8Iwl8OCPg"
+        "slug": "armor-storm",
+        "uuid": "Compendium.sf2e.class-features.Item.T78VQC8oaD1Odz1k"
     },
     {
-        "slug": "soldiers-resolution",
-        "uuid": "Compendium.sf2e.class-features.Item.iOGvwhx11XetNT9p"
+        "slug": "bombard",
+        "uuid": "Compendium.sf2e.class-features.Item.VDEYb7aAwAjBp8Av"
     },
     {
-        "slug": "focal-point",
-        "uuid": "Compendium.sf2e.class-features.Item.idjill6Zh7b3SLqE"
+        "slug": "close-quarters",
+        "uuid": "Compendium.sf2e.class-features.Item.5mOTKBsn8OsEvFaA"
     },
     {
-        "slug": "perception-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.ii2Q0KF0dLTrDEYo"
+        "slug": "connection",
+        "uuid": "Compendium.sf2e.class-features.Item.68j2yQ0lamRuR6oF"
     },
     {
-        "slug": "rhythm",
-        "uuid": "Compendium.sf2e.class-features.Item.jV9LIUswOPkVRC49"
+        "slug": "connections",
+        "uuid": "Compendium.sf2e.class-features.Item.BNBCp5rVNuHAoOFS"
     },
     {
-        "slug": "guns-blazing",
-        "uuid": "Compendium.sf2e.class-features.Item.jaGIV3t7G07F0qda"
-    },
-    {
-        "slug": "stellar-attunement",
-        "uuid": "Compendium.sf2e.class-features.Item.kZ7qB7yZMRCdMad3"
-    },
-    {
-        "slug": "shadow",
-        "uuid": "Compendium.sf2e.class-features.Item.kvmpnKMVw4wwGk8c"
-    },
-    {
-        "slug": "mystic-bond",
-        "uuid": "Compendium.sf2e.class-features.Item.kvyqzqiWsIrBZt6h"
-    },
-    {
-        "slug": "legendary-soldier",
-        "uuid": "Compendium.sf2e.class-features.Item.lCzX29XTGKHvMiBe"
-    },
-    {
-        "slug": "signature-spells",
-        "uuid": "Compendium.sf2e.class-features.Item.ml5oxO1iIxQZYdw4"
+        "slug": "core-memories",
+        "uuid": "Compendium.sf2e.class-features.Item.ENxkQJEIkz35yuMT"
     },
     {
         "slug": "critical-aim",
         "uuid": "Compendium.sf2e.class-features.Item.mn0U5WmxlYuRrsGT"
     },
     {
-        "slug": "primary-target",
-        "uuid": "Compendium.sf2e.class-features.Item.oFwbBK5c2yk1FD0c"
+        "slug": "critical-eye",
+        "uuid": "Compendium.sf2e.class-features.Item.fRK5EWuI6qwoFQRA"
     },
     {
-        "slug": "operatives-specialization",
-        "uuid": "Compendium.sf2e.class-features.Item.oUyCwa9Usbv0RXpA"
+        "slug": "custom-rig",
+        "uuid": "Compendium.sf2e.class-features.Item.lUOqKCSOxNxbvJfx"
     },
     {
-        "slug": "soldier-weapon-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.ohkzxDNZqST1avRc"
+        "slug": "damage-customizations",
+        "uuid": "Compendium.sf2e.class-features.Item.lj6Hva7QrwOhPlGD"
     },
     {
-        "slug": "spell-repertoire",
-        "uuid": "Compendium.sf2e.class-features.Item.qR7l0JtA2TObnY0T"
+        "slug": "defensive-measures",
+        "uuid": "Compendium.sf2e.class-features.Item.Lkq4BT81r2k9kzKL"
     },
     {
-        "slug": "savvy-improviser",
-        "uuid": "Compendium.sf2e.class-features.Item.r8lFIZb9U84x2PbQ"
+        "slug": "dps",
+        "uuid": "Compendium.sf2e.class-features.Item.msU9FRYDZwkYvLNH"
     },
     {
-        "slug": "improvised-mastery",
-        "uuid": "Compendium.sf2e.class-features.Item.sqSpxpY0831nV1wc"
+        "slug": "drone",
+        "uuid": "Compendium.sf2e.class-features.Item.UCilslXlrd7ihsgY"
     },
     {
-        "slug": "group-chat",
-        "uuid": "Compendium.sf2e.class-features.Item.trdD4tm2VZrHQYni"
+        "slug": "elemental",
+        "uuid": "Compendium.sf2e.class-features.Item.AurhNoZmNNhHktx6"
     },
     {
-        "slug": "on-the-move",
-        "uuid": "Compendium.sf2e.class-features.Item.tvuvMnV3laXgKlXM"
+        "slug": "enduring-mods",
+        "uuid": "Compendium.sf2e.class-features.Item.Ni2MROqMOCDIBwcY"
     },
     {
-        "slug": "from-the-front",
-        "uuid": "Compendium.sf2e.class-features.Item.u2dy5FMDv30UH8HC"
+        "slug": "envoy",
+        "uuid": "Compendium.sf2e.class-features.Item.mOIMElPxY4JeuDAW"
     },
     {
-        "slug": "infiltrator",
-        "uuid": "Compendium.sf2e.class-features.Item.u4hB3FGFJwGtjrZB"
+        "slug": "envoy-directives",
+        "uuid": "Compendium.sf2e.class-features.Item.f9dNcZi9kzbaGl8M"
     },
     {
-        "slug": "solar-manifestations",
-        "uuid": "Compendium.sf2e.class-features.Item.uUzVTZ7XohXlavB6"
+        "slug": "envoy-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.ZXDU1AYQakFVEovf"
     },
     {
-        "slug": "fortitude-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.vgxb9zCsmHPGeIer"
+        "slug": "erudite-warrior",
+        "uuid": "Compendium.sf2e.class-features.Item.FSAqTE67445EvyX8"
     },
     {
-        "slug": "armor-expertise",
-        "uuid": "Compendium.sf2e.class-features.Item.vt4e3FdwvI3hNkEf"
+        "slug": "exocortex",
+        "uuid": "Compendium.sf2e.class-features.Item.23Km290iJ9SNG7w1"
     },
     {
-        "slug": "legendary-spellcaster",
-        "uuid": "Compendium.sf2e.class-features.Item.wCh0XrIleiP1n9uT"
+        "slug": "expert-spellcaster",
+        "uuid": "Compendium.sf2e.class-features.Item.74WbHKmCwJUBt2Ey"
     },
     {
         "slug": "fearsome-bulwark",
         "uuid": "Compendium.sf2e.class-features.Item.wz7AMXiqMxMdULHs"
     },
     {
+        "slug": "fighting-styles",
+        "uuid": "Compendium.sf2e.class-features.Item.GyMklUN6ZJ9xixWD"
+    },
+    {
+        "slug": "focal-point",
+        "uuid": "Compendium.sf2e.class-features.Item.idjill6Zh7b3SLqE"
+    },
+    {
+        "slug": "focused",
+        "uuid": "Compendium.sf2e.class-features.Item.fkRGEE9raPLD8NpN"
+    },
+    {
+        "slug": "fortitude-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.vgxb9zCsmHPGeIer"
+    },
+    {
+        "slug": "fortrun",
+        "uuid": "Compendium.sf2e.class-features.Item.7yxVnWzTynBvFVjr"
+    },
+    {
+        "slug": "from-the-front",
+        "uuid": "Compendium.sf2e.class-features.Item.u2dy5FMDv30UH8HC"
+    },
+    {
+        "slug": "from-the-shadows",
+        "uuid": "Compendium.sf2e.class-features.Item.KEoTccJlfKzMk19l"
+    },
+    {
+        "slug": "galaxy-renowned",
+        "uuid": "Compendium.sf2e.class-features.Item.SfHIy6u6IYYCgK3w"
+    },
+    {
+        "slug": "gap-influenced",
+        "uuid": "Compendium.sf2e.class-features.Item.1E12XmyqzIK1jXrY"
+    },
+    {
+        "slug": "ghost",
+        "uuid": "Compendium.sf2e.class-features.Item.1bgDbGzALewzo7cy"
+    },
+    {
+        "slug": "gravitas",
+        "uuid": "Compendium.sf2e.class-features.Item.aDCKR3sl5dzTFa3S"
+    },
+    {
+        "slug": "greater-resolve",
+        "uuid": "Compendium.sf2e.class-features.Item.DZJ6ufkpyIqanf82"
+    },
+    {
+        "slug": "greater-weapon-specialization",
+        "uuid": "Compendium.sf2e.class-features.Item.NeHbCZ99ss1XEESM"
+    },
+    {
+        "slug": "group-chat",
+        "uuid": "Compendium.sf2e.class-features.Item.trdD4tm2VZrHQYni"
+    },
+    {
+        "slug": "guns-blazing",
+        "uuid": "Compendium.sf2e.class-features.Item.jaGIV3t7G07F0qda"
+    },
+    {
+        "slug": "healing",
+        "uuid": "Compendium.sf2e.class-features.Item.XV8C2ASALC65G5MH"
+    },
+    {
+        "slug": "hidden-agenda",
+        "uuid": "Compendium.sf2e.class-features.Item.M9TRPDyDZI4dDFCJ"
+    },
+    {
+        "slug": "impressive-endurance",
+        "uuid": "Compendium.sf2e.class-features.Item.077cIuYZAcEX75aQ"
+    },
+    {
+        "slug": "improvised-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.sqSpxpY0831nV1wc"
+    },
+    {
+        "slug": "in-the-spotlight",
+        "uuid": "Compendium.sf2e.class-features.Item.RIUhD5eldHzBsFIe"
+    },
+    {
+        "slug": "incredible-senses",
+        "uuid": "Compendium.sf2e.class-features.Item.bzZxqUzt5sjcbyZa"
+    },
+    {
+        "slug": "infiltrator",
+        "uuid": "Compendium.sf2e.class-features.Item.u4hB3FGFJwGtjrZB"
+    },
+    {
+        "slug": "infosphere-director",
+        "uuid": "Compendium.sf2e.class-features.Item.GTmdHGLcuc11Bizi"
+    },
+    {
+        "slug": "initial-epiphany",
+        "uuid": "Compendium.sf2e.class-features.Item.DlE8xw6WF1t7ICny"
+    },
+    {
+        "slug": "inscrutable",
+        "uuid": "Compendium.sf2e.class-features.Item.8bE9icPZbaqFDGlC"
+    },
+    {
+        "slug": "instant-mods",
+        "uuid": "Compendium.sf2e.class-features.Item.znkMpQ5J0QP79DqE"
+    },
+    {
+        "slug": "isolated-spell-matrix",
+        "uuid": "Compendium.sf2e.class-features.Item.QslkWkHbHQEvWFCL"
+    },
+    {
+        "slug": "jailbreak-spell",
+        "uuid": "Compendium.sf2e.class-features.Item.yGHwDIjpm0HhF6yu"
+    },
+    {
+        "slug": "leaders-confidence",
+        "uuid": "Compendium.sf2e.class-features.Item.9g0pgy75Gd1hcrM8"
+    },
+    {
+        "slug": "leadership-style",
+        "uuid": "Compendium.sf2e.class-features.Item.Fni0F4rfaG08nO1Y"
+    },
+    {
+        "slug": "leadership-styles",
+        "uuid": "Compendium.sf2e.class-features.Item.0MBmY0ZAzJKrKcYj"
+    },
+    {
+        "slug": "legendary-armor",
+        "uuid": "Compendium.sf2e.class-features.Item.5uMdhwOXbamPbNHA"
+    },
+    {
+        "slug": "legendary-gunner",
+        "uuid": "Compendium.sf2e.class-features.Item.e5vmlTZ2zbYak1Yp"
+    },
+    {
+        "slug": "legendary-improvisation",
+        "uuid": "Compendium.sf2e.class-features.Item.Ng1FaH8JnQWwuA6g"
+    },
+    {
+        "slug": "legendary-soldier",
+        "uuid": "Compendium.sf2e.class-features.Item.lCzX29XTGKHvMiBe"
+    },
+    {
+        "slug": "legendary-spellcaster",
+        "uuid": "Compendium.sf2e.class-features.Item.wCh0XrIleiP1n9uT"
+    },
+    {
+        "slug": "light-armor-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.71oZZ6lEyXnjaxpA"
+    },
+    {
+        "slug": "light-armor-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.PmRhyxeb5t4PZOiw"
+    },
+    {
+        "slug": "magical-fortitude",
+        "uuid": "Compendium.sf2e.class-features.Item.YtysHqoszmqq7L2K"
+    },
+    {
+        "slug": "manifold-mods",
+        "uuid": "Compendium.sf2e.class-features.Item.mjZJEQpp6pWNHE4L"
+    },
+    {
         "slug": "master-gunner",
         "uuid": "Compendium.sf2e.class-features.Item.zqUdEySBPebaErKZ"
+    },
+    {
+        "slug": "master-spellcaster",
+        "uuid": "Compendium.sf2e.class-features.Item.Yb2WhBQNv81nA83J"
+    },
+    {
+        "slug": "mechanic",
+        "uuid": "Compendium.sf2e.class-features.Item.7V7EkoWvWVhdI9rs"
+    },
+    {
+        "slug": "mechanic-weapon-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.HhwRLDIcp4rYmU1J"
+    },
+    {
+        "slug": "mechanic-weapon-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.amIhIlz8TTHEBTBl"
+    },
+    {
+        "slug": "mechanical-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.OFSlK1F3YDeIYbop"
+    },
+    {
+        "slug": "mechanical-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.DkIPGYO2ebAALMYl"
+    },
+    {
+        "slug": "mechanics-ingenuity",
+        "uuid": "Compendium.sf2e.class-features.Item.I646B151RjCw5OIx"
+    },
+    {
+        "slug": "medium-armor-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.TBTalfS2le7J7g2n"
+    },
+    {
+        "slug": "medium-armor-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.LdRJmWFkdrF8m66d"
+    },
+    {
+        "slug": "mine",
+        "uuid": "Compendium.sf2e.class-features.Item.peXRQKUzkAGqduHP"
+    },
+    {
+        "slug": "mobile-exocortex",
+        "uuid": "Compendium.sf2e.class-features.Item.ljkwlEYfP5PsPkFI"
+    },
+    {
+        "slug": "modify",
+        "uuid": "Compendium.sf2e.class-features.Item.GiwPGmhyIApkifqK"
+    },
+    {
+        "slug": "mystic",
+        "uuid": "Compendium.sf2e.class-features.Item.vYdnyYseKufnKTr5"
+    },
+    {
+        "slug": "mystic-bond",
+        "uuid": "Compendium.sf2e.class-features.Item.kvyqzqiWsIrBZt6h"
+    },
+    {
+        "slug": "mystic-spellcasting",
+        "uuid": "Compendium.sf2e.class-features.Item.HTPor4UvcZ2CBLGh"
+    },
+    {
+        "slug": "on-the-move",
+        "uuid": "Compendium.sf2e.class-features.Item.tvuvMnV3laXgKlXM"
+    },
+    {
+        "slug": "operative",
+        "uuid": "Compendium.sf2e.class-features.Item.WBjjjwVoDYQAYYe0"
+    },
+    {
+        "slug": "operative-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.E8Nx7wgn1nxqiUcN"
+    },
+    {
+        "slug": "operative-resilience",
+        "uuid": "Compendium.sf2e.class-features.Item.8OobrKN53cceDHmI"
+    },
+    {
+        "slug": "operatives-edge",
+        "uuid": "Compendium.sf2e.class-features.Item.ZAiCSJ8Vg4vgJODt"
+    },
+    {
+        "slug": "operatives-specialization",
+        "uuid": "Compendium.sf2e.class-features.Item.oUyCwa9Usbv0RXpA"
+    },
+    {
+        "slug": "overclock",
+        "uuid": "Compendium.sf2e.class-features.Item.3sQP1h3Bx5vAmEFZ"
+    },
+    {
+        "slug": "paradox",
+        "uuid": "Compendium.sf2e.class-features.Item.TJ6x3cwFzlZmpglX"
+    },
+    {
+        "slug": "paradoxes",
+        "uuid": "Compendium.sf2e.class-features.Item.33oNUOiQTTbFhtBG"
+    },
+    {
+        "slug": "perception-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.TcyFiYq4Pd6dJsIl"
+    },
+    {
+        "slug": "perception-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.ii2Q0KF0dLTrDEYo"
+    },
+    {
+        "slug": "perfect-harmony",
+        "uuid": "Compendium.sf2e.class-features.Item.99RXzaPifPIiZXv6"
+    },
+    {
+        "slug": "precog",
+        "uuid": "Compendium.sf2e.class-features.Item.cxBVbSITniNRwfMi"
+    },
+    {
+        "slug": "primary-target",
+        "uuid": "Compendium.sf2e.class-features.Item.oFwbBK5c2yk1FD0c"
+    },
+    {
+        "slug": "prodigious-will",
+        "uuid": "Compendium.sf2e.class-features.Item.wkk1RkN5igbeKyS8"
+    },
+    {
+        "slug": "programming-language",
+        "uuid": "Compendium.sf2e.class-features.Item.YRhKacqIsRDQ2eA9"
+    },
+    {
+        "slug": "quantum-defenses",
+        "uuid": "Compendium.sf2e.class-features.Item.OTac5ufg6zuerW2U"
+    },
+    {
+        "slug": "quantum-field",
+        "uuid": "Compendium.sf2e.class-features.Item.iDZVHCu8Iwl8OCPg"
+    },
+    {
+        "slug": "quantum-thesis",
+        "uuid": "Compendium.sf2e.class-features.Item.NgXjtkNTKUcaGk6s"
+    },
+    {
+        "slug": "quantum-will",
+        "uuid": "Compendium.sf2e.class-features.Item.5eGnpfSduO6QeFcZ"
+    },
+    {
+        "slug": "reflex-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.YTmqZw5pLTNnN7AU"
+    },
+    {
+        "slug": "reflex-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.ckV4AMjqPv3a8i1J"
+    },
+    {
+        "slug": "remote-mods",
+        "uuid": "Compendium.sf2e.class-features.Item.haHtZtNqN4t19FzL"
+    },
+    {
+        "slug": "resilient-soul",
+        "uuid": "Compendium.sf2e.class-features.Item.2vTSmlYIttoIEwjh"
+    },
+    {
+        "slug": "resolve",
+        "uuid": "Compendium.sf2e.class-features.Item.Q9psrvRDIjobxOqO"
+    },
+    {
+        "slug": "rhythm",
+        "uuid": "Compendium.sf2e.class-features.Item.jV9LIUswOPkVRC49"
+    },
+    {
+        "slug": "savvy-improviser",
+        "uuid": "Compendium.sf2e.class-features.Item.r8lFIZb9U84x2PbQ"
+    },
+    {
+        "slug": "servoshell",
+        "uuid": "Compendium.sf2e.class-features.Item.KVc89RjerouF0wo1"
+    },
+    {
+        "slug": "shadow",
+        "uuid": "Compendium.sf2e.class-features.Item.kvmpnKMVw4wwGk8c"
+    },
+    {
+        "slug": "shared",
+        "uuid": "Compendium.sf2e.class-features.Item.fCUjDoIslLyWWTPv"
+    },
+    {
+        "slug": "sharpshooter",
+        "uuid": "Compendium.sf2e.class-features.Item.YWgkncF2cFzvqXKy"
+    },
+    {
+        "slug": "signature-spells",
+        "uuid": "Compendium.sf2e.class-features.Item.ml5oxO1iIxQZYdw4"
+    },
+    {
+        "slug": "silver-tongue",
+        "uuid": "Compendium.sf2e.class-features.Item.aNjblp6lHFILQY3e"
+    },
+    {
+        "slug": "skirmisher",
+        "uuid": "Compendium.sf2e.class-features.Item.HSKJ1VkPdlMkcqzc"
+    },
+    {
+        "slug": "sniper",
+        "uuid": "Compendium.sf2e.class-features.Item.OCWsQQ95P7ecp7Rn"
+    },
+    {
+        "slug": "solar-manifestations",
+        "uuid": "Compendium.sf2e.class-features.Item.uUzVTZ7XohXlavB6"
+    },
+    {
+        "slug": "solar-weapon-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.Pi0J21KfcqPi5z8N"
+    },
+    {
+        "slug": "solarian",
+        "uuid": "Compendium.sf2e.class-features.Item.dZU6Qha5YEciS9PU"
+    },
+    {
+        "slug": "solarian-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.IzvRwi14ni4jgwZn"
+    },
+    {
+        "slug": "solarian-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.i4BxqSCrc7jj0Qzg"
+    },
+    {
+        "slug": "solarian-weapon-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.cC0kO5gP0FKFtdiF"
+    },
+    {
+        "slug": "soldier",
+        "uuid": "Compendium.sf2e.class-features.Item.IGK9KhXfktRKGmLz"
+    },
+    {
+        "slug": "soldier-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.EDPwZPU83FuSZ89r"
+    },
+    {
+        "slug": "soldier-fighting-style",
+        "uuid": "Compendium.sf2e.class-features.Item.SDFjJXIoIdOSPMSc"
+    },
+    {
+        "slug": "soldier-weapon-expert",
+        "uuid": "Compendium.sf2e.class-features.Item.bqqCQKroiW9dGPzb"
+    },
+    {
+        "slug": "soldier-weapon-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.ohkzxDNZqST1avRc"
+    },
+    {
+        "slug": "soldiers-resolution",
+        "uuid": "Compendium.sf2e.class-features.Item.iOGvwhx11XetNT9p"
+    },
+    {
+        "slug": "specializations",
+        "uuid": "Compendium.sf2e.class-features.Item.9feZwdAlvdlYJ3gO"
+    },
+    {
+        "slug": "specialized-skill-set",
+        "uuid": "Compendium.sf2e.class-features.Item.N6fZPvGFrS8LZgnE"
+    },
+    {
+        "slug": "spell-cache",
+        "uuid": "Compendium.sf2e.class-features.Item.OHm9l9YhAhKKsNKU"
+    },
+    {
+        "slug": "spell-repertoire",
+        "uuid": "Compendium.sf2e.class-features.Item.qR7l0JtA2TObnY0T"
+    },
+    {
+        "slug": "stellar-attunement",
+        "uuid": "Compendium.sf2e.class-features.Item.kZ7qB7yZMRCdMad3"
+    },
+    {
+        "slug": "stellar-paragon",
+        "uuid": "Compendium.sf2e.class-features.Item.NU0g3Cmq8BSXneVA"
+    },
+    {
+        "slug": "stellar-partition",
+        "uuid": "Compendium.sf2e.class-features.Item.LZ5m0ykyzJbUr6bb"
+    },
+    {
+        "slug": "stellar-resilience",
+        "uuid": "Compendium.sf2e.class-features.Item.Cait1ugGIGFlZrPD"
+    },
+    {
+        "slug": "stellar-senses",
+        "uuid": "Compendium.sf2e.class-features.Item.1HTIyZc7ZTqiGzMt"
+    },
+    {
+        "slug": "striker",
+        "uuid": "Compendium.sf2e.class-features.Item.EpxKCi6G0KnWQhHP"
+    },
+    {
+        "slug": "suppressing-fire",
+        "uuid": "Compendium.sf2e.class-features.Item.cJ8j2FKJxmL8HZG2"
+    },
+    {
+        "slug": "tactical-barrage",
+        "uuid": "Compendium.sf2e.class-features.Item.GBIcDtot2q7pQt5d"
+    },
+    {
+        "slug": "tactician",
+        "uuid": "Compendium.sf2e.class-features.Item.92UyrMU8lS21iZSO"
+    },
+    {
+        "slug": "tangible-object",
+        "uuid": "Compendium.sf2e.class-features.Item.Z1sThY5XgXiXQBIy"
+    },
+    {
+        "slug": "technomancer",
+        "uuid": "Compendium.sf2e.class-features.Item.CLhDLFA8t7o55MvW"
+    },
+    {
+        "slug": "technomancer-spellcasting",
+        "uuid": "Compendium.sf2e.class-features.Item.vVobwIMADBAIsBUV"
+    },
+    {
+        "slug": "through-desperate-times",
+        "uuid": "Compendium.sf2e.class-features.Item.6cFaxZ4aAhuUbnwi"
+    },
+    {
+        "slug": "tough-as-nails",
+        "uuid": "Compendium.sf2e.class-features.Item.ZwyuKa2N7QJdPUzN"
+    },
+    {
+        "slug": "transcendence",
+        "uuid": "Compendium.sf2e.class-features.Item.cI27Sd5IacN9OeDe"
+    },
+    {
+        "slug": "turret",
+        "uuid": "Compendium.sf2e.class-features.Item.V7LMvEnxI7hN1n8Z"
+    },
+    {
+        "slug": "unshakable-juggernaut",
+        "uuid": "Compendium.sf2e.class-features.Item.0XdFDw5UmkUgaNNG"
+    },
+    {
+        "slug": "urban-operator",
+        "uuid": "Compendium.sf2e.class-features.Item.5fAXLfqq1dEbFiTj"
+    },
+    {
+        "slug": "viper",
+        "uuid": "Compendium.sf2e.class-features.Item.KWVSfZLZIW4zCW7K"
+    },
+    {
+        "slug": "vitality-network",
+        "uuid": "Compendium.sf2e.class-features.Item.hNnIAyBxfQ2Howp2"
+    },
+    {
+        "slug": "walking-armory",
+        "uuid": "Compendium.sf2e.class-features.Item.8E1y9iptQCmZDBHJ"
+    },
+    {
+        "slug": "warped-infinities",
+        "uuid": "Compendium.sf2e.class-features.Item.2BkdnQRLTNf16bb0"
+    },
+    {
+        "slug": "weapon-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.Ba1DqrvVyzbcvGJd"
+    },
+    {
+        "slug": "weapon-mastery",
+        "uuid": "Compendium.sf2e.class-features.Item.VAwEU7gAry6nAJQt"
+    },
+    {
+        "slug": "weapon-specialization",
+        "uuid": "Compendium.sf2e.class-features.Item.CuWlilUgT1MCZcIT"
+    },
+    {
+        "slug": "will-expertise",
+        "uuid": "Compendium.sf2e.class-features.Item.hWp6ufwkG0xX1Ci6"
+    },
+    {
+        "slug": "wise-to-the-game",
+        "uuid": "Compendium.sf2e.class-features.Item.R478sqSSEwGEzfML"
+    },
+    {
+        "slug": "witchwarper",
+        "uuid": "Compendium.sf2e.class-features.Item.e3SG2AbD8sMYz1V5"
+    },
+    {
+        "slug": "witchwarper-spellcasting",
+        "uuid": "Compendium.sf2e.class-features.Item.h5toU3dCzHeSj50h"
     }
 ]

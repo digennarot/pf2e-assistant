@@ -1,162 +1,210 @@
 [
     {
-        "slug": "effect-resonance",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.0ywWKkLPKiNGyxLl"
-    },
-    {
-        "slug": "effect-engulf-and-swallow-whole",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.1cbIe569UD6paXad"
-    },
-    {
-        "slug": "effect-gremlins-gift",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.1uk1rvqSP0S2HfVG"
-    },
-    {
-        "slug": "effect-interstellar-raft",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.2UI9dt0QM2VEvpJV"
-    },
-    {
-        "slug": "effect-starship-possession",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.4J30S9nhyfaCX1Cm"
-    },
-    {
-        "slug": "effect-input-overload-aura",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.5IVLUdHeIGnHADjZ"
-    },
-    {
-        "slug": "effect-rallied-by-the-beasts",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.5lbVIAgzYywMJ3t2"
-    },
-    {
-        "slug": "effect-self-destructive-frenzy",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.Asd7LTVUZDrqZN6A"
-    },
-    {
-        "slug": "effect-follicle-germination",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.Bw1u0YIbG0ZV1CIR"
-    },
-    {
-        "slug": "effect-morale-boost",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.Gl74rxqPUxtOgj8E"
-    },
-    {
-        "slug": "effect-scoring",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.GpzaKY9WlDFAhgcg"
-    },
-    {
         "slug": "effect-archons-protection",
         "uuid": "Compendium.sf2e.bestiary-effects.Item.IsNnfuzanT5teGt4"
-    },
-    {
-        "slug": "effect-soul-lock-healing",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.JgJ4Iw8BvJ4tWkah"
-    },
-    {
-        "slug": "effect-atavistic-rage",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.K1v7z7TWE52mpDV3"
-    },
-    {
-        "slug": "effect-gremlins-inverted-gift",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.LdbqPPiSg5gn5Kqp"
-    },
-    {
-        "slug": "effect-enhance-mutation",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.NfqD670wtJoKTKW8"
-    },
-    {
-        "slug": "effect-seep-in",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.QsTiJFodHt7RsfYh"
-    },
-    {
-        "slug": "effect-lead-the-charge",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.UEnGE804ZFRJmQYN"
-    },
-    {
-        "slug": "effect-buffering-zone-failure",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.X5oMEjGHa8WsCiqW"
-    },
-    {
-        "slug": "effect-bolstering-aura",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.ZWOPndNX0EIhYCG9"
-    },
-    {
-        "slug": "effect-revert",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.ayrgURELCK5rhnna"
-    },
-    {
-        "slug": "effect-siphon-poison",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.bx5WXjFyU9nu4UyE"
     },
     {
         "slug": "effect-armament-of-the-archons",
         "uuid": "Compendium.sf2e.bestiary-effects.Item.c3Y1xZ6IIxbsnPk1"
     },
     {
-        "slug": "effect-sandstorm-vortex",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.cA7lJArsiFL45GFa"
+        "slug": "effect-assess-target",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.yAV9fgqOQUuxFEsX"
     },
     {
-        "slug": "effect-colony-mind",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.ck4ogo5HX97e5UuM"
+        "slug": "effect-atavistic-rage",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.K1v7z7TWE52mpDV3"
     },
     {
         "slug": "effect-attunement-aura-graviton-attuned",
         "uuid": "Compendium.sf2e.bestiary-effects.Item.e2z2ZdHOdc3BrVf8"
     },
     {
-        "slug": "effect-natural-thruster",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.g5T2YGRn0nSGKYyy"
-    },
-    {
-        "slug": "effect-sandstorm-veil",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.h1bYCRQFvDl0gPkG"
-    },
-    {
-        "slug": "effect-encouraging-hope-enemies",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.jbyNkh8q1TWg8APb"
-    },
-    {
-        "slug": "effect-divine-farewell",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.liRaJmKk1vWWuJ8W"
-    },
-    {
-        "slug": "effect-sharpshooter",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.mprZBMDC5a4U2STA"
-    },
-    {
-        "slug": "effect-spin-doctor",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.ncmWr1EPq7nGErQf"
-    },
-    {
-        "slug": "effect-rally-the-troops",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.p2GrXbOJbv0OT4Zr"
+        "slug": "effect-attunement-aura-photon-attuned",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.uVKf8emUoSGeRZQt"
     },
     {
         "slug": "effect-blood-renewal",
         "uuid": "Compendium.sf2e.bestiary-effects.Item.qj97oOs2Z2qk9w00"
     },
     {
-        "slug": "effect-shoot-to-kill",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.sNFHjpv27IFPVI9k"
+        "slug": "effect-bolstering-aura",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.ZWOPndNX0EIhYCG9"
     },
     {
-        "slug": "effect-encouraging-hope-allies",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.t5ZPkSBVnNF4Rm04"
+        "slug": "effect-buffering-zone-failure",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.X5oMEjGHa8WsCiqW"
     },
     {
-        "slug": "effect-attunement-aura-photon-attuned",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.uVKf8emUoSGeRZQt"
-    },
-    {
-        "slug": "effect-hydra-heads",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.uZJOdounIHaFDC1t"
+        "slug": "effect-colony-mind",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.ck4ogo5HX97e5UuM"
     },
     {
         "slug": "effect-coordinated-fire",
         "uuid": "Compendium.sf2e.bestiary-effects.Item.x9nA4lIcHmE7x8Tt"
     },
     {
-        "slug": "effect-assess-target",
-        "uuid": "Compendium.sf2e.bestiary-effects.Item.yAV9fgqOQUuxFEsX"
+        "slug": "effect-coordinated-hunt",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.P0PjncVUqsdDFfhv"
+    },
+    {
+        "slug": "effect-divine-farewell",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.liRaJmKk1vWWuJ8W"
+    },
+    {
+        "slug": "effect-encouraging-hope-allies",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.t5ZPkSBVnNF4Rm04"
+    },
+    {
+        "slug": "effect-encouraging-hope-enemies",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.jbyNkh8q1TWg8APb"
+    },
+    {
+        "slug": "effect-engulf-and-swallow-whole",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.1cbIe569UD6paXad"
+    },
+    {
+        "slug": "effect-enhance-mutation",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.NfqD670wtJoKTKW8"
+    },
+    {
+        "slug": "effect-eyes-on-you",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.i9yUijmTVWGddAN3"
+    },
+    {
+        "slug": "effect-follicle-germination",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.Bw1u0YIbG0ZV1CIR"
+    },
+    {
+        "slug": "effect-gremlins-gift",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.1uk1rvqSP0S2HfVG"
+    },
+    {
+        "slug": "effect-gremlins-inverted-gift",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.LdbqPPiSg5gn5Kqp"
+    },
+    {
+        "slug": "effect-hydra-heads",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.uZJOdounIHaFDC1t"
+    },
+    {
+        "slug": "effect-input-overload-aura",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.5IVLUdHeIGnHADjZ"
+    },
+    {
+        "slug": "effect-interpose",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.vB5en7ZBzCrM62WZ"
+    },
+    {
+        "slug": "effect-interstellar-raft",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.2UI9dt0QM2VEvpJV"
+    },
+    {
+        "slug": "effect-lead-the-charge",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.UEnGE804ZFRJmQYN"
+    },
+    {
+        "slug": "effect-lead-through-fear",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.yD5IItYIpW6pemaZ"
+    },
+    {
+        "slug": "effect-morale-boost",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.Gl74rxqPUxtOgj8E"
+    },
+    {
+        "slug": "effect-multi-weapon-aim",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.mWa3Ff7KxRn2JqYp"
+    },
+    {
+        "slug": "effect-multi-weapon-aim-reduce-cover",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.cRv8Hd1LmNp4QsWt"
+    },
+    {
+        "slug": "effect-natural-thruster",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.g5T2YGRn0nSGKYyy"
+    },
+    {
+        "slug": "effect-online-infamy",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.UAk8nekzRLoGeEmW"
+    },
+    {
+        "slug": "effect-pile-on",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.kxoPPo6Jl7c8ahpS"
+    },
+    {
+        "slug": "effect-queens-sacrifice",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.97keYapBgpIlaoNI"
+    },
+    {
+        "slug": "effect-rallied-by-the-beasts",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.5lbVIAgzYywMJ3t2"
+    },
+    {
+        "slug": "effect-rally-the-troops",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.p2GrXbOJbv0OT4Zr"
+    },
+    {
+        "slug": "effect-resonance",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.0ywWKkLPKiNGyxLl"
+    },
+    {
+        "slug": "effect-revert",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.ayrgURELCK5rhnna"
+    },
+    {
+        "slug": "effect-sandstorm-veil",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.h1bYCRQFvDl0gPkG"
+    },
+    {
+        "slug": "effect-sandstorm-vortex",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.cA7lJArsiFL45GFa"
+    },
+    {
+        "slug": "effect-scoring",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.GpzaKY9WlDFAhgcg"
+    },
+    {
+        "slug": "effect-seep-in",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.QsTiJFodHt7RsfYh"
+    },
+    {
+        "slug": "effect-self-destructive-frenzy",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.Asd7LTVUZDrqZN6A"
+    },
+    {
+        "slug": "effect-sharpshooter",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.mprZBMDC5a4U2STA"
+    },
+    {
+        "slug": "effect-shoot-to-kill",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.sNFHjpv27IFPVI9k"
+    },
+    {
+        "slug": "effect-siphon-poison",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.bx5WXjFyU9nu4UyE"
+    },
+    {
+        "slug": "effect-soul-lock-healing",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.JgJ4Iw8BvJ4tWkah"
+    },
+    {
+        "slug": "effect-spell-membrane",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.ycvnhhQUcxfnZNhg"
+    },
+    {
+        "slug": "effect-spin-doctor",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.ncmWr1EPq7nGErQf"
+    },
+    {
+        "slug": "effect-starship-possession",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.4J30S9nhyfaCX1Cm"
+    },
+    {
+        "slug": "effect-thaumogen-haze",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.IB3lQzXWYG4cYnVL"
+    },
+    {
+        "slug": "effect-turbo-mode-injector",
+        "uuid": "Compendium.sf2e.bestiary-effects.Item.hoEXGjNRjfVLAnua"
     }
 ]
