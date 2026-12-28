@@ -1,127 +1,119 @@
 [
     {
-        "slug": "vesk",
-        "uuid": "Compendium.sf2e.ancestries.Item.06FBb4UDg64S5AYI"
-    },
-    {
-        "slug": "skittermander",
-        "uuid": "Compendium.sf2e.ancestries.Item.0qcXAQo7iZkZXNO9"
-    },
-    {
-        "slug": "urog",
-        "uuid": "Compendium.sf2e.ancestries.Item.1gJeLPnHFATPQej2"
-    },
-    {
-        "slug": "kalo",
-        "uuid": "Compendium.sf2e.ancestries.Item.23MA5Ee7ExUfzrqk"
+        "slug": "android",
+        "uuid": "Compendium.sf2e.ancestries.Item.GfLwE884NoRC7cRi"
     },
     {
         "slug": "astrazoan",
         "uuid": "Compendium.sf2e.ancestries.Item.3Wox3ai1kgji07FE"
     },
     {
-        "slug": "barathu",
-        "uuid": "Compendium.sf2e.ancestries.Item.3iuWdarohpDFhlxX"
-    },
-    {
-        "slug": "moyishuu",
-        "uuid": "Compendium.sf2e.ancestries.Item.62AMzNlZzxTG0oxE"
-    },
-    {
-        "slug": "orocoran",
-        "uuid": "Compendium.sf2e.ancestries.Item.6BG5tO0g9kCFfTym"
-    },
-    {
-        "slug": "pahtra",
-        "uuid": "Compendium.sf2e.ancestries.Item.75TqHknsQuinDLjn"
-    },
-    {
-        "slug": "izalguun",
-        "uuid": "Compendium.sf2e.ancestries.Item.8GXuOAZR2i39RGji"
-    },
-    {
-        "slug": "brenneri",
-        "uuid": "Compendium.sf2e.ancestries.Item.9p9GNLHDRocLlKVU"
-    },
-    {
-        "slug": "khizar",
-        "uuid": "Compendium.sf2e.ancestries.Item.AjSZKAwWEw0AfAJR"
-    },
-    {
-        "slug": "dwarf",
-        "uuid": "Compendium.sf2e.ancestries.Item.BYj5ZvlXZdpaEgA6"
-    },
-    {
-        "slug": "shobhad",
-        "uuid": "Compendium.sf2e.ancestries.Item.CURlEp5fEl0WJq9L"
-    },
-    {
-        "slug": "gnome",
-        "uuid": "Compendium.sf2e.ancestries.Item.CYlfsYLJcBOgqKtD"
+        "slug": "atraxid",
+        "uuid": "Compendium.sf2e.ancestries.Item.oHnxW7Wgf0EaGK14"
     },
     {
         "slug": "bantrid",
         "uuid": "Compendium.sf2e.ancestries.Item.FeoOVtm7zVhgxXtg"
     },
     {
-        "slug": "talphi",
-        "uuid": "Compendium.sf2e.ancestries.Item.Fhhxk7toaVGjwoMY"
+        "slug": "barathu",
+        "uuid": "Compendium.sf2e.ancestries.Item.3iuWdarohpDFhlxX"
     },
     {
-        "slug": "shirren",
-        "uuid": "Compendium.sf2e.ancestries.Item.FjBJNHdiWAvu1lV7"
+        "slug": "binnaquid",
+        "uuid": "Compendium.sf2e.ancestries.Item.SVj4h0ca15YwThuX"
     },
     {
-        "slug": "android",
-        "uuid": "Compendium.sf2e.ancestries.Item.GfLwE884NoRC7cRi"
-    },
-    {
-        "slug": "halfling",
-        "uuid": "Compendium.sf2e.ancestries.Item.GgZAHbrjnzWOZy2v"
-    },
-    {
-        "slug": "kasatha",
-        "uuid": "Compendium.sf2e.ancestries.Item.H6dkr1GtoQhuQqJm"
-    },
-    {
-        "slug": "ikeshti",
-        "uuid": "Compendium.sf2e.ancestries.Item.HFVQhUxBt6UTtuny"
-    },
-    {
-        "slug": "entu-colony",
-        "uuid": "Compendium.sf2e.ancestries.Item.HIfj37OghTgagFkx"
-    },
-    {
-        "slug": "human",
-        "uuid": "Compendium.sf2e.ancestries.Item.IiG7DgeLWYrSNXuX"
+        "slug": "brenneri",
+        "uuid": "Compendium.sf2e.ancestries.Item.9p9GNLHDRocLlKVU"
     },
     {
         "slug": "contemplative",
         "uuid": "Compendium.sf2e.ancestries.Item.KFNOUfQWPUBW5zSC"
     },
     {
-        "slug": "ysoki",
-        "uuid": "Compendium.sf2e.ancestries.Item.P6PcVnCkh4XMdefw"
+        "slug": "copaxi",
+        "uuid": "Compendium.sf2e.ancestries.Item.tvjMyXjibIywAPh2"
     },
     {
-        "slug": "elf",
-        "uuid": "Compendium.sf2e.ancestries.Item.PgKmsA2aKdbLU6O0"
+        "slug": "dragonkin",
+        "uuid": "Compendium.sf2e.ancestries.Item.jNE2Zq46a9kQj7bi"
     },
     {
-        "slug": "ijtikri",
-        "uuid": "Compendium.sf2e.ancestries.Item.RP7fqj4Rpu0IBf6t"
-    },
-    {
-        "slug": "ryphorian",
-        "uuid": "Compendium.sf2e.ancestries.Item.WfllaPpt1pxGVMAG"
+        "slug": "dwarf",
+        "uuid": "Compendium.sf2e.ancestries.Item.BYj5ZvlXZdpaEgA6"
     },
     {
         "slug": "elebrian",
         "uuid": "Compendium.sf2e.ancestries.Item.XKW1SziWusHoaCRd"
     },
     {
-        "slug": "maraquoi",
-        "uuid": "Compendium.sf2e.ancestries.Item.XcmRKGimGvezRawa"
+        "slug": "elf",
+        "uuid": "Compendium.sf2e.ancestries.Item.PgKmsA2aKdbLU6O0"
+    },
+    {
+        "slug": "entu-colony",
+        "uuid": "Compendium.sf2e.ancestries.Item.HIfj37OghTgagFkx"
+    },
+    {
+        "slug": "fonqugon",
+        "uuid": "Compendium.sf2e.ancestries.Item.vlYBDZbj6zWBFR0b"
+    },
+    {
+        "slug": "formian",
+        "uuid": "Compendium.sf2e.ancestries.Item.yOnW818fHTfnwg2k"
+    },
+    {
+        "slug": "gfolian",
+        "uuid": "Compendium.sf2e.ancestries.Item.fqn2WK47MN0gqax3"
+    },
+    {
+        "slug": "gnarefuroid",
+        "uuid": "Compendium.sf2e.ancestries.Item.bXICmub6qvXdiveN"
+    },
+    {
+        "slug": "gnome",
+        "uuid": "Compendium.sf2e.ancestries.Item.CYlfsYLJcBOgqKtD"
+    },
+    {
+        "slug": "goblin",
+        "uuid": "Compendium.sf2e.ancestries.Item.sQfjTMDaZbT9DThq"
+    },
+    {
+        "slug": "halfling",
+        "uuid": "Compendium.sf2e.ancestries.Item.GgZAHbrjnzWOZy2v"
+    },
+    {
+        "slug": "hardor",
+        "uuid": "Compendium.sf2e.ancestries.Item.PlNDe6phAadFXxCN"
+    },
+    {
+        "slug": "human",
+        "uuid": "Compendium.sf2e.ancestries.Item.IiG7DgeLWYrSNXuX"
+    },
+    {
+        "slug": "ijtikri",
+        "uuid": "Compendium.sf2e.ancestries.Item.RP7fqj4Rpu0IBf6t"
+    },
+    {
+        "slug": "ikeshti",
+        "uuid": "Compendium.sf2e.ancestries.Item.HFVQhUxBt6UTtuny"
+    },
+    {
+        "slug": "izalguun",
+        "uuid": "Compendium.sf2e.ancestries.Item.8GXuOAZR2i39RGji"
+    },
+    {
+        "slug": "kalo",
+        "uuid": "Compendium.sf2e.ancestries.Item.23MA5Ee7ExUfzrqk"
+    },
+    {
+        "slug": "kasatha",
+        "uuid": "Compendium.sf2e.ancestries.Item.H6dkr1GtoQhuQqJm"
+    },
+    {
+        "slug": "khizar",
+        "uuid": "Compendium.sf2e.ancestries.Item.AjSZKAwWEw0AfAJR"
     },
     {
         "slug": "lashunta",
@@ -132,63 +124,119 @@
         "uuid": "Compendium.sf2e.ancestries.Item.cdhgByGG1WtuaK73"
     },
     {
-        "slug": "gfolian",
-        "uuid": "Compendium.sf2e.ancestries.Item.fqn2WK47MN0gqax3"
-    },
-    {
-        "slug": "sarcesian",
-        "uuid": "Compendium.sf2e.ancestries.Item.i1fnTVBTRYSqFY2c"
-    },
-    {
-        "slug": "dragonkin",
-        "uuid": "Compendium.sf2e.ancestries.Item.jNE2Zq46a9kQj7bi"
-    },
-    {
-        "slug": "orc",
-        "uuid": "Compendium.sf2e.ancestries.Item.lSGWXjcbOa6O5fTx"
-    },
-    {
-        "slug": "raxilite",
-        "uuid": "Compendium.sf2e.ancestries.Item.lU4TJFs95esViIHI"
-    },
-    {
-        "slug": "vlaka",
-        "uuid": "Compendium.sf2e.ancestries.Item.mBsOLC7cRc7nkzV2"
-    },
-    {
-        "slug": "trox",
-        "uuid": "Compendium.sf2e.ancestries.Item.mvomk7uS0Gfh72sg"
-    },
-    {
-        "slug": "worlanisi",
-        "uuid": "Compendium.sf2e.ancestries.Item.oKcAbl5mPNkFYhQM"
+        "slug": "living-hologram",
+        "uuid": "Compendium.sf2e.ancestries.Item.akHnz8mYVUNCQ02e"
     },
     {
         "slug": "madrosarai",
         "uuid": "Compendium.sf2e.ancestries.Item.q6fTXrRTneiqXs63"
     },
     {
-        "slug": "osharu",
-        "uuid": "Compendium.sf2e.ancestries.Item.r1f3ChFtmCRQ9fMj"
+        "slug": "maraquoi",
+        "uuid": "Compendium.sf2e.ancestries.Item.XcmRKGimGvezRawa"
     },
     {
-        "slug": "goblin",
-        "uuid": "Compendium.sf2e.ancestries.Item.sQfjTMDaZbT9DThq"
+        "slug": "mecenaic",
+        "uuid": "Compendium.sf2e.ancestries.Item.1PqfYUqdVQGtLdfr"
     },
     {
-        "slug": "copaxi",
-        "uuid": "Compendium.sf2e.ancestries.Item.tvjMyXjibIywAPh2"
-    },
-    {
-        "slug": "fonqugon",
-        "uuid": "Compendium.sf2e.ancestries.Item.vlYBDZbj6zWBFR0b"
+        "slug": "moyishuu",
+        "uuid": "Compendium.sf2e.ancestries.Item.62AMzNlZzxTG0oxE"
     },
     {
         "slug": "novian",
         "uuid": "Compendium.sf2e.ancestries.Item.waaL4y6dUPzy8Emb"
     },
     {
-        "slug": "formian",
-        "uuid": "Compendium.sf2e.ancestries.Item.yOnW818fHTfnwg2k"
+        "slug": "nuar",
+        "uuid": "Compendium.sf2e.ancestries.Item.YCt1j4GcD3WsfEvQ"
+    },
+    {
+        "slug": "orc",
+        "uuid": "Compendium.sf2e.ancestries.Item.lSGWXjcbOa6O5fTx"
+    },
+    {
+        "slug": "ord",
+        "uuid": "Compendium.sf2e.ancestries.Item.RKv77bXjesIUAPxG"
+    },
+    {
+        "slug": "orocoran",
+        "uuid": "Compendium.sf2e.ancestries.Item.6BG5tO0g9kCFfTym"
+    },
+    {
+        "slug": "osharu",
+        "uuid": "Compendium.sf2e.ancestries.Item.r1f3ChFtmCRQ9fMj"
+    },
+    {
+        "slug": "pahtra",
+        "uuid": "Compendium.sf2e.ancestries.Item.75TqHknsQuinDLjn"
+    },
+    {
+        "slug": "phasorq",
+        "uuid": "Compendium.sf2e.ancestries.Item.5GW7nKNbRjjruxIc"
+    },
+    {
+        "slug": "raxilite",
+        "uuid": "Compendium.sf2e.ancestries.Item.lU4TJFs95esViIHI"
+    },
+    {
+        "slug": "ryphorian",
+        "uuid": "Compendium.sf2e.ancestries.Item.WfllaPpt1pxGVMAG"
+    },
+    {
+        "slug": "sarcesian",
+        "uuid": "Compendium.sf2e.ancestries.Item.i1fnTVBTRYSqFY2c"
+    },
+    {
+        "slug": "shirren",
+        "uuid": "Compendium.sf2e.ancestries.Item.FjBJNHdiWAvu1lV7"
+    },
+    {
+        "slug": "shobhad",
+        "uuid": "Compendium.sf2e.ancestries.Item.CURlEp5fEl0WJq9L"
+    },
+    {
+        "slug": "skittermander",
+        "uuid": "Compendium.sf2e.ancestries.Item.0qcXAQo7iZkZXNO9"
+    },
+    {
+        "slug": "sro",
+        "uuid": "Compendium.sf2e.ancestries.Item.aprkTkhSLZpceLDG"
+    },
+    {
+        "slug": "talphi",
+        "uuid": "Compendium.sf2e.ancestries.Item.Fhhxk7toaVGjwoMY"
+    },
+    {
+        "slug": "trox",
+        "uuid": "Compendium.sf2e.ancestries.Item.mvomk7uS0Gfh72sg"
+    },
+    {
+        "slug": "urog",
+        "uuid": "Compendium.sf2e.ancestries.Item.1gJeLPnHFATPQej2"
+    },
+    {
+        "slug": "verthani",
+        "uuid": "Compendium.sf2e.ancestries.Item.WmgIz3fJAh4xJ9Gk"
+    },
+    {
+        "slug": "vesk",
+        "uuid": "Compendium.sf2e.ancestries.Item.06FBb4UDg64S5AYI"
+    },
+    {
+        "slug": "vlaka",
+        "uuid": "Compendium.sf2e.ancestries.Item.mBsOLC7cRc7nkzV2"
+    },
+    {
+        "slug": "vulkarisu",
+        "uuid": "Compendium.sf2e.ancestries.Item.Bgn9LCnpSZNJdXht"
+    },
+    {
+        "slug": "worlanisi",
+        "uuid": "Compendium.sf2e.ancestries.Item.oKcAbl5mPNkFYhQM"
+    },
+    {
+        "slug": "ysoki",
+        "uuid": "Compendium.sf2e.ancestries.Item.P6PcVnCkh4XMdefw"
     }
 ]
