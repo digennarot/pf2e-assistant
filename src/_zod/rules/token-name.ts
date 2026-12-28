@@ -3,7 +3,7 @@ import { zRuleElementSource } from "./base.ts";
 
 export const zTokenNameSource = zRuleElementSource.extend({
     key: z.literal("TokenName"),
-    value: z.string().optional()
+    value: z.string().nonempty()
 });
 
 export type zTokenNameSource = z.infer<typeof zTokenNameSource>;

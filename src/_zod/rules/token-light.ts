@@ -8,14 +8,16 @@ export const zTokenLightSource = zRuleElementSource.extend({
             alpha: z.number().optional(),
             angle: z.number().optional(),
             bright: zRuleValue.optional(),
-            color: z.string().optional(),
+            color: z.string().nullable().optional(),
             coloration: z.number().optional(),
+            "color-intensity": z.number().optional(),
             dim: zRuleValue.optional(),
             attenuation: z.number().optional(),
             luminosity: z.number().optional(),
             saturation: z.number().optional(),
             contrast: z.number().optional(),
             shadows: z.number().optional(),
+            gradual: z.boolean().optional(),
             animation: z
                 .strictObject({
                     type: z.string().optional(),

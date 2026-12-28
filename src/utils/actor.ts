@@ -18,7 +18,10 @@ export function getClassDC(actor: ActorPF2e): CheckDC | number | undefined {
     }
 
     if (actor.isOfType("npc")) {
-        return actor.attributes.classDC.value;
+        // PF2e 8.7.0 added a proper NPC class DC statistic; fall back to the
+        // attributes value for older system versions.
+        const classDC = (actor as ActorPF2e & { classDC?: { dc?: { value?: number } } }).classDC;
+        return classDC?.dc?.value ?? actor.attributes.classDC.value;
     }
 
     return undefined;
